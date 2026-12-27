@@ -1,0 +1,10 @@
+.env
+*.key
+__pycache__/
+test/up/
+test/clips/
+test/cmp.jpg
+work/
+*.mp4
+*.wav
+*.mp3

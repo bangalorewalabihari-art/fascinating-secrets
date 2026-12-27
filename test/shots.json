@@ -1,0 +1,690 @@
+{
+"end": 94.66,
+"shots": [
+{
+"name": "face",
+"start": 0.0,
+"zoom": [
+1.05,
+1.24
+],
+"from": [
+0.52,
+0.47
+],
+"to": [
+0.52,
+0.4
+],
+"fx": "",
+"people": true,
+"blink": 1.45
+},
+{
+"name": "field",
+"start": 2.38,
+"zoom": [
+1.22,
+1.06
+],
+"from": [
+0.52,
+0.45
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "crowd",
+"start": 4.06,
+"zoom": [
+1.05,
+1.22
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.42
+],
+"fx": "",
+"people": true
+},
+{
+"name": "agent",
+"start": 6.55,
+"zoom": [
+1.06,
+1.2
+],
+"from": [
+0.52,
+0.5
+],
+"to": [
+0.48,
+0.45
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "board",
+"start": 9.45,
+"zoom": [
+1.04,
+1.22
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.45
+],
+"fx": "fog",
+"people": false
+},
+{
+"name": "ship",
+"start": 10.75,
+"zoom": [
+1.28,
+1.05
+],
+"from": [
+0.55,
+0.55
+],
+"to": [
+0.52,
+0.5
+],
+"fx": "sea.60 roll",
+"people": false
+},
+{
+"name": "island",
+"start": 13.59,
+"zoom": [
+1.32,
+1.04
+],
+"from": [
+0.5,
+0.42
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "sea.18 land soft nodust",
+"people": false
+},
+{
+"name": "shock",
+"start": 15.55,
+"zoom": [
+1.05,
+1.3
+],
+"from": [
+0.5,
+0.45
+],
+"to": [
+0.48,
+0.33
+],
+"fx": "roll2",
+"people": true
+},
+{
+"name": "fiji",
+"start": 18.04,
+"zoom": [
+1.06,
+1.2
+],
+"from": [
+0.45,
+0.5
+],
+"to": [
+0.55,
+0.48
+],
+"fx": "sea.64 wind soft",
+"people": false
+},
+{
+"name": "officer",
+"start": 20.4,
+"zoom": [
+1.18,
+1.04
+],
+"from": [
+0.42,
+0.45
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "cane",
+"start": 23.28,
+"zoom": [
+1.05,
+1.22
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.58
+],
+"fx": "wind",
+"people": false
+},
+{
+"name": "money",
+"start": 25.64,
+"zoom": [
+1.22,
+1.06
+],
+"from": [
+0.5,
+0.42
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "",
+"people": false
+},
+{
+"name": "empty",
+"start": 27.1,
+"zoom": [
+1.05,
+1.2
+],
+"from": [
+0.5,
+0.45
+],
+"to": [
+0.5,
+0.55
+],
+"fx": "heat",
+"people": false
+},
+{
+"name": "chain",
+"start": 29.6,
+"zoom": [
+1.24,
+1.04
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "sparks shake",
+"people": false
+},
+{
+"name": "fijians",
+"start": 31.02,
+"zoom": [
+1.04,
+1.17
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.48
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "map",
+"start": 34.54,
+"zoom": [
+1.05,
+1.22
+],
+"from": [
+0.5,
+0.42
+],
+"to": [
+0.48,
+0.4
+],
+"fx": "lamp",
+"people": true
+},
+{
+"name": "village",
+"start": 36.7,
+"zoom": [
+1.62,
+1.5
+],
+"from": [
+0.72,
+0.66
+],
+"to": [
+0.71,
+0.62
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "dream",
+"start": 39.56,
+"zoom": [
+1.05,
+1.2
+],
+"from": [
+0.48,
+0.5
+],
+"to": [
+0.5,
+0.42
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "thumb",
+"start": 41.42,
+"zoom": [
+1.05,
+1.25
+],
+"from": [
+0.5,
+0.45
+],
+"to": [
+0.5,
+0.55
+],
+"fx": "",
+"people": true
+},
+{
+"name": "paper",
+"start": 43.06,
+"zoom": [
+1.25,
+1.06
+],
+"from": [
+0.48,
+0.42
+],
+"to": [
+0.5,
+0.48
+],
+"fx": "lamp",
+"people": false
+},
+{
+"name": "work",
+"start": 45.4,
+"zoom": [
+1.2,
+1.05
+],
+"from": [
+0.52,
+0.42
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "wind heat",
+"people": true
+},
+{
+"name": "home",
+"start": 46.9,
+"zoom": [
+1.05,
+1.2
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.52,
+0.42
+],
+"fx": "sea.30 land soft",
+"people": true
+},
+{
+"name": "purse",
+"start": 49.96,
+"zoom": [
+1.16,
+1.04
+],
+"from": [
+0.5,
+0.6
+],
+"to": [
+0.5,
+0.45
+],
+"fx": "",
+"people": true
+},
+{
+"name": "years",
+"start": 51.28,
+"zoom": [
+1.04,
+1.2
+],
+"from": [
+0.5,
+0.48
+],
+"to": [
+0.5,
+0.4
+],
+"fx": "",
+"people": true
+},
+{
+"name": "talk",
+"start": 53.02,
+"zoom": [
+1.2,
+1.05
+],
+"from": [
+0.5,
+0.55
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "fire",
+"people": true
+},
+{
+"name": "face2",
+"start": 56.88,
+"zoom": [
+1.04,
+1.24
+],
+"from": [
+0.5,
+0.45
+],
+"to": [
+0.5,
+0.4
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "lines",
+"start": 60.15,
+"zoom": [
+1.06,
+1.2
+],
+"from": [
+0.5,
+0.52
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "rain",
+"people": false
+},
+{
+"name": "hell",
+"start": 63.1,
+"zoom": [
+1.05,
+1.22
+],
+"from": [
+0.5,
+0.45
+],
+"to": [
+0.52,
+0.42
+],
+"fx": "shake1",
+"people": false
+},
+{
+"name": "back",
+"start": 65.02,
+"zoom": [
+1.2,
+1.05
+],
+"from": [
+0.52,
+0.45
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "sea.40 land soft",
+"people": true
+},
+{
+"name": "family",
+"start": 68.1,
+"zoom": [
+1.05,
+1.2
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.48
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "many",
+"start": 69.74,
+"zoom": [
+1.2,
+1.05
+],
+"from": [
+0.45,
+0.55
+],
+"to": [
+0.52,
+0.48
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "old",
+"start": 72.32,
+"zoom": [
+1.05,
+1.18
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.52,
+0.48
+],
+"fx": "sea.45 land soft",
+"people": true
+},
+{
+"name": "sun",
+"start": 74.0,
+"zoom": [
+1.18,
+1.04
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.48
+],
+"fx": "wind",
+"people": false
+},
+{
+"name": "steam",
+"start": 76.04,
+"zoom": [
+1.05,
+1.2
+],
+"from": [
+0.45,
+0.48
+],
+"to": [
+0.54,
+0.46
+],
+"fx": "sea.62 soft",
+"people": false
+},
+{
+"name": "stage",
+"start": 81.16,
+"zoom": [
+1.05,
+1.18
+],
+"from": [
+0.5,
+0.52
+],
+"to": [
+0.5,
+0.47
+],
+"fx": "confetti wind",
+"people": false
+},
+{
+"name": "today",
+"start": 85.13,
+"zoom": [
+1.18,
+1.05
+],
+"from": [
+0.5,
+0.48
+],
+"to": [
+0.5,
+0.5
+],
+"fx": "wind",
+"people": true
+},
+{
+"name": "ask",
+"start": 88.27,
+"zoom": [
+1.04,
+1.18
+],
+"from": [
+0.5,
+0.5
+],
+"to": [
+0.5,
+0.46
+],
+"fx": "",
+"people": true
+},
+{
+"name": "album",
+"start": 91.57,
+"zoom": [
+1.05,
+1.24
+],
+"from": [
+0.52,
+0.45
+],
+"to": [
+0.52,
+0.48
+],
+"fx": "",
+"people": false
+}
+]
+}

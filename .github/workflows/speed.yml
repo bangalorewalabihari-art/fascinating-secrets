@@ -1,0 +1,31 @@
+# Speed test only: makes the moving scenes of one reel on 4 machines. Posts nothing, uses no key.
+name: speed test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null 2>&1; ffmpeg -version | head -1; nproc; free -g | head -2
+      - run: pip install -q -r requirements.txt
+      - name: scenes
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -eo pipefail
+          NAMES=$(python maker/split.py test 4 $PART); echo "$NAMES"
+          s=$(date +%s); python maker/up.py test $(for n in $NAMES; do echo $n; [ -f test/shots/${n}_shut.png ] && echo ${n}_shut; done); e=$(date +%s); echo "SHARPEN $((e-s)) s"
+          python -c "from transformers import pipeline;pipeline('depth-estimation',model='depth-anything/Depth-Anything-V2-Small-hf',device=-1)" 2>/dev/null
+          s=$(date +%s); echo "$NAMES" | xargs -P 4 -n 1 python maker/anim.py test 2>&1 | grep eyes; e=$(date +%s); echo "ANIMATE $((e-s)) s"
+          ls -la test/clips; for f in test/clips/*.mp4; do echo "$f $(ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 $f)"; done
