@@ -1,0 +1,1022 @@
+{
+ "id": 1,
+ "title": "गिरमिटिया कौन थे?",
+ "color": "cyan",
+ "music_from": 58,
+ "say": {
+  "Fiji": "फ़िजी"
+ },
+ "hear": {
+  "Fiji": "फ़िजी",
+  "Agreement": "एग्रीमेंट",
+  "Prime": "प्राइम",
+  "Minister": "मिनिस्टर",
+  "Comment": "कमेंट",
+  "twist": "ट्विस्ट"
+ },
+ "lines": [
+  {
+   "text": "क्या आप जानते हैं, गिरमिटिया मज़दूर कौन थे? और कैसे एक अंग्रेज़ी शब्द ने हज़ारों भारतीयों की पूरी ज़िंदगी बदल दी?",
+   "mood": "hook"
+  },
+  {
+   "text": "सोचिए, कोई आपसे कहे, काम कलकत्ता के पास ही है। आप जहाज़ पर बैठ जाएँ। और जहाज़ जाकर रुके... ग्यारह हज़ार किलोमीटर दूर, समुंदर के बीच एक टापू पर! कई लोगों के साथ ठीक यही हुआ।",
+   "mood": "story"
+  },
+  {
+   "text": "वो जगह थी Fiji। क़रीब डेढ़ सौ साल पहले वहाँ अंग्रेज़ों का राज था, और उन्हें उगाना था गन्ना। क्यों? क्योंकि गन्ने से बनती थी चीनी, और चीनी से बनता था पैसा।",
+   "mood": "story"
+  },
+  {
+   "text": "लेकिन खेतों में पसीना बहाता कौन? ग़ुलामी पर रोक लग चुकी थी। Fiji के अपने लोगों को गवर्नर ने इस मज़दूरी से दूर रखा था। तो अंग्रेज़ों की नज़र पड़ी... भारत पर।",
+   "mood": "fact"
+  },
+  {
+   "text": "यहाँ एजेंट घूमने लगे, जिन्हें लोग अरकाटी कहते थे। अच्छे काम का सपना दिखाया, और करवा लिया एक Agreement।",
+   "mood": "story"
+  },
+  {
+   "text": "अब असली खेल देखिए। इस Agreement में था क्या? पाँच साल खेत में काम। फिर घर जाना है? जाइए, लेकिन टिकट अपने पैसे से! मुफ़्त टिकट चाहिए? तो पूरे दस साल Fiji में रहिए।",
+   "mood": "twist"
+  },
+  {
+   "text": "यही Agreement लोगों की ज़ुबान पर बन गया गिरमिट। और गिरमिट वाले लोग कहलाए... गिरमिटिया। अब समझे, ये नाम कहाँ से आया?",
+   "mood": "hook"
+  },
+  {
+   "text": "और वहाँ ज़िंदगी कैसी थी? लोगों ने उसे एक ही नाम दिया... नरक।",
+   "mood": "grave"
+  },
+  {
+   "text": "तो फिर वो लौटे क्यों नहीं? क्योंकि दस साल में वहीं घर बस गए, वहीं बच्चे हो गए। साठ हज़ार से ज़्यादा लोग गए थे, और ज़्यादातर फिर कभी भारत नहीं लौटे।",
+   "mood": "fact"
+  },
+  {
+   "text": "लेकिन रुकिए, असली twist तो अब आता है! पहले जहाज़ के एक सौ बीस साल बाद, जिस Fiji में भारतीय मज़दूर बनकर उतरे थे, उसी Fiji का Prime Minister बना, एक भारतीय मूल का आदमी। नाम, महेंद्र चौधरी।",
+   "mood": "twist"
+  },
+  {
+   "text": "और आज वहाँ लगभग हर तीसरा इंसान भारतीय मूल का है।",
+   "mood": "fact"
+  },
+  {
+   "text": "तो बताइए, क्या आपके ज़िले से भी कोई गिरमिटिया गया था? Comment में अपने ज़िले का नाम लिखिए।",
+   "mood": "ask"
+  }
+ ],
+ "key": [
+  "गिरमिटिया",
+  "अंग्रेज़ी",
+  "शब्द",
+  "हज़ारों",
+  "कलकत्ता",
+  "जहाज़",
+  "ग्यारह",
+  "हज़ार",
+  "टापू",
+  "Fiji।",
+  "Fiji",
+  "गन्ना।",
+  "क्यों?",
+  "चीनी",
+  "पैसा।",
+  "कौन?",
+  "ग़ुलामी",
+  "भारत",
+  "अरकाटी",
+  "Agreement।",
+  "Agreement",
+  "क्या?",
+  "पाँच",
+  "साल",
+  "टिकट",
+  "मुफ़्त",
+  "दस",
+  "गिरमिट।",
+  "गिरमिट",
+  "गिरमिटिया।",
+  "नरक।",
+  "नहीं?",
+  "साठ",
+  "twist",
+  "Prime",
+  "Minister",
+  "महेंद्र",
+  "चौधरी।",
+  "तीसरा",
+  "Comment",
+  "ज़िले"
+ ],
+ "big": [
+  {
+   "line": 2,
+   "at": "ग्यारह",
+   "text": "11,000 KM",
+   "size": 230,
+   "y": "top",
+   "hold": 1.54
+  },
+  {
+   "line": 3,
+   "at": "Fiji।",
+   "text": "FIJI, 1879",
+   "size": 220,
+   "y": "top",
+   "hold": 1.64
+  },
+  {
+   "line": 5,
+   "at": "अरकाटी",
+   "text": "अरकाटी = एजेंट",
+   "size": 190,
+   "y": "top",
+   "hold": 0.91
+  },
+  {
+   "line": 5,
+   "at": "Agreement।",
+   "text": "AGREEMENT",
+   "size": 210,
+   "y": 1130,
+   "hold": 0.76
+  },
+  {
+   "line": 6,
+   "at": "पाँच",
+   "text": "5 साल काम",
+   "size": 230,
+   "y": "mid",
+   "hold": 1.4
+  },
+  {
+   "line": 6,
+   "at": "लेकिन",
+   "text": "टिकट अपने पैसे से",
+   "size": 180,
+   "y": 1190,
+   "hold": 1.41
+  },
+  {
+   "line": 6,
+   "at": "पूरे",
+   "text": "10 साल!",
+   "size": 260,
+   "y": "mid",
+   "hold": 1.62
+  },
+  {
+   "line": 7,
+   "at": "Agreement",
+   "text": "AGREEMENT",
+   "size": 200,
+   "y": 400,
+   "hold": 1.55
+  },
+  {
+   "line": 7,
+   "at": "गिरमिट।",
+   "text": "गिरमिट",
+   "size": 280,
+   "y": 400,
+   "hold": 1.81
+  },
+  {
+   "line": 7,
+   "at": "गिरमिटिया।",
+   "text": "गिरमिटिया",
+   "size": 270,
+   "y": "mid",
+   "hold": 1.72
+  },
+  {
+   "line": 8,
+   "at": "नरक।",
+   "text": "नरक",
+   "size": 420,
+   "y": "mid",
+   "hold": 1.16,
+   "sound": "boom",
+   "dark": true
+  },
+  {
+   "line": 9,
+   "at": "साठ",
+   "text": "60,000+ लोग",
+   "size": 220,
+   "y": "top",
+   "hold": 2.46
+  },
+  {
+   "line": 10,
+   "at": "बीस",
+   "text": "120 साल बाद",
+   "size": 220,
+   "y": "top",
+   "hold": 1.56
+  },
+  {
+   "line": 10,
+   "at": "Prime",
+   "text": "PRIME MINISTER",
+   "size": 175,
+   "y": "top",
+   "hold": 1.84,
+   "sound": "chime"
+  },
+  {
+   "line": 10,
+   "at": "महेंद्र",
+   "text": "महेंद्र चौधरी, 1999",
+   "size": 170,
+   "y": "top",
+   "hold": 1.11
+  },
+  {
+   "line": 11,
+   "at": "हर",
+   "text": "हर 3 में से 1",
+   "size": 230,
+   "y": "top",
+   "hold": 1.93
+  },
+  {
+   "line": 12,
+   "at": "में",
+   "text": "अपना ज़िला लिखिए",
+   "size": 180,
+   "y": "top",
+   "hold": 2.43
+  }
+ ],
+ "shots": [
+  {
+   "name": "face",
+   "line": 1,
+   "picture": "(done) close portrait at the harbour",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.24
+   ],
+   "from": [
+    0.52,
+    0.47
+   ],
+   "to": [
+    0.52,
+    0.4
+   ],
+   "fx": "",
+   "people": true,
+   "blink": 1.45
+  },
+  {
+   "name": "field",
+   "line": 1,
+   "at": "और",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) stands in very tall sugarcane at dawn on a tropical island, a wooden hoe on his shoulder, beside him an Indian woman with long black braided hair in a deep red cotton sari, both tired but dignified, blue mountain behind, waist up",
+   "refs": "H",
+   "zoom": [
+    1.22,
+    1.06
+   ],
+   "from": [
+    0.52,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "crowd",
+   "line": 1,
+   "at": "हज़ारों",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) in front of a large crowd of Indian men and women labourers of the 1870s with cloth bundles, standing on a harbour, all looking at the viewer, golden light",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.42
+   ],
+   "fx": "",
+   "people": true
+  },
+  {
+   "name": "agent",
+   "line": 2,
+   "picture": "(done) recruiter shows the paper in the village lane",
+   "refs": "HA",
+   "zoom": [
+    1.06,
+    1.2
+   ],
+   "from": [
+    0.52,
+    0.5
+   ],
+   "to": [
+    0.48,
+    0.45
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "board",
+   "line": 2,
+   "at": "आप",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) walks up a wooden gangway to a big sailing ship with a cloth bundle on his shoulder, other Indian labourers ahead of him, seen from behind and the side, morning mist",
+   "refs": "H",
+   "zoom": [
+    1.04,
+    1.22
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45
+   ],
+   "fx": "fog",
+   "people": false
+  },
+  {
+   "name": "ship",
+   "line": 2,
+   "at": "और",
+   "picture": "(done) the ship on the big ocean",
+   "zoom": [
+    1.28,
+    1.05
+   ],
+   "from": [
+    0.55,
+    0.55
+   ],
+   "to": [
+    0.52,
+    0.5
+   ],
+   "fx": "sea.60 roll",
+   "people": false
+  },
+  {
+   "name": "island",
+   "line": 2,
+   "at": "समुंदर",
+   "picture": "A small lonely tropical island with palm trees and a white beach in the middle of an endless turquoise ocean, seen from high above, a tiny wooden sailing ship arriving, morning light",
+   "zoom": [
+    1.32,
+    1.04
+   ],
+   "from": [
+    0.5,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "sea.18 land soft nodust",
+   "people": false
+  },
+  {
+   "name": "shock",
+   "line": 2,
+   "at": "कई",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) on the deck of the ship holds the wooden railing with both hands and stares wide-eyed and shocked at a strange tropical shore, close shot",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.3
+   ],
+   "from": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.48,
+    0.33
+   ],
+   "fx": "roll2",
+   "people": true
+  },
+  {
+   "name": "fiji",
+   "line": 3,
+   "picture": "A beautiful green tropical island bay of Fiji in the 1880s with palm trees, thatched houses, steep green mountains and a wooden sailing ship at anchor, wide shot",
+   "zoom": [
+    1.06,
+    1.2
+   ],
+   "from": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.48
+   ],
+   "fx": "sea.64 wind soft",
+   "people": false
+  },
+  {
+   "name": "officer",
+   "line": 3,
+   "at": "वहाँ",
+   "picture": "A stern British colonial officer of the 1880s in a white uniform and white sun helmet stands on the veranda of a white colonial house, pointing at large green sugarcane fields, no flag",
+   "zoom": [
+    1.18,
+    1.04
+   ],
+   "from": [
+    0.42,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "cane",
+   "line": 3,
+   "at": "क्यों",
+   "picture": "Very close shot of freshly cut juicy sugarcane stalks and a wooden bowl filled with sparkling white sugar crystals on a rough wooden table, sugarcane field behind, sunlight",
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.58
+   ],
+   "fx": "wind",
+   "people": false
+  },
+  {
+   "name": "money",
+   "line": 3,
+   "at": "चीनी#2",
+   "picture": "Close shot of a pile of old shining gold coins next to a jute sack of white sugar, a white-gloved hand drops a coin on the pile, dark wooden office, warm lamp light",
+   "zoom": [
+    1.22,
+    1.06
+   ],
+   "from": [
+    0.5,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "",
+   "people": false
+  },
+  {
+   "name": "empty",
+   "line": 4,
+   "picture": "A huge empty ploughed field on a tropical island under a burning midday sun, one lonely wooden hoe standing in the red soil in front, nobody there",
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "from": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.55
+   ],
+   "fx": "heat",
+   "people": false
+  },
+  {
+   "name": "chain",
+   "line": 4,
+   "at": "ग़ुलामी",
+   "picture": "Close shot of an old rusty iron chain breaking apart in mid-air, links flying, sparks, dark background with a warm beam of light, no people",
+   "zoom": [
+    1.24,
+    1.04
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "sparks shake",
+   "people": false
+  },
+  {
+   "name": "fijians",
+   "line": 4,
+   "at": "Fiji",
+   "picture": "A proud Fijian family of the 1880s with curly black hair, in patterned bark cloth, stands in front of their thatched village house under palm trees, calm and dignified, daylight",
+   "zoom": [
+    1.04,
+    1.17
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.48
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "map",
+   "line": 4,
+   "at": "तो",
+   "picture": "The British officer in a white uniform leans over an old hand-drawn sea chart on a wooden table at night and taps on it with one finger, oil lamp light, sly thoughtful face, no readable text",
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "from": [
+    0.5,
+    0.42
+   ],
+   "to": [
+    0.48,
+    0.4
+   ],
+   "fx": "lamp",
+   "people": true
+  },
+  {
+   "name": "village",
+   "line": 5,
+   "picture": "a sly middle-aged Indian recruiter with a thin moustache, long dark coat, round black cap and leather satchel walks through a poor Indian village of the 1870s, talking to a group of villagers sitting under a big banyan tree, evening light",
+   "refs": "A",
+   "zoom": [
+    1.62,
+    1.5
+   ],
+   "from": [
+    0.72,
+    0.66
+   ],
+   "to": [
+    0.71,
+    0.62
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "dream",
+   "line": 5,
+   "at": "अच्छे",
+   "picture": "a sly middle-aged Indian recruiter with a thin moustache, long dark coat, round black cap and leather satchel puts an arm round the shoulder of the man in the orange turban and points to the bright sky with a big smile, the man looks up full of hope, village behind",
+   "refs": "HA",
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "from": [
+    0.48,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.42
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "thumb",
+   "line": 5,
+   "at": "करवा",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) presses his ink-covered thumb on a yellowed paper contract on a small wooden table, looking unsure, oil lamp light, no readable text",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "from": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.55
+   ],
+   "fx": "",
+   "people": true
+  },
+  {
+   "name": "paper",
+   "line": 6,
+   "picture": "Close shot of an old yellowed contract on a dark wooden table with a red wax seal and a blue thumb print, ink pot and feather pen beside it, oil lamp light, the writing is unreadable",
+   "zoom": [
+    1.25,
+    1.06
+   ],
+   "from": [
+    0.48,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.48
+   ],
+   "fx": "lamp",
+   "people": false
+  },
+  {
+   "name": "work",
+   "line": 6,
+   "at": "पाँच",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) cuts tall sugarcane with a curved knife, sweat on his face, burning sun, other labourers behind him, waist up",
+   "refs": "H",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "from": [
+    0.52,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "wind heat",
+   "people": true
+  },
+  {
+   "name": "home",
+   "line": 6,
+   "at": "फिर",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) stands on a beach at sunset and looks far over the ocean towards home, seen from behind and the side, footprints in the sand",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.52,
+    0.42
+   ],
+   "fx": "sea.30 land soft",
+   "people": true
+  },
+  {
+   "name": "purse",
+   "line": 6,
+   "at": "मुफ़्त",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) turns his small empty cloth purse upside down and only two copper coins fall into his palm, sad face, close shot",
+   "refs": "H",
+   "zoom": [
+    1.16,
+    1.04
+   ],
+   "from": [
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45
+   ],
+   "fx": "",
+   "people": true
+  },
+  {
+   "name": "years",
+   "line": 6,
+   "at": "पूरे",
+   "picture": "The man from the reference picture ten years older, first grey hair in his beard, faded orange turban, tired wise eyes, sits in front of a simple wooden hut on the plantation, close portrait",
+   "refs": "H",
+   "zoom": [
+    1.04,
+    1.2
+   ],
+   "from": [
+    0.5,
+    0.48
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "fx": "",
+   "people": true
+  },
+  {
+   "name": "talk",
+   "line": 7,
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) sits with four Indian labourers round a small evening fire beside the huts, they talk and one of them laughs, warm fire light",
+   "refs": "H",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "from": [
+    0.5,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "fire",
+   "people": true
+  },
+  {
+   "name": "face2",
+   "line": 7,
+   "at": "गिरमिटिया।",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl), very close portrait, looks straight at the viewer, calm and proud, tall sugarcane softly blurred behind, golden light",
+   "refs": "H",
+   "zoom": [
+    1.04,
+    1.24
+   ],
+   "from": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "lines",
+   "line": 8,
+   "picture": "Long rows of tiny crowded wooden barracks for plantation workers at dusk under a dark red stormy sky, mud and puddles, thin exhausted Indian labourers walk home, wide shot, sombre mood",
+   "zoom": [
+    1.06,
+    1.2
+   ],
+   "from": [
+    0.5,
+    0.52
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "rain",
+   "people": false
+  },
+  {
+   "name": "hell",
+   "line": 8,
+   "at": "ही",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) sits exhausted on the ground against a wooden wall at night, head in his hands, one beam of light, very dark, sombre and dignified",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "from": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.52,
+    0.42
+   ],
+   "fx": "shake1",
+   "people": false
+  },
+  {
+   "name": "back",
+   "line": 9,
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) and an Indian woman with long black braided hair in a deep red cotton sari stand hand in hand on a beach, a sailing ship leaves far away on the horizon at sunset, seen from behind",
+   "refs": "H",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "from": [
+    0.52,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "sea.40 land soft",
+   "people": true
+  },
+  {
+   "name": "family",
+   "line": 9,
+   "at": "वहीं",
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) and an Indian woman with long black braided hair in a deep red cotton sari in front of their own small wooden house on a tropical island with three laughing small children, flowers, morning light, happy",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.48
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "many",
+   "line": 9,
+   "at": "साठ",
+   "picture": "Very many Indian men and women of the 1880s in colourful turbans and cotton saris walk along a beach path from wooden ships towards green hills, seen from above, wide shot",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "from": [
+    0.45,
+    0.55
+   ],
+   "to": [
+    0.52,
+    0.48
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "old",
+   "line": 9,
+   "at": "फिर#2",
+   "picture": "The man from the reference picture as a very old man with a white beard and a faded orange turban sits on a beach at dusk and looks at the ocean, a small grandchild leans on his shoulder",
+   "refs": "H",
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.52,
+    0.48
+   ],
+   "fx": "sea.45 land soft",
+   "people": true
+  },
+  {
+   "name": "sun",
+   "line": 10,
+   "picture": "A bright sunrise breaks through dark storm clouds over a green tropical island with palm trees, strong rays of light, wide shot",
+   "zoom": [
+    1.18,
+    1.04
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.48
+   ],
+   "fx": "wind",
+   "people": false
+  },
+  {
+   "name": "steam",
+   "line": 10,
+   "at": "पहले",
+   "picture": "The same island bay a century later in the 1990s: a modern harbour town with cars, palm trees and a white parliament building on a hill, sunny day, wide shot, no text",
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "from": [
+    0.45,
+    0.48
+   ],
+   "to": [
+    0.54,
+    0.46
+   ],
+   "fx": "sea.62 soft",
+   "people": false
+  },
+  {
+   "name": "stage",
+   "line": 10,
+   "at": "Prime",
+   "picture": "An elderly dignified fictional Indian-origin statesman, seen only from behind, in a dark suit, stands at a podium on the steps of a white government building, a huge cheering mixed crowd of Indian and Fijian people in front of him, confetti, sunny day, no text",
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "from": [
+    0.5,
+    0.52
+   ],
+   "to": [
+    0.5,
+    0.47
+   ],
+   "fx": "confetti wind",
+   "people": false
+  },
+  {
+   "name": "today",
+   "line": 11,
+   "picture": "Three friends in a sunny modern street market on a tropical island today: a Fijian man, an Indian-origin young woman in a yellow kurta and a Fijian woman, laughing together, colourful fruit stalls",
+   "zoom": [
+    1.18,
+    1.05
+   ],
+   "from": [
+    0.5,
+    0.48
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "fx": "wind",
+   "people": true
+  },
+  {
+   "name": "ask",
+   "line": 12,
+   "picture": "The man from the reference picture (same face, short beard and moustache, saffron orange turban, white cotton kurta with an orange shawl) looks straight at the viewer with a warm questioning look and one open hand held out to the viewer, green island behind him, golden light, chest up",
+   "refs": "H",
+   "zoom": [
+    1.04,
+    1.18
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.46
+   ],
+   "fx": "",
+   "people": true
+  },
+  {
+   "name": "album",
+   "line": 12,
+   "at": "Comment",
+   "picture": "Hands of an old Indian grandmother and a young boy hold an old sepia family photograph of a turbaned man in front of a sailing ship, cosy modern living room, warm light, close shot",
+   "zoom": [
+    1.05,
+    1.24
+   ],
+   "from": [
+    0.52,
+    0.45
+   ],
+   "to": [
+    0.52,
+    0.48
+   ],
+   "fx": "",
+   "people": false
+  }
+ ]
+}
