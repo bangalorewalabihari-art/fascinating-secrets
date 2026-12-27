@@ -1,9 +1,9 @@
 """Gemini (this project's own free key): asks for one JSON object, checks it, moves on to the next model when one is busy or used up."""
-import json,re,time,urllib.error,urllib.request
+import base64,json,re,time,urllib.error,urllib.request
 from common import env
-MODELS=[m.strip() for m in env('MAKER_MODELS','gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash').split(',')]   # never a "lite" model for scripts
+MODELS=[m.strip() for m in env('MAKER_MODELS','gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-4-helium').split(',')]   # never a "lite" model for scripts
 SPENT=set()
-def ask(prompt,check=None,temp=.7,rounds=3):
+def ask(prompt,check=None,temp=.7,rounds=3,images=()):
     if not env('GEMINI_API_KEY'):raise RuntimeError('GEMINI_API_KEY is missing')
     errs=[]
     for i,m in enumerate(MODELS*rounds):
@@ -11,7 +11,7 @@ def ask(prompt,check=None,temp=.7,rounds=3):
         if i and i%len(MODELS)==0:time.sleep(45)
         extra=''
         for _ in range(3):
-            b={'contents':[{'role':'user','parts':[{'text':prompt+extra}]}],'generationConfig':{'responseMimeType':'application/json','temperature':temp}}
+            b={'contents':[{'role':'user','parts':[{'text':prompt+extra}]+[{'inlineData':{'mimeType':'image/jpeg','data':base64.b64encode(i).decode()}} for i in images]}],'generationConfig':{'responseMimeType':'application/json','temperature':temp}}
             try:
                 r=json.load(urllib.request.urlopen(urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',data=json.dumps(b).encode(),headers={'Content-Type':'application/json','x-goog-api-key':env('GEMINI_API_KEY')}),timeout=240))
                 j=json.loads(''.join(p.get('text','') for p in r['candidates'][0]['content']['parts'] if not p.get('thought')))
