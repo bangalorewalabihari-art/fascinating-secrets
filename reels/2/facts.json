@@ -1,0 +1,162 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "India mines less than two tonnes of gold a year (1.6 t in 2020, 1.9 t in 2019; about 1.5 t in 2024 says IIM Ahmedabad quoting the Ministry of Mines)",
+   "quotes": [
+    {
+     "src": "https://www.gold.org/goldhub/research/gold-mining-in-india-gold-market-series",
+     "quote": "2020 gold mine production was just 1.6 tonnes"
+    },
+    {
+     "src": "https://www.gold.org/goldhub/research/gold-mining-in-india-gold-market-series",
+     "quote": "boosting India’s gold output by 22% y-o-y to 1.9t"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "Indian households hold about 25,000 tonnes, more than the ten biggest central banks together",
+   "quotes": [
+    {
+     "src": "https://www.business-standard.com/finance/news/india-s-household-gold-holdings-surpass-reserves-of-top-10-central-banks-125032801144_1.html",
+     "quote": "Indian household gold reserves stand at 25,000 tonnes"
+    },
+    {
+     "src": "https://www.business-standard.com/finance/news/india-s-household-gold-holdings-surpass-reserves-of-top-10-central-banks-125032801144_1.html",
+     "quote": "Indian households now possess more gold than the collective reserves of the world’s top 10 central banks"
+    },
+    {
+     "src": "https://www.khaleejtimes.com/business/indias-24-trillion-gold-stash-outshines-global-central-banks",
+     "quote": "collectively hold an estimated 25,000 tonnes of gold"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "Muziris in Kerala: ships came with gold and left with pepper, called black gold",
+   "quotes": [
+    {
+     "src": "https://news.bbc.co.uk/1/hi/world/south_asia/4970452.stm",
+     "quote": "ships coming with gold, and going back with 'black gold'\" - pepper"
+    },
+    {
+     "src": "https://news.bbc.co.uk/1/hi/world/south_asia/4970452.stm",
+     "quote": "Muziris was a major centre for trade between Rome and southern India"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Pliny complained that India drains crores of sesterces from Rome every year",
+   "quotes": [
+    {
+     "src": "https://www.worldhistory.org/Pepper/",
+     "quote": "there is no year in which India does not drain the Roman Empire of fifty million sesterces"
+    },
+    {
+     "src": "wiki:Indo-Roman trade relations",
+     "quote": "complained about the drain of specie to India"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Roman gold coins were dug up in Pudukottai, Tamil Nadu",
+   "quotes": [
+    {
+     "src": "wiki:Indo-Roman trade relations",
+     "quote": "Roman gold coins excavated in Pudukottai"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "Kolar gave more than 800 tonnes in about 120 years and closed in 2001",
+   "quotes": [
+    {
+     "src": "https://www.gold.org/goldhub/research/gold-mining-in-india-gold-market-series",
+     "quote": "The Kolar Gold Field closed in 2001, having produced more than 800t of gold during its 120-year history"
+    },
+    {
+     "src": "wiki:Kolar Gold Fields",
+     "quote": "2001"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "India imports 700 to 900 tonnes of gold a year",
+   "quotes": [
+    {
+     "src": "https://www.khaleejtimes.com/business/indias-24-trillion-gold-stash-outshines-global-central-banks",
+     "quote": "consistently imports between 700 and 900 tonnes of gold each year"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "Owning and importing gold was heavily restricted; smuggling through Dubai grew",
+   "quotes": [
+    {
+     "src": "https://gjepc.org/solitaire/?p=36685",
+     "quote": "Gold ownership and imports were heavily restricted, pushing the industry underground and fuelling rampant smuggling"
+    },
+    {
+     "src": "https://gjepc.org/solitaire/?p=36685",
+     "quote": "India’s restrictive policies also helped Dubai emerge as a major global gold trading hub"
+    },
+    {
+     "src": "wiki:The Gold (Control) Act, 1968",
+     "quote": "smuggl"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "1991: foreign exchange was nearly gone",
+   "quotes": [
+    {
+     "src": "wiki:1991 Indian economic crisis",
+     "quote": "three weeks"
+    },
+    {
+     "src": "https://www.business-standard.com/article/opinion/when-gold-saved-the-day-for-india-113090401144_1.html",
+     "quote": "To meet the unprecedented BoP crisis"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "1991: 20 tonnes confiscated from smugglers went out first, then about 47 tonnes were airlifted and pledged",
+   "quotes": [
+    {
+     "src": "https://www.business-standard.com/article/opinion/1991-recap-van-with-gold-on-the-way-to-boe-broke-down-at-tardeo-mumbai-121062100363_1.html",
+     "quote": "20 tonnes ofgold confiscated from smugglers"
+    },
+    {
+     "src": "https://www.business-standard.com/article/opinion/when-gold-saved-the-day-for-india-113090401144_1.html",
+     "quote": "confiscated gold held by the Government to raise foreign exchange resources"
+    },
+    {
+     "src": "https://www.business-standard.com/article/opinion/when-gold-saved-the-day-for-india-113090401144_1.html",
+     "quote": "pledged 46.91 tonnes of gold with the Bank of Japan (BoJ) and the Bank of England"
+    },
+    {
+     "src": "https://www.business-standard.com/article/opinion/when-gold-saved-the-day-for-india-113090401144_1.html",
+     "quote": "to airlift the gold to the BoE"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "The pledge loan was repaid between September and November 1991",
+   "quotes": [
+    {
+     "src": "https://www.business-standard.com/article/opinion/when-gold-saved-the-day-for-india-113090401144_1.html",
+     "quote": "This loan was redeemed by the Reserve Bank by repayment between September and"
+    }
+   ]
+  }
+ ]
+}

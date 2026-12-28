@@ -26,7 +26,15 @@ def wiki(**k):
 host=lambda u:'.'.join(re.sub(r'^www\d?\.','',urllib.parse.urlparse(u).netloc.lower()).split('.')[-3:])
 norm=lambda s:re.sub(r'[^a-z0-9]+',' ',s.lower()).strip()
 BADHOST=re.compile(r'wikipedia|wikidata|wikimedia|archive\.org|google|youtube|facebook|twitter|x\.com|instagram|doi\.org|jstor|worldcat|amazon|reddit|quora|pinterest|blogspot|wordpress')
-def collect(queries,must,most=14):
+def useful(x,M,room=9000):
+    """the passages of a long page that speak about the subject, in their order"""
+    if len(x)<=room:return x
+    W=[x[i:i+700] for i in range(0,len(x),700)];R=sorted(range(len(W)),key=lambda i:-(sum(min(W[i].lower().count(m),3) for m in M)+(.5 if re.search(r'\d',W[i]) else 0)+(1 if i==0 else 0)));keep=sorted(R[:room//700]);o='';last=-1
+    for i in keep:o+=('' if i==last+1 else ' ... ')+W[i];last=i
+    return o
+def shingles(x):w=norm(x).split();return {' '.join(w[i:i+7]) for i in range(0,max(1,len(w)-7),3)}|{' '.join(w[i:i+7]) for i in range(1,max(1,len(w)-7),3)}|{' '.join(w[i:i+7]) for i in range(2,max(1,len(w)-7),3)}
+def same(a,b):A,B=shingles(a),shingles(b);return len(A&B)>.12*min(len(A),len(B))
+def collect(queries,must,most=16):
     """queries = searches, must = words of the subject. Returns {letter: {url, site, text}}"""
     T=[]
     for q in queries:
@@ -36,16 +44,16 @@ def collect(queries,must,most=14):
     for t in T[:9]:
         x=' '.join(v.get('extract','') for v in wiki(action='query',prop='extracts',explaintext=1,titles=t).get('query',{}).get('pages',{}).values());x=re.sub(r'\s+',' ',x)
         if len(x)<1500 or not any(m in x.lower() for m in M):continue
-        P.append(dict(url='https://en.wikipedia.org/wiki/'+t.replace(' ','_'),site='wikipedia.org',text=x[:30000]))
+        P.append(dict(url='https://en.wikipedia.org/wiki/'+t.replace(' ','_'),site='wikipedia.org',text=useful(x,M)))
         for u in wiki(action='parse',page=t,prop='externallinks').get('parse',{}).get('externallinks',[]):
             u='https:'+u if u.startswith('//') else u;h=host(u)
             if u.startswith('http') and not BADHOST.search(u) and not re.search(r'\.(pdf|jpg|png|xlsx?|zip)($|\?)',u,re.I):L.setdefault(h,[]).append(u)
     rank=lambda h:(0 if re.search(r'\.gov|\.gov\.|\.edu|\.ac\.|\.int$|un\.org|worldbank|imf\.org|britannica|bbc|reuters|history|museum',h) else 1)
-    C=[u for h in sorted(L,key=rank) for u in L[h][:2]][:48];score=lambda x:sum(min(x.lower().count(m),12) for m in M)
-    R=[dict(url=u,site=host(u),text=x[:20000]) for u,x in zip(C,ThreadPoolExecutor(12).map(lambda u:text(get(u,timeout=12)),C)) if len(x)>1500 and score(x)>=4 and sum(m in x.lower() for m in M)>=min(3,len(M))]
+    hit=lambda u:-sum(m in u.lower() for m in M);C=[u for h in sorted(L,key=lambda h:(min(map(hit,L[h])),rank(h))) for u in sorted(L[h],key=hit)[:2]][:60];score=lambda x:sum(min(x.lower().count(m),12) for m in M)
+    R=[dict(url=u,site=host(u),text=useful(x,M)) for u,x in zip(C,ThreadPoolExecutor(12).map(lambda u:text(get(u,timeout=12)),C)) if len(x)>1500 and score(x)>=4 and sum(m in x.lower() for m in M)>=min(3,len(M))]
     R.sort(key=lambda p:-score(p['text']));seen={};O=[]
     for p in R:
-        if any(p['text'][:3000]==o['text'][:3000] for o in O):continue
+        if any(same(p['text'],o['text']) for o in O+P):continue
         seen[p['site']]=seen.get(p['site'],0)+1
         if seen[p['site']]<=2:O.append(p)
     return {chr(65+i):p for i,p in enumerate(P[:7]+O[:most-min(len(P),7)])}
