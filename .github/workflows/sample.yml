@@ -1,0 +1,63 @@
+# Joins the sample of reel 2 in the cloud, laptop off: colour, lips, graphics, captions, sound, checks. Posts nothing.
+# Starts by itself whenever a clip run ends; waits (and asks for missing clips) until all are there.
+name: sample
+on:
+  workflow_dispatch:
+    inputs:
+      fill: {description: "1 = still pictures for missing clips (test)", default: "0", type: string}
+  workflow_run:
+    workflows: ["live clip test"]
+    types: [completed]
+permissions:
+  contents: read
+  actions: write
+concurrency: {group: sample, cancel-in-progress: false}
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: clips
+        id: c
+        env: {FILL: "${{ inputs.fill }}"}
+        run: |
+          sudo apt-get update -q >/dev/null; sudo apt-get install -y -q ffmpeg >/dev/null 2>&1
+          python3 test/collect.py
+      - uses: actions/setup-python@v5
+        if: steps.c.outputs.ready == '1'
+        with: {python-version: '3.11'}
+      - name: tools
+        if: steps.c.outputs.ready == '1'
+        env: {PACK_KEY: "${{ secrets.PACK_KEY }}"}
+        run: |
+          set -e
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:PACK_KEY -in secure/pack.enc | tar -xf -
+          for f in voice bed; do ffmpeg -v error -y -i work/2/$f.flac work/2/$f.wav; done
+          git clone -q https://github.com/TMElyralab/MuseTalk mt && git -C mt checkout -q 0a89dec45a0192b824e3cf4daf96c239440c5ed8
+          mkdir -p mt/models/{musetalkV15,sd-vae,whisper}; H=https://huggingface.co
+          g(){ curl -sfL --retry 3 -o mt/models/$1 $H/$2; }
+          g musetalkV15/unet.pth TMElyralab/MuseTalk/resolve/main/musetalkV15/unet.pth & g musetalkV15/musetalk.json TMElyralab/MuseTalk/resolve/main/musetalkV15/musetalk.json &
+          g sd-vae/config.json stabilityai/sd-vae-ft-mse/resolve/main/config.json & g sd-vae/diffusion_pytorch_model.bin stabilityai/sd-vae-ft-mse/resolve/main/diffusion_pytorch_model.bin &
+          for f in config.json preprocessor_config.json pytorch_model.bin; do g whisper/$f openai/whisper-tiny/resolve/main/$f & done
+          pip install -q torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers==0.30.2 transformers==4.39.2 accelerate==0.28.0 einops==0.8.2 librosa==0.11.0 mediapipe==0.10.21 numpy==1.26.4 omegaconf huggingface_hub==0.24.7 playwright pillow
+          wait; ls mt/models/*; google-chrome --version
+      - name: colour and lips
+        if: steps.c.outputs.ready == '1'
+        run: |
+          set -e; mkdir -p work/ok
+          for f in work/raw/*.mp4; do python maker/tone.py $f work/ok/$(basename $f) & done; wait
+          s=$(date +%s); python test/sample.py say work/say.wav
+          MUSETALK=$PWD/mt python maker/lips.py work/ok/pliny.mp4 work/say.wav work/l.mp4; mv work/l.mp4 work/ok/pliny.mp4; echo "LIPS $(( $(date +%s)-s )) s"
+      - name: join and check
+        if: steps.c.outputs.ready == '1'
+        run: |
+          set -e; s=$(date +%s); python test/sample.py work/ok; echo "JOIN $(( $(date +%s)-s )) s"
+          mkdir -p o; cp work/s/sample.mp4 o/
+          ffmpeg -v error -y -i o/sample.mp4 -vf "fps=1,scale=240:-1,tile=9x4" -frames:v 1 o/sheet.jpg
+          ffmpeg -hide_banner -nostats -i o/sample.mp4 -af ebur128=peak=true -f null - 2>&1 | tail -14 | grep -E "I:|Peak:"; ls -la o
+      - uses: actions/upload-artifact@v4
+        if: steps.c.outputs.ready == '1'
+        with: {name: "${{ inputs.fill == '1' && 'sample_test' || 'sample' }}", path: o, retention-days: 14}
