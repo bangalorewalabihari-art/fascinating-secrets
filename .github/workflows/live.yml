@@ -11,11 +11,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {id: bank,  pic: bank, w: 704, h: 1280, n: 73, vae: tiny, p: "The man in the grey suit walks slowly toward the camera between the shelves, turns his head left and right and looks at the gold bars in amazement, his mouth says wow, light glints on the gold, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
-          - {id: load,  pic: load, w: 704, h: 1280, n: 73, vae: tiny, p: "The two men walk up the gangplank toward the camera with natural steps, carrying the heavy sacks on their shoulders, they turn to each other and laugh while talking, clothes sway, waves move, palm leaves move in the wind, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
-          - {id: feast,  pic: feast, w: 704, h: 1280, n: 73, vae: tiny, p: "The Roman man sprinkles pepper over the food, tastes it and nods with delight while he talks to the lady, she laughs and moves her hand, they blink, oil lamp flames flicker, slow camera push in. Sharp stable faces, high quality 3D animated film."}
-          - {id: pepper,  pic: pepper, w: 704, h: 1280, n: 73, vae: tiny, p: "The hands let black peppercorns fall into the open sack, the peppercorns keep falling and bounce, fingers move, dust floats in the light, light glints on the gold coins, slow camera push in. Sharp stable faces, high quality 3D animated film."}
-          - {id: dig,  pic: dig, w: 704, h: 1280, n: 73, vae: tiny, p: "The kneeling farmer lifts the clay pot full of gold coins and looks at it with wide eyes, some coins fall down, he turns to his wife and speaks excitedly, she takes a step closer and speaks, palm leaves move, slow camera push in. Sharp stable faces, high quality 3D animated film."}
+          - {id: port_mid, pic: port, w: 576, h: 1024, n: 73, vae: tiny, p: "The two men walk forward along the wooden jetty toward the camera with natural steps, they turn to each other and talk, clothes sway, water moves, palm leaves move in the wind, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
+          - {id: nani_mid, pic: nani, w: 576, h: 1024, n: 73, vae: tiny, p: "The grandmother talks and smiles warmly while she lifts the gold necklace, she blinks and moves her head, the girl looks at it, smiles and answers, light glints on the gold, slow camera push in. Sharp stable faces, high quality 3D animated film."}
     steps:
       - uses: actions/checkout@v4
       - name: files
