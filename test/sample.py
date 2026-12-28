@@ -4,7 +4,7 @@ import sys,os,subprocess;os.chdir(os.path.join(os.path.dirname(os.path.abspath(_
 from concurrent.futures import ThreadPoolExecutor
 SRC=sys.argv[1];O='work/s';os.makedirs(O,exist_ok=True);T=load('work/2/times.json');W=lambda l,a:caps.when(T,dict(line=l,at=a));A0,Z=T['starts'][1]-.1,T['ends'][4]+.2;C='#0a86c8'
 R=dict(type='route',c='#19d3ff',lon0=5,lon1=85,lat0=0,lat1=50,zoom=1.25,go=.35,sail=2.0,**{'from':'रोम'},dest='केरल',way=[[12.3,41.7],[15.4,37.6],[22,34.5],[29.8,31.5],[32.6,29.6],[35.8,23.8],[39.5,17.5],[43.2,12.7],[51,12.6],[62,11.5],[76.0,10.0]])
-Q=[('nani',A0,W(2,'अंदाज़न'),None),('nani2',W(2,'अंदाज़न'),W(2,'दुनिया'),dict(type='count',c=C,to=25000,top='भारतीय परिवारों के पास',unit='टन सोना')),('bank',W(2,'दुनिया'),W(3,'सोचिए'),dict(type='plate',c=C,top='इनसे भी ज़्यादा',unit='10 सबसे बड़े सरकारी बैंक')),
+Q=[('nani',A0,W(2,'अंदाज़न'),None),('nani2',W(2,'अंदाज़न'),W(2,'दुनिया'),dict(type='count',c=C,to=25000,top='भारतीय परिवारों के पास',unit='टन सोना')),('bank',W(2,'दुनिया'),W(3,'सोचिए'),dict(type='plate',c=C,top='इनसे भी ज़्यादा',unit='10 सबसे बड़े सरकारी बैंक',y=100)),
 ('port',W(3,'सोचिए'),W(3,'सामने'),dict(type='plate',c=C,top='केरल',unit='2000 साल पहले')),('route',W(3,'सामने'),W(3,'और'),R),('load',W(3,'और'),W(4,'मिर्च'),None),('feast',W(4,'मिर्च'),W(4,'तभी'),None),('pepper',W(4,'तभी'),W(5,'रोम'),dict(type='plate',c=C,top='काला सोना',unit='काली मिर्च का दूसरा नाम',y=250)),
 ('pliny',W(5,'रोम'),W(5,'सबूत'),dict(type='plate',c=C,top='प्लिनी',unit='लेखक',y=170)),('dig',W(5,'सबूत'),Z,dict(type='plate',c=C,top='सबूत मिला!',unit='तमिलनाडु की ज़मीन में'))]
 CUT={'nani2':('nani','crop=iw*.56:ih*.56:iw*.3:ih*.38,')}   # second look at the same clip, closer: a number must never cover a face
