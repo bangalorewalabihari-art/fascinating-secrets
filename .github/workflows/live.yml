@@ -11,12 +11,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {id: port_hd,  pic: port, w: 704, h: 1280, n: 49, vae: full, p: "The two men walk forward along the wooden jetty toward the camera, natural steps, they turn to each other and talk, cloak and dhoti sway, porters work behind them, the sail moves gently in the wind, small waves, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
-          - {id: port_hd2,  pic: port, w: 704, h: 1280, n: 73, vae: tiny, p: "The two men walk forward along the wooden jetty toward the camera, natural steps, they turn to each other and talk, cloak and dhoti sway, porters work behind them, the sail moves gently in the wind, small waves, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
-          - {id: pliny_hd,  pic: pliny, w: 704, h: 1280, n: 73, vae: full, p: "The old Roman writer speaks angrily straight to the camera, his lips and jaw move as he talks, eyebrows move, he blinks, small natural head movements, he lifts one hand, the oil lamp flame flickers, static camera. Sharp stable face, high quality 3D animated film."}
-          - {id: pliny_hd2,  pic: pliny, w: 704, h: 1280, n: 73, vae: tiny, p: "The old Roman writer speaks angrily straight to the camera, his lips and jaw move as he talks, eyebrows move, he blinks, small natural head movements, he lifts one hand, the oil lamp flame flickers, static camera. Sharp stable face, high quality 3D animated film."}
-          - {id: nani_hd,  pic: nani, w: 704, h: 1280, n: 73, vae: full, p: "The grandmother talks and smiles warmly while she lifts the gold necklace toward her granddaughter, the young woman smiles and gently touches the necklace, natural body movement, they blink, soft light, slow camera push in. Sharp stable faces, high quality 3D animated film."}
-          - {id: nani_hd2,  pic: nani, w: 704, h: 1280, n: 73, vae: tiny, p: "The grandmother talks and smiles warmly while she lifts the gold necklace toward her granddaughter, the young woman smiles and gently touches the necklace, natural body movement, they blink, soft light, slow camera push in. Sharp stable faces, high quality 3D animated film."}
+          - {id: bank,  pic: bank, w: 704, h: 1280, n: 73, vae: tiny, p: "The man in the grey suit walks slowly toward the camera between the shelves, turns his head left and right and looks at the gold bars in amazement, his mouth says wow, light glints on the gold, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
+          - {id: load,  pic: load, w: 704, h: 1280, n: 73, vae: tiny, p: "The two men walk up the gangplank toward the camera with natural steps, carrying the heavy sacks on their shoulders, they turn to each other and laugh while talking, clothes sway, waves move, palm leaves move in the wind, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
+          - {id: feast,  pic: feast, w: 704, h: 1280, n: 73, vae: tiny, p: "The Roman man sprinkles pepper over the food, tastes it and nods with delight while he talks to the lady, she laughs and moves her hand, they blink, oil lamp flames flicker, slow camera push in. Sharp stable faces, high quality 3D animated film."}
+          - {id: pepper,  pic: pepper, w: 704, h: 1280, n: 73, vae: tiny, p: "The hands let black peppercorns fall into the open sack, the peppercorns keep falling and bounce, fingers move, dust floats in the light, light glints on the gold coins, slow camera push in. Sharp stable faces, high quality 3D animated film."}
+          - {id: dig,  pic: dig, w: 704, h: 1280, n: 73, vae: tiny, p: "The kneeling farmer lifts the clay pot full of gold coins and looks at it with wide eyes, some coins fall down, he turns to his wife and speaks excitedly, she takes a step closer and speaks, palm leaves move, slow camera push in. Sharp stable faces, high quality 3D animated film."}
     steps:
       - uses: actions/checkout@v4
       - name: files
@@ -39,7 +38,7 @@ jobs:
           ffmpeg -v error -y -i test/live/$PIC.jpg -vf "scale=$W:$H:force_original_aspect_ratio=increase,crop=$W:$H" in.png
           D="--vae m/vae.safetensors --vae-tiling --vae-tile-size 256x256"; [ $VAE = tiny ] && D="--vae m/vae.safetensors --tae m/tiny.safetensors"
           s=$(date +%s)
-          $C -M vid_gen --diffusion-model m/wan.gguf --t5xxl m/t5.gguf $D -i in.png -p "$P" --cfg-scale 1 --steps 4 --sampling-method euler --flow-shift 5 -W $W -H $H --video-frames $N --fps 24 --diffusion-fa --mmap -t $(nproc) -s 7 -v -o out.avi 2>&1 | tr '\r' '\n' | grep -vE "^\s*$|tensor|\[DEBUG" | tail -90
+          $C -M vid_gen --diffusion-model m/wan.gguf --t5xxl m/t5.gguf $D -i in.png -p "$P" --cfg-scale 1 --steps 4 --sampling-method euler --flow-shift 5 -W $W -H $H --video-frames $N --fps 24 --diffusion-fa --mmap -t $(nproc) -s 7 -v -o out.avi 2>&1 | tr '\r' '\n' | grep --line-buffered -E "completed|it - ETA|s/it|rror" 
           echo "TOTAL $(( $(date +%s)-s )) s"; mkdir -p o; ffmpeg -v error -y -i out.avi -c:v libx264 -crf 14 -pix_fmt yuv420p o/$ID.mp4; ls -la o
       - uses: actions/upload-artifact@v4
         with: {name: "${{ matrix.id }}", path: o, retention-days: 3}
