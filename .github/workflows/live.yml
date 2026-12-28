@@ -6,15 +6,17 @@ permissions:
 jobs:
   clip:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 200
     strategy:
       fail-fast: false
       matrix:
         include:
-          - {id: port_480,  pic: port,  w: 480, h: 832, n: 49, vae: full, p: "The two men walk forward along the wooden jetty toward the camera, legs and arms moving naturally, they turn to each other and talk, cloth and cloak sway, porters carry sacks behind them, the ship sail moves in the wind, waves roll, the camera glides slowly backwards."}
-          - {id: port_fast, pic: port,  w: 384, h: 672, n: 49, vae: tiny, p: "The two men walk forward along the wooden jetty toward the camera, legs and arms moving naturally, they turn to each other and talk, cloth and cloak sway, porters carry sacks behind them, the ship sail moves in the wind, waves roll, the camera glides slowly backwards."}
-          - {id: pliny_480, pic: pliny, w: 480, h: 832, n: 49, vae: tiny, p: "The old Roman writer speaks angrily straight to the camera, his mouth opens and closes as he talks, eyebrows move, he blinks, small head movements, he raises one hand, the oil lamp flame flickers, static camera."}
-          - {id: nani_long, pic: nani,  w: 480, h: 832, n: 81, vae: tiny, p: "The grandmother lifts the gold necklace and puts it around her granddaughter's neck while talking and smiling, the young woman laughs and touches the necklace, natural body movement, soft light, slow camera push in."}
+          - {id: port_hd,  pic: port, w: 704, h: 1280, n: 49, vae: full, p: "The two men walk forward along the wooden jetty toward the camera, natural steps, they turn to each other and talk, cloak and dhoti sway, porters work behind them, the sail moves gently in the wind, small waves, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
+          - {id: port_hd2,  pic: port, w: 704, h: 1280, n: 73, vae: tiny, p: "The two men walk forward along the wooden jetty toward the camera, natural steps, they turn to each other and talk, cloak and dhoti sway, porters work behind them, the sail moves gently in the wind, small waves, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."}
+          - {id: pliny_hd,  pic: pliny, w: 704, h: 1280, n: 73, vae: full, p: "The old Roman writer speaks angrily straight to the camera, his lips and jaw move as he talks, eyebrows move, he blinks, small natural head movements, he lifts one hand, the oil lamp flame flickers, static camera. Sharp stable face, high quality 3D animated film."}
+          - {id: pliny_hd2,  pic: pliny, w: 704, h: 1280, n: 73, vae: tiny, p: "The old Roman writer speaks angrily straight to the camera, his lips and jaw move as he talks, eyebrows move, he blinks, small natural head movements, he lifts one hand, the oil lamp flame flickers, static camera. Sharp stable face, high quality 3D animated film."}
+          - {id: nani_hd,  pic: nani, w: 704, h: 1280, n: 73, vae: full, p: "The grandmother talks and smiles warmly while she lifts the gold necklace toward her granddaughter, the young woman smiles and gently touches the necklace, natural body movement, they blink, soft light, slow camera push in. Sharp stable faces, high quality 3D animated film."}
+          - {id: nani_hd2,  pic: nani, w: 704, h: 1280, n: 73, vae: tiny, p: "The grandmother talks and smiles warmly while she lifts the gold necklace toward her granddaughter, the young woman smiles and gently touches the necklace, natural body movement, they blink, soft light, slow camera push in. Sharp stable faces, high quality 3D animated film."}
     steps:
       - uses: actions/checkout@v4
       - name: files
@@ -22,7 +24,7 @@ jobs:
           set -e
           nproc; free -g | head -2; lscpu | grep -E "Model name|avx512f" | cut -c1-90; df -h . | tail -1
           mkdir m sd; H=https://huggingface.co
-          curl -sfL -o m/wan.gguf $H/hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF/resolve/main/Wan2_2-TI2V-5B-Turbo-Q4_K_M.gguf &
+          curl -sfL -o m/wan.gguf $H/hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF/resolve/main/Wan2_2-TI2V-5B-Turbo-Q8_0.gguf &
           curl -sfL -o m/t5.gguf $H/city96/umt5-xxl-encoder-gguf/resolve/main/umt5-xxl-encoder-Q4_K_M.gguf &
           curl -sfL -o m/vae.safetensors $H/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors &
           curl -sfL -o m/tiny.safetensors $H/Kijai/WanVideo_comfy/resolve/main/taew2_2.safetensors &
@@ -35,7 +37,7 @@ jobs:
           set -o pipefail
           C=$(find sd -name 'sd-cli' | head -1); chmod +x $C; export LD_LIBRARY_PATH=$(dirname $C)
           ffmpeg -v error -y -i test/live/$PIC.jpg -vf "scale=$W:$H:force_original_aspect_ratio=increase,crop=$W:$H" in.png
-          D="--vae m/vae.safetensors --vae-tiling"; [ $VAE = tiny ] && D="--vae m/vae.safetensors --tae m/tiny.safetensors"
+          D="--vae m/vae.safetensors --vae-tiling --vae-tile-size 256x256"; [ $VAE = tiny ] && D="--vae m/vae.safetensors --tae m/tiny.safetensors"
           s=$(date +%s)
           $C -M vid_gen --diffusion-model m/wan.gguf --t5xxl m/t5.gguf $D -i in.png -p "$P" --cfg-scale 1 --steps 4 --sampling-method euler --flow-shift 5 -W $W -H $H --video-frames $N --fps 24 --diffusion-fa --mmap -t $(nproc) -s 7 -v -o out.avi 2>&1 | tr '\r' '\n' | grep -vE "^\s*$|tensor|\[DEBUG" | tail -90
           echo "TOTAL $(( $(date +%s)-s )) s"; mkdir -p o; ffmpeg -v error -y -i out.avi -c:v libx264 -crf 14 -pix_fmt yuv420p o/$ID.mp4; ls -la o
