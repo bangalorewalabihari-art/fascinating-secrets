@@ -21,7 +21,7 @@ def wiki(**k):
         except urllib.error.HTTPError as e:
             if e.code not in(429,500,502,503,504):return {}
             time.sleep(min(70,int(e.headers.get('retry-after') or 0)+2+5*a))
-        except (OSError,ValueError):time.sleep(4)
+        except Exception:time.sleep(4)
     raise RuntimeError('Wikipedia gave no answer')
 host=lambda u:'.'.join(re.sub(r'^www\d?\.','',urllib.parse.urlparse(u).netloc.lower()).split('.')[-3:])
 norm=lambda s:re.sub(r'[^a-z0-9]+',' ',s.lower()).strip()

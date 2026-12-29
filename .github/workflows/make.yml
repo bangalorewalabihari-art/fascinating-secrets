@@ -45,7 +45,7 @@ jobs:
           python3 maker/run.py clip "$N"
   finish:
     needs: [prepare, clips]
-    if: always() && needs.prepare.result == 'success'
+    if: "!cancelled() && needs.prepare.result == 'success'"
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
