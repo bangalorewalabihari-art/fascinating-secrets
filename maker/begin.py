@@ -8,7 +8,7 @@ def main(i):
     f=f'reels/{i}/script.json';D=f'work/{i}';os.makedirs(D,exist_ok=True)
     if not os.path.exists(f):sh(sys.executable,'maker/script.py',i)
     shutil.copy(f,D+'/script.json');S=J(f);save(D+'/reel.json',dict(id=int(i),lines=S['lines'],say=S.get('say',{}),hear=S.get('hear',{}),music_from=58))
-    sh(sys.executable,'maker/voice.py',D);sh(sys.executable,'maker/plan.py',D);sh(sys.executable,'maker/shots.py',D)
+    sh(sys.executable,'maker/voice.py',D);g=f'reels/{i}/plan.json';shutil.copy(g,D+'/plan.json') if os.path.exists(g) else sh(sys.executable,'maker/plan.py',D);sh(sys.executable,'maker/shots.py',D)
     sh('ffmpeg','-v','error','-y','-i',D+'/voice.wav',D+'/voice.flac');P=J(D+'/plan.json')
     with zipfile.ZipFile('work/pack.zip','w',zipfile.ZIP_STORED) as z:
         for x in('script.json','times.json','plan.json','voice.flac','shots/cover.jpg',*(f"shots/{s['n']}.jpg" for s in P['scenes'] if s.get('pic'))):z.write(f'{D}/{x}',x)
