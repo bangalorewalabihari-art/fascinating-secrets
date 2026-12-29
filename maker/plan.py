@@ -37,6 +37,10 @@ def main(D):
     n=round(T['dur']/3);ex=load(ROOT+'/reels/2/plan.json');A={plain(w) for l in T['words'] for w,_ in l}
     W='\n'.join(f'{i}. ({T["starts"][i-1]:.1f} to {T["ends"][i-1]:.1f} s) '+' '.join(f'{w}[{t:.1f}]' for w,t in l) for i,l in enumerate(T['words'],1))
     def ok(j):
+        short=lambda x:re.sub('[^a-z0-9]','',str(x).lower())[:12]
+        for s in j.get('scenes',[]):
+            s['n']=short(s.get('n'))
+            if s.get('use'):s['use']=short(s['use'])
         e=[];Q=j.get('scenes',[]);N=[s.get('n') for s in Q];pics=[s for s in Q if s.get('pic')];G=[s['g'] for s in Q if s.get('g')]
         if len(set(N))<len(N) or any(not re.fullmatch('[a-z0-9]{2,12}',x or '') for x in N):e.append('every scene needs its own short lower-case name "n"')
         if abs(len(Q)-n)>4:e.append(f'{len(Q)} scenes, about {n} are needed')

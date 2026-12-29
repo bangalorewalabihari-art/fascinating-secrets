@@ -12,7 +12,7 @@ def text(h):return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',re.sub(
 def wiki(**k):
     """Wikipedia asks for a slow pace: one call a second, and it is obeyed when it says how long to wait"""
     u='https://en.wikipedia.org/w/api.php?'+urllib.parse.urlencode(dict(format='json',redirects=1,maxlag=5,**k))
-    for a in range(5):
+    for a in range(9):
         time.sleep(1)
         try:
             with urllib.request.urlopen(urllib.request.Request(u,headers=BOT),timeout=30) as r:j=json.load(r)
