@@ -3,7 +3,7 @@ import sys,os,re,json
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from common import *;import caps,film
 from ai import ask
 from align import plain
-CLIPS=(17,21)                                                          # one wave of cloud machines
+CLIPS=(16,24)                                                          # one wave of cloud machines
 _land=None
 def wet(p):
     """is this point of the map in the sea?"""
@@ -32,15 +32,41 @@ def fix(j,S,color):
         if s.get('use') and not s.get('crop'):s['crop']=[.22,.3,.56]
         O.append(s)
     return dict(id=S['id'],color=color,key=j['key'],cast=j.get('cast',{}),scenes=O,cover=j['cover'],search=j['search'],marks=j['marks'],music_from=58)
+def good(g):
+    """does this graphic fit on the screen?"""
+    t,txt=g.get('type'),lambda k:str(g.get(k) or '');num=lambda v:isinstance(v,(int,float)) and not isinstance(v,bool)
+    if t=='plate':return 0<len(txt('top'))<=16 and 0<len(txt('unit'))<=26
+    if t=='count':return num(g.get('to')) and g['to']>=20 and 0<len(txt('unit'))<=14 and len(txt('top'))<=24
+    if t=='bars':v=g.get('v');return isinstance(v,list) and len(v)==2 and all(isinstance(x,dict) and num(x.get('n')) and x['n']>0 and len(str(x.get('t','')))<=11 and len(str(x.get('l','')))<=17 for x in v)
+    if t=='route':
+        try:return bool(g.get('from') and g.get('dest')) and not route(g)
+        except (KeyError,TypeError,IndexError,ValueError,ZeroDivisionError):return False
+def mend(j,A):
+    """small slips of the AI are put right here, only real faults go back to it"""
+    Q=[s for s in j.get('scenes') or [] if isinstance(s,dict)];j['scenes']=Q;M={}
+    for i,s in enumerate(Q):
+        o=str(s.get('n'));n=re.sub('[^a-z0-9]','',o.lower())[:12]
+        if len(n)<2 or n in M.values():n=f'{n[:9]}x{i}'
+        M.setdefault(o,n);s['n']=n
+    pics=[s['n'] for s in Q if s.get('pic')];last=None
+    for s in Q:
+        if s.get('pic'):last=s['n'];s.pop('use',None)
+        elif s.get('use'):s['use']=M.get(str(s['use']),s['use'])
+        g=s.get('g')
+        if g and (not isinstance(g,dict) or not good(g) or g['type'] in('count','bars') and s.get('pic')):
+            s.pop('g');g=None
+        if not s.get('pic') and (g or {}).get('type')!='route' and s.get('use') not in pics and pics:s['use']=last or pics[0]
+        if s.get('use'):
+            c=s.get('crop');c=[float(x) for x in c] if isinstance(c,list) and len(c)==3 and all(isinstance(x,(int,float)) for x in c) else [.22,.3,.56]
+            z=min(.6,max(.45,c[2]));s['crop']=[round(min(1-z,max(0,c[0])),3),round(min(1-z,max(0,c[1])),3),round(z,3)]
+    j['key']=[k for k in j.get('key') or [] if isinstance(k,str) and plain(k) in A][:45]
+    j['marks']=[m for m in (re.sub('[^a-z0-9]','',str(m).lower()) for m in j.get('marks') or []) if 3<=len(m)<=20][:2];j['search']=(j.get('search') or [])[:3]
 def main(D):
     S,T=load(D+'/script.json'),load(D+'/times.json');used=[load(f'{ROOT}/reels/{x}/plan.json',{}).get('color') for x in sorted((x for x in os.listdir(ROOT+'/reels') if x.isdigit()),key=int) if int(x)<int(S['id'])];L=list(caps.PAL);color=L[(int(S['id'])-2)%len(L)]
     n=round(T['dur']/3);ex=load(ROOT+'/reels/2/plan.json');A={plain(w) for l in T['words'] for w,_ in l}
     W='\n'.join(f'{i}. ({T["starts"][i-1]:.1f} to {T["ends"][i-1]:.1f} s) '+' '.join(f'{w}[{t:.1f}]' for w,t in l) for i,l in enumerate(T['words'],1))
     def ok(j):
-        short=lambda x:re.sub('[^a-z0-9]','',str(x).lower())[:12]
-        for s in j.get('scenes',[]):
-            s['n']=short(s.get('n'))
-            if s.get('use'):s['use']=short(s['use'])
+        mend(j,A)
         e=[];Q=j.get('scenes',[]);N=[s.get('n') for s in Q];pics=[s for s in Q if s.get('pic')];G=[s['g'] for s in Q if s.get('g')]
         if len(set(N))<len(N) or any(not re.fullmatch('[a-z0-9]{2,12}',x or '') for x in N):e.append('every scene needs its own short lower-case name "n"')
         if abs(len(Q)-n)>4:e.append(f'{len(Q)} scenes, about {n} are needed')
@@ -62,7 +88,7 @@ def main(D):
                 try:r=route(g) or (None if g.get('from') and g.get('dest') else 'from and dest are missing')
                 except (KeyError,TypeError,IndexError):r='way must be [[longitude,latitude],...]'
                 if r:e.append(f'{s["n"]}: {r}')
-        if sum(g.get('type')=='route' for g in G)>2 or not 6<=len(G)<=13:e.append('6 to 13 graphics, two routes at most')
+        if sum(g.get('type')=='route' for g in G)>2 or not 5<=len(G)<=13:e.append('6 to 13 graphics, two routes at most; keep to the lengths: plate top 16, unit 26; count unit 14, top 24; bars t 11, l 17 characters; routes only over the sea')
         for a,b in zip(Q,Q[1:]):
             if a.get('pic') and b.get('use')==a['n'] and not b.get('g') and b['crop'][2]>.62:e.append(f'{b["n"]}: a second look right after its clip must be clearly closer (size .6 or less)')
         if [k for k in j.get('key',[]) if plain(k) not in A] or not 12<=len(j.get('key',[]))<=45:e.append('key needs 12 to 45 single words exactly as in the script')

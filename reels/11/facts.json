@@ -1,0 +1,174 @@
+{
+ "facts": [
+  {
+   "id": 3,
+   "fact": "Qatar shares ownership of the North Field, the world's largest natural gas field, with Iran.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "It is by far the world's largest natural gas field, with ownership of the field shared between Iran and Qatar."
+    },
+    {
+     "src": "H",
+     "quote": "The giant Gulf gasfield, which Doha calls the North Field and Iran calls South Pars, accounts for nearly all of Qatar’s gas production"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Sheikh Hamad bin Khalifa Al Thani took power in 1995 and launched economic reforms to transform Qatar.",
+   "quotes": [
+    {
+     "src": "G",
+     "quote": "Hamad seized power from his father, Khalifa bin Hamad Al Thani, in a bloodless palace coup d'état in 1995."
+    },
+    {
+     "src": "L",
+     "quote": "Sheikh Hamad led through a period laying the foundations of modern Qatar, overseeing sweeping economic, social and cultural reforms that raised the country's profile on the regional and global stage."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "State revenues grew exponentially after Qatar began exporting liquefied natural gas from the North Field in 1996.",
+   "quotes": [
+    {
+     "src": "G",
+     "quote": "State revenue began growing massively when the North Field started exporting LNG in 1996"
+    },
+    {
+     "src": "L",
+     "quote": "Following the start of liquefied natural gas exports from the North Field in 1996, state revenues increased sharply."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "Qatar expanded its liquefied natural gas annual production capacity to 77 million tonnes by 2010.",
+   "quotes": [
+    {
+     "src": "G",
+     "quote": "By 2010 liquefied natural gas (LNG) production had reached 77 million tons, making Qatar the richest country in the world."
+    },
+    {
+     "src": "L",
+     "quote": "By 2006, Qatar had become the world's largest exporter of liquefied natural gas, with annual production capacity reaching 77 million tonnes by 2010."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "Driven by natural gas development, Qatar's gross domestic product expanded more than 24-fold during Sheikh Hamad's rule.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "During Sheikh Hamad’s reign from 1995 to 2013, Qatar’s gross domestic product rose more than 24-fold, largely because of his focus on developing the country’s massive gas resources."
+    },
+    {
+     "src": "L",
+     "quote": "During his rule, Qatar's GDP grew more than 24-fold, while GDP per capita increased nearly sixfold."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "Hydrocarbon resources remain the core of Qatar's economy, generating most of its government revenues and exports.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "Petroleum and natural gas are the cornerstones of Qatar's economy and account for more than 70% of total government revenue, more than 60% of gross domestic product"
+    },
+    {
+     "src": "I",
+     "quote": "LNG, crude oil, and petroleum exports constitute most of the government’s total revenue for the past several years."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "Qatar used its gas wealth to build international influence through global media assets like Al Jazeera and major national infrastructure.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "Qatar established major global entities such as Qatar Airways and Al Jazeera, alongside massive infrastructure and educational investments via Qatar National Vision 2030."
+    },
+    {
+     "src": "K",
+     "quote": "His time in power saw the 1996 launch of Al Jazeera News Channel, which within years transformed into one of the world’s most influential media networks."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "Qatar leveraged its financial power to host major international events, including the 2022 FIFA World Cup.",
+   "quotes": [
+    {
+     "src": "G",
+     "quote": "The \"defining sporting achievement\" of his reign was considered to have occurred in December 2010, when Qatar was awarded the right to host the 2022 FIFA World Cup."
+    },
+    {
+     "src": "L",
+     "quote": "Sheikh Hamad's investment strategy helped Qatar become the first Arab and Muslim country to win the right to host the FIFA World Cup, awarded in December 2010 for the 2022 tournament."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "Qatar paused new gas extraction with a moratorium in 2005 to study the reservoir before lifting it years later to expand capacity.",
+   "quotes": [
+    {
+     "src": "H",
+     "quote": "declared a moratorium in 2005 on the development of North Field, which it shares with Iran, to give Doha time to study the impact on the reservoir"
+    },
+    {
+     "src": "I",
+     "quote": "In May 2017, the 12-year moratorium on LNG extraction from the North Field was lifted, allowing QatarEnergy to proceed with the NFE project"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "Qatar secured stable long-term revenue streams by signing multi-decade LNG supply contracts with major global energy consumers.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Qatar signed a letter of intent in February 1991 with Chubu Electrical Power in Japan to supply 4 million tons per year of North Field gas for 25 years"
+    },
+    {
+     "src": "I",
+     "quote": "Through strategic partnerships, Qatar Energy has solidified several long-term supply agreements with companies in Bangladesh, China, India, Japan, Korea, Kuwait, Malaysia, Pakistan, Singapore, Thailand, and Taiwan."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fact": "Qatar continues to invest heavily in expanding the North Field to increase its natural gas output and maintain its global energy position.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "Qatar is undertaking a $50 billion North Field Expansion (NFE) East, South, and West projects in the LNG sector."
+    },
+    {
+     "src": "H",
+     "quote": "New development will increase current production of the North Field by about 10 per cent, adding about 400,000 barrels per day of oil equivalent to Qatar's output"
+    }
+   ]
+  }
+ ],
+ "surprise": 13,
+ "answer": "Qatar transformed from a poor pearl-diving nation into an ultra-wealthy state by aggressively developing the world's largest natural gas field and exporting liquefied natural gas (LNG) globally under Sheikh Hamad bin Khalifa Al Thani. While neighboring Iran was constrained by Western sanctions and mismanagement, Qatar efficiently exploited their shared gas reservoir, reinvesting massive revenues into sovereign wealth funds, infrastructure, and global assets.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(PPP)_per_capita",
+  "B": "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita",
+  "C": "https://en.wikipedia.org/wiki/South_Pars/North_Dome_Gas-Condensate_field",
+  "D": "https://en.wikipedia.org/wiki/Natural_gas_in_Qatar",
+  "E": "https://en.wikipedia.org/wiki/Emblem_of_Qatar",
+  "F": "https://en.wikipedia.org/wiki/Economy_of_Qatar",
+  "G": "https://en.wikipedia.org/wiki/Hamad_bin_Khalifa_Al_Thani",
+  "H": "https://www.thenationalnews.com/business/qatar-lifts-development-moratorium-on-world-s-biggest-gas-field-1.77097",
+  "I": "https://www.trade.gov/country-commercial-guides/qatar-oil-gas-field-machinery-equipment",
+  "J": "https://www.cnbc.com/2026/03/19/iran-israel-us-war-energy-facilities-south-pars-global-reactions.html",
+  "K": "https://www.aljazeera.com/news/2026/7/12/funeral-prayers-held-for-qatars-father-emir-sheikh-hamad-in-doha",
+  "L": "https://www.aa.com.tr/en/middle-east/profile-late-emir-hamad-bin-khalifa-al-thani-historic-journey-that-led-qatars-transformation/3995504"
+ }
+}

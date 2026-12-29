@@ -1,0 +1,262 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "Prithvi Narayan Shah ascended the throne of the Gorkha Kingdom in 1743.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "Initiated in 1743 CE (1799 BS) by King Prithvi Narayan Shah upon his ascension to the Gorkha throne"
+    },
+    {
+     "src": "I",
+     "quote": "In 1743, Prithvi Narayan Shah ascended to the throne of the small Kingdom of Gorkha, which lay about sixty miles west of Kathmandu."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "Gorkha forces conquered the Kathmandu Valley in 1768.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "After Prithvi Narayan Shah conquered the Kathmandu Valley in 1768–69, Gorkhali expansion moved eastward."
+    },
+    {
+     "src": "I",
+     "quote": "Eventually, he set his sights on the Kathmandu valley itself, capturing it in 1768 after a difficult campaign."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "In 1788, Nepal invaded Tibet, precipitating a conflict with China known as the Sino-Nepalese War.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "In 1788, the Gorkhalis turned their attention northward and invaded Tibet, seizing the towns of Kyirong and Kuti, and forcing the Tibetan government to pay tribute."
+    },
+    {
+     "src": "I",
+     "quote": "In 1788, Nepal’s attacks into Tibet caused a confrontation with China, resulting in the Sino-Nepalese War."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "The British East India Company sought commercial transit routes to Tibet through Nepalese territory.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "The British had made constant efforts to persuade the Nepalese government to allow them trade access to fabled Tibet through Nepal."
+    },
+    {
+     "src": "H",
+     "quote": "For the British, Nepal was a part of an important trading route to Tibet and China."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "The British East India Company declared war on the Gorkha Kingdom in 1814.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "In 1814, Warren Hastings – Governor General of Bengal – officially declared war on Nepal."
+    },
+    {
+     "src": "H",
+     "quote": "All of this culminated in what came to be known as the Anglo-Gorkha War in November 1814, when the company declared war on the Gorkha Kingdom."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "British forces invading Nepal were astonished by the fierce determination and tenacity of the Gurkha soldiers.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "During the war in Nepal in 1814, Army officers were shocked by the tenacity of the Gurkha soldiers and encouraged them to volunteer for the East India Company."
+    },
+    {
+     "src": "I",
+     "quote": "HEIC forces had expected the war to be brief, critically underestimating the fierceness and determination with which the Gurkhas would defend their lands."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "The Anglo-Nepalese War concluded with the Treaty of Sugauli.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "The war ended with the Treaty of Sugauli, which has been considered as an unequal treaty which led to Nepal losing its one-third territory."
+    },
+    {
+     "src": "I",
+     "quote": "Signed in 1816, the Treaty of Sugauli ended the Anglo-Nepal War of 1814-1816."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "Under the Treaty of Sugauli, Nepal lost roughly one-third of its territory.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "The war ended with the Treaty of Sugauli, which has been considered as an unequal treaty which led to Nepal losing its one-third territory."
+    },
+    {
+     "src": "H",
+     "quote": "The treaty took from the Gorkha kings nearly one-third of their territories, especially most of the disputed terai, the low-lying plains."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "Nepal was forced to surrender the hill territories of Kumaon and Garhwal to the British.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "As per the treaty, Nepal lost all Sikkim (including Darjeeling), the territories of Kumaon and Garhwal and Western Terai."
+    },
+    {
+     "src": "H",
+     "quote": "Nepal also ceded Garhwal, Kumaon, and all of the terai that lay west of the Gandak River."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "The Treaty of Sugauli required Nepal to accept a permanent British Resident in Kathmandu.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "The treaty forced Nepal to cede huge portion of its territory, while compelling Kathmandu to accept a permanent British Resident."
+    },
+    {
+     "src": "H",
+     "quote": "Additionally, the treaty enabled the British to station a resident in Kathmandu (incidentally, the premises of the residency are now occupied by the Embassy of India)."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "Despite losing significant territories in the war, Nepal successfully retained its political independence and was never colonized.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "Despite these severe concessions, Nepal successfully retained its political independence, remaining one of the few states to avoid British colonization."
+    },
+    {
+     "src": "M",
+     "quote": "The fact that Nepal and the Nepalese people have never been subjugated by any colonial power is a significant achievement of the Nepali Army."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "Nepal sent military assistance to help the British during the Indian Sepoy Mutiny of 1857.",
+   "quotes": [
+    {
+     "src": "N",
+     "quote": "When the Sepoy Mutiny ensued in British India in 1857, he was quick to offer Nepal’s military help for which the British happily accepted."
+    },
+    {
+     "src": "O",
+     "quote": "When they were being butchered in the 1857 mutiny, Jung led troops under his own command to rescue them"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "The British returned parts of the Terai region to Nepal under a treaty in 1860.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "As a gesture of the increasing goodwill between them, Britain ceded the Terai region back to Nepal in 1860."
+    },
+    {
+     "src": "N",
+     "quote": "was able to regain some of Nepal’s lost territories, including Banke, Bardiya, Kanchanpur, and Kailali from the British under the 1860 British-Nepal Treaty ."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "Britain formally recognized Nepal as a sovereign and independent nation in the 1923 friendship treaty.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "This new treaty guaranteed perpetual friendship between the two states, and signified Britain’s official backing of Nepal’s status as a sovereign and independent nation."
+    },
+    {
+     "src": "O",
+     "quote": "softening the British establishment to sign the Anglo-Nepal Friendship Treaty of 1923 that firmly established Nepal as a sovereign nation"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fact": "In 1947, a tripartite agreement was signed between Nepal, India, and the United Kingdom to continue Gurkha recruitment.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Upon Indian independence in 1947, some units went to British service and some to Indian service, with a Britain-India-Nepal Tripartite Agreement signed between the three nations."
+    },
+    {
+     "src": "N",
+     "quote": "A tripartite agreement was inked in November 1947 between Nepal, India, and the United Kingdom for the continuity of Gurkha recruitment for Indian and British military."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fact": "The British Army continues to recruit Gurkha soldiers in Nepal with the permission of the Nepalese government.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "The Brigade continues to recruit in Nepal and remains a distinctive part"
+    },
+    {
+     "src": "I",
+     "quote": "The British Army’s recruitment of Gurkha soldiers continues at the permission of the Nepalese government"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "fact": "The original historical copies of the 1816 Sugauli Treaty are missing from national archives.",
+   "quotes": [
+    {
+     "src": "H",
+     "quote": "Nepal asserts its claims upon these territories based on an 1816 treaty, but the original copy of the treaty is missing and no one is quite sure where it is."
+    },
+    {
+     "src": "L",
+     "quote": "Two of Nepal’s most important treaties—the 1816 Sugauli Treaty and the 1950 Treaty of Peace and Friendship—have gone missing."
+    }
+   ]
+  }
+ ],
+ "surprise": "11",
+ "answer": "Nepal avoided British colonization because the British obtained their strategic trade and border objectives by annexing one-third of Nepal's territory in the 1816 Sugauli Treaty without incurring the costs of occupying its formidable mountainous terrain. Recognizing the martial value of the Gurkhas, the British established an alliance that allowed them to recruit Nepalese soldiers, while Nepal's rulers preserved independence by aiding the British during crises like the 1857 Mutiny until Britain formally recognized Nepal's full sovereignty in 1923.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/British_Gurkhas_Nepal",
+  "B": "https://en.wikipedia.org/wiki/Brigade_of_Gurkhas",
+  "C": "https://en.wikipedia.org/wiki/Unification_of_Nepal",
+  "D": "https://en.wikipedia.org/wiki/Nepali_Army",
+  "E": "https://en.wikipedia.org/wiki/Gorkha_kingdom",
+  "F": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War",
+  "G": "https://en.wikipedia.org/wiki/Nepal–Tibet_War_(1855–1856)",
+  "H": "https://thediplomat.com/2020/07/how-nepal-got-its-borders/",
+  "I": "https://thegurkhamuseum.co.uk/blog/treaty-of-sugauli/",
+  "J": "https://www.recordnepal.com/why-did-the-british-not-colonize-nepal",
+  "K": "https://english.nepalnews.com/s/history-culture/full-text-of-the-1816-sugauli-treaty-the-agreement-that-cost-nepal-two-thirds-of-its-land/",
+  "L": "https://kathmandupost.com/national/2019/08/13/original-copies-of-sugauli-treaty-and-nepal-india-friendship-treaty-are-both-missing",
+  "M": "https://www.nepalarmy.mil.np/page/history",
+  "N": "https://www.internationalaffairs.org.au/australianoutlook/nepalese-military-history-of-aid-to-british-india-and-independent-india/",
+  "O": "http://archive.nepalitimes.com/article/Nepali-Times-Buzz/the-rana-reign-a-recap-of-history,3751",
+  "P": "https://www.recordnepal.com/the-making-of-the-gorkha-empire-part-i-%E2%80%93-land"
+ }
+}

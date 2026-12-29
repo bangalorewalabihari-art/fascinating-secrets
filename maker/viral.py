@@ -151,6 +151,7 @@ def describe(names, marks, question):
     except Exception as e: print('search reading failed:', type(e).__name__); r = dict(questions=[], tags=[])
     try: n, R = trending()
     except Exception as e: print('trend reading failed:', type(e).__name__); R = []
+    r['questions'] = [q for q in r['questions'] if not re.search('रेट|भाव|कीमत|दाम|प्राइस|price|rate|today|आज का', q, re.I)][:2]
     own = [m.lower().lstrip('#') for m in marks][:2]; use = own + [x['tag'] for x in R if x['tag'] in BROAD and x['tag'] not in own]
     for x in ('facts', 'history', 'hindifacts', 'india'):
         if len(use) < 5 and x not in use: use.append(x)

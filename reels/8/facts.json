@@ -1,0 +1,219 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "British statesman Sir Stamford Raffles arrived in Singapore in 1819, marking the foundation of modern British colonial rule.",
+   "quotes": [
+    {
+     "src": "H",
+     "quote": "Singapore held large scale bicentennial celebrations with festivals and events marking the 200th anniversary of the arrival of British statesman Sir Stamford Raffles"
+    },
+    {
+     "src": "K",
+     "quote": "a dominant version of Singapore’s history traced its founding to 1819, with the arrival of Sir Stamford Raffles and his subsequent colonial endeavors."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "Following World War II, Singapore's population shifted from transient male laborers into a more settled and demographically balanced community.",
+   "quotes": [
+    {
+     "src": "J",
+     "quote": "By the early postwar years, Singapore's population had become less transitory and better balanced by age and sex."
+    },
+    {
+     "src": "F",
+     "quote": "Early Indian settlement was largely transient, composed primarily of male workers and soldiers. By the mid-20th century, however, the community had become more established, exhibiting a balanced gender ratio"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Singapore and peninsular Malaya shared a common unified currency system during the colonial and post-war years.",
+   "quotes": [
+    {
+     "src": "J",
+     "quote": "The two entities continued to share a common currency, institutions of higher learning, and the administration of immigration, civil aviation, posts and telegraphs, and income tax."
+    },
+    {
+     "src": "G",
+     "quote": "Singapore and Malaya shared a common currency issued by the Straits Settlements Currency Commissioners from 1899."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Singapore formally joined the Federation of Malaysia in September 1963.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "Singapore officially joined the Federation of Malaysia in September 1963."
+    },
+    {
+     "src": "G",
+     "quote": "Malaysia was formed on 16 September 1963 through the merger of the Federation of Malaya with the former British colonies of North Borneo (Sabah), Sarawak and Singapore."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "Severe political, racial, and economic disagreements between the governments led to Singapore's separation from the Malaysian Federation in August 1965.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "However, the increasing differences between the governments of Singapore and Malaysia led to a separation in August 1965."
+    },
+    {
+     "src": "G",
+     "quote": "Tunku Abdul Rahman opted to resolve the disagreements by separating Singapore from the Federation, a decision supported by Singapore's finance minister Goh Keng Swee and a few PAP leaders."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "Confidential records of the separation negotiations between Singapore and Malaysia were preserved by Goh Keng Swee in the Albatross file.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "is the “Albatross File,” a remarkable collection of notes and documents that Goh compiled during the secret negotiations with Malaysia."
+    },
+    {
+     "src": "G",
+     "quote": "The public release of the Albatross file in December 2025, containing Goh's records of the negotiations, provides a fuller account."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "In 1967, Brunei and Singapore signed the Currency Interchangeability Agreement allowing their newly independent currencies to be exchanged at par.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "The Currency Interchangeability Agreement (the Agreement) was established in 1967 to promote monetary cooperation between Brunei Darussalam and Singapore."
+    },
+    {
+     "src": "G",
+     "quote": "The currency union ended in June 1967 and Malaysia, Singapore and Brunei issued their own currencies, which remained interchangeable at par value under the Interchangeability Agreement."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "Tamil is constitutionally recognized as one of the four official languages of Singapore.",
+   "quotes": [
+    {
+     "src": "N",
+     "quote": "Even though it was one of the four official languages and the putative \"mother tongue\" of the Indian community, Tamil was used less often"
+    },
+    {
+     "src": "D",
+     "quote": "Tamil is one of the four official languages of Singapore."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "Under Singapore's national language policy, Tamil was designated as the official mother tongue assigned to Indian citizens.",
+   "quotes": [
+    {
+     "src": "N",
+     "quote": "Even though it was one of the four official languages and the putative \"mother tongue\" of the Indian community, Tamil was used less often"
+    },
+    {
+     "src": "B",
+     "quote": "Under the Bilingualism Policy, Singaporean Indians only had the option of Tamil for their Mother Tongue."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "The Singapore government launched the Speak Mandarin Campaign in 1979 to promote Mandarin over other Chinese varieties.",
+   "quotes": [
+    {
+     "src": "N",
+     "quote": "The Speak Mandarin campaign began in 1979 as a PAP project and was subsequently institutionalized in the Mandarin Campaign Secretariat in the Ministry of Communications and Information."
+    },
+    {
+     "src": "B",
+     "quote": "The Speak Mandarin Campaign (SMC) was organised in 1979 by then Prime Minister Lee Kuan Yew to promote Chinese Language and Culture among Chinese Singaporeans."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "A daily Tamil-language newspaper, Tamil Murasu, is printed and circulated in Singapore.",
+   "quotes": [
+    {
+     "src": "M",
+     "quote": "Overseas Tamil newspapers are published from Malaysia and Singapore, where considerable number of Tamil speaking Indian expatriates live."
+    },
+    {
+     "src": "C",
+     "quote": "There is a daily Tamil newspaper printed in Singapore, the Tamil Murasu."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "Despite holding official status alongside the other national languages, domestic use of Tamil has experienced a marked decline in Singapore.",
+   "quotes": [
+    {
+     "src": "L",
+     "quote": "Among the four official languages, Malay is in an even more precarious situation than Chinese, and Tamil has long since faded from use."
+    },
+    {
+     "src": "A",
+     "quote": "There are a few reasons that contribute to Tamil's declining usage."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "Singapore's Indian community has increasingly shifted towards adopting English as its dominant language at home instead of heritage tongues.",
+   "quotes": [
+    {
+     "src": "O",
+     "quote": "The study also found that Chinese and Indians have increasingly identified with English as a main language, as opposed to their mother tongues or heritage languages"
+    },
+    {
+     "src": "D",
+     "quote": "reflecting a broader shift towards English as the dominant home language across Singapore's Indian community."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "The Singapore Malay community has maintained stronger ties between language and cultural identity than other ethnic groups in the country.",
+   "quotes": [
+    {
+     "src": "O",
+     "quote": "Meanwhile, the links between the Malay language and identity have been sustained, Dr Mathews noted."
+    },
+    {
+     "src": "A",
+     "quote": "Due to this, and strong links between the language and cultural identity, the Singaporean Malay community has retained stronger usage of their mother tongue than others in the country."
+    }
+   ]
+  }
+ ],
+ "surprise": 13,
+ "answer": "Tamil appears on Singaporean banknotes because it is constitutionally recognized as one of the country's four official languages, chosen to represent the Indian community as an equal founding pillar of the multiracial nation. When Singapore separated from Malaysia and began issuing its own currency in 1967, it mandated that national symbols and banknotes reflect all four official languages: English, Malay, Mandarin Chinese, and Tamil.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/Languages_of_Singapore",
+  "B": "https://en.wikipedia.org/wiki/Language_planning_and_policy_in_Singapore",
+  "C": "https://en.wikipedia.org/wiki/Tamil_diaspora",
+  "D": "https://en.wikipedia.org/wiki/Singapore_Tamils",
+  "E": "https://en.wikipedia.org/wiki/History_of_Indian_Singaporeans",
+  "F": "https://en.wikipedia.org/wiki/Indian_Singaporeans",
+  "G": "https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)",
+  "H": "https://edition.cnn.com/2022/09/16/asia/singapore-queen-elizabeth-ii-british-colonialism-intl-hnk/index.html",
+  "I": "https://www.mas.gov.sg/currency/brunei-singapore-currency-interchangeability-agreement",
+  "J": "https://countrystudies.us/singapore/9.htm",
+  "K": "https://thediplomat.com/2025/08/integrating-new-sources-voices-and-perspectives-in-singapores-history/",
+  "L": "https://www.thinkchina.sg/society/can-chinese-language-survive-singapore",
+  "M": "https://www.emirates247.com/news/emirates/first-tamil-daily-launched-in-uae-2014-12-12-1.573128",
+  "N": "http://countrystudies.us/singapore/20.htm",
+  "O": "https://www.straitstimes.com/singapore/singaporeans-feel-english-should-be-main-language-used-in-public-with-space-for-other"
+ }
+}
