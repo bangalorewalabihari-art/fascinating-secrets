@@ -1,5 +1,5 @@
 """Shared helpers: keys, JSON files, Deepgram voice, FLUX.2 pictures on Cloudflare."""
-import base64,io,json,os,subprocess,time,urllib.error,urllib.request,uuid
+import base64,http.client,io,json,os,subprocess,time,urllib.error,urllib.request,uuid
 HERE=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(HERE)
 def env(k,d=''):
     if os.environ.get(k):return os.environ[k].strip().lstrip('\ufeff')
@@ -23,7 +23,7 @@ def post(u,data,h,timeout=90,tries=4):
         except urllib.error.HTTPError as e:
             c,b=e.code,e.read()
             if c not in(408,429,500,502,503,504):return c,b
-        except OSError as e:c,b=0,type(e).__name__.encode()
+        except (OSError,http.client.HTTPException) as e:c,b=0,type(e).__name__.encode()      # also a connection that breaks in the middle of an answer
         if a+1<tries:time.sleep(5*(a+1))
     return c,b
 def speak(text,path,speed,expr):

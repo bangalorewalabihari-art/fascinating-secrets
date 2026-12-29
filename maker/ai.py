@@ -1,5 +1,5 @@
 """Gemini (this project's own free key): asks for one JSON object, checks it, moves on to the next model when one is busy or used up."""
-import base64,json,re,time,urllib.error,urllib.request
+import http.client,base64,json,re,time,urllib.error,urllib.request
 from common import env
 MODELS=[m.strip() for m in env('MAKER_MODELS','gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-4-hydrogen,gemini-4-helium').split(',')]   # never a "lite" model for scripts
 SPENT=set()
@@ -26,6 +26,6 @@ def ask(prompt,check=None,temp=.7,rounds=3,images=()):
                 if e.code==429 and 'PerDay' not in w and 'PerMinute' in w:time.sleep(40);continue
                 if e.code in(400,401,403,404,429):SPENT.add(m)
                 break
-            except OSError as e:errs.append(f'{m} {type(e).__name__}');break
+            except (OSError,http.client.HTTPException) as e:errs.append(f'{m} {type(e).__name__}');break
             except (KeyError,IndexError,TypeError,ValueError,AttributeError) as e:errs.append(f'{m} {type(e).__name__}');extra='\n\nYour last answer did not have the asked JSON shape. Answer again with every field.'
     raise RuntimeError('no usable answer: '+' | '.join(errs)[-900:])

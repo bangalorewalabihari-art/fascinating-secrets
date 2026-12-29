@@ -47,7 +47,7 @@ def main(i,rnd):
         again(i,rnd,f'faulty {list(bad)}');return
     if len(miss)>4:raise SystemExit(f'too many clips missing after {rnd} rounds: {miss}')
     for n in miss:still(D,n)
-    sh('bash','-c','openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:PACK_KEY -in secure/pack.enc | tar -xf - assets')
+    sh('bash','-c','openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:PACK_KEY -in secure/pack.enc | tar -xf - ./assets')
     sh('ffmpeg','-v','error','-y','-i',D+'/voice.flac',D+'/voice.wav');t=time.time()
     def tone(n):
         if n in miss:shutil.copy(f'{D}/raw/{n}.mp4',f'{D}/ok/{n}.mp4')

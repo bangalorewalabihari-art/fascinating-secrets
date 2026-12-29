@@ -4,7 +4,7 @@ from run import sh,gh,J,R,ROOT
 def main(i):
     from common import save
     print('new reel',i,flush=True);sh('bash','-c','sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q numpy==1.26.4 soundfile pillow faster-whisper==1.2.1')
-    sh('bash','-c','openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:PACK_KEY -in secure/pack.enc | tar -xf - assets')
+    sh('bash','-c','openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:PACK_KEY -in secure/pack.enc | tar -xf - ./assets')
     f=f'reels/{i}/script.json';D=f'work/{i}';os.makedirs(D,exist_ok=True)
     if not os.path.exists(f):sh(sys.executable,'maker/script.py',i)
     shutil.copy(f,D+'/script.json');S=J(f);save(D+'/reel.json',dict(id=int(i),lines=S['lines'],say=S.get('say',{}),hear=S.get('hear',{}),music_from=58))
