@@ -86,11 +86,11 @@ def keep(L):
         sh('bash','-c','git config user.name reel-bot; git config user.email reel-bot@users.noreply.github.com; git add posted.json; git diff --cached --quiet || git commit -qm "posted"; for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done')
 def main():
     from stock import state
-    on=env('AUTO_POST').lower()=='on';today=(datetime.datetime.utcnow()+datetime.timedelta(hours=5.5)).strftime('%Y-%m-%d');L=J('posted.json',{});half=[i for i,x in L.items() if not x.get('done')]
+    on=env('AUTO_POST').lower()=='on';today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=5.5)).strftime('%Y-%m-%d');L=J('posted.json',{});half=[i for i,x in L.items() if not x.get('done')]
     if not DRY and not on:print('AUTO_POST is off: nothing posted');return
     if not half and not DRY and any(x.get('date')==today for x in L.values()):print('today\'s reel is out already');return
     F=half or state()[0]
-    if not F:raise SystemExit('no finished reel in stock')
+    if not F:print('no finished reel in stock');return
     i=F[0];D=f'work/post{i}';[get(i,x,D) for x in('final.mp4','cover.jpg','post.json')];P=J(D+'/post.json');v=open(D+'/final.mp4','rb').read();cover=open(D+'/cover.jpg','rb').read();length=dur(D+'/final.mp4')
     x={} if DRY else L.setdefault(i,dict(title=P['title'],date=today));print('reel',i,P['title'],f'{length:.1f} s, {len(v)/1e6:.0f} MB',flush=True);W=[]
     for k,f in (('facebook',lambda:facebook(P,v,cover)),('instagram',lambda:instagram(P,D+'/final.mp4',length,i)),('youtube',lambda:youtube(P,v,cover))):
