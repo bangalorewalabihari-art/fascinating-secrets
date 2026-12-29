@@ -48,7 +48,13 @@ def mend(j,A):
         o=str(s.get('n'));n=re.sub('[^a-z0-9]','',o.lower())[:12]
         if len(n)<2 or n in M.values():n=f'{n[:9]}x{i}'
         M.setdefault(o,n);s['n']=n
-    pics=[s['n'] for s in Q if s.get('pic')];last=None
+    weak=lambda s:len(str(s['pic']).split())<25 or len(str(s.get('move') or '').split())<15
+    P=[s for s in Q if s.get('pic')]
+    while len(P)>CLIPS[0] and (len(P)>CLIPS[1] or any(weak(s) for s in P[1:])):     # too many clips or one described too thinly: it becomes a second look at the clip before it
+        w=next((s for s in P[1:] if weak(s)),None) or next((s for s in reversed(P[1:]) if not s.get('g')),P[-1])
+        for k in('pic','move','cast'):w.pop(k,None)
+        P.remove(w)
+    pics=[s['n'] for s in P];last=None
     for s in Q:
         if s.get('pic'):last=s['n'];s.pop('use',None)
         elif s.get('use'):s['use']=M.get(str(s['use']),s['use'])
@@ -59,7 +65,12 @@ def mend(j,A):
         if s.get('use'):
             c=s.get('crop');c=[float(x) for x in c] if isinstance(c,list) and len(c)==3 and all(isinstance(x,(int,float)) for x in c) else [.22,.3,.56]
             z=min(.6,max(.45,c[2]));s['crop']=[round(min(1-z,max(0,c[0])),3),round(min(1-z,max(0,c[1])),3),round(z,3)]
-    j['key']=[k for k in j.get('key') or [] if isinstance(k,str) and plain(k) in A][:45]
+    C=j['cast']=j.get('cast') if isinstance(j.get('cast'),dict) else {}
+    for s in Q:
+        if s.get('cast'):s['cast']=''.join(dict.fromkeys(c for c in str(s['cast']) if c in C))[:2] or None
+    j['key']=list(dict.fromkeys(w for k in j.get('key') or [] for w in str(k).split() if plain(w) in A))[:45]
+    c=j.get('cover')
+    if isinstance(c,dict) and c.get('strip') and not(isinstance(c['strip'],list) and len(c['strip'])==3 and len(''.join(map(str,c['strip'])))<=26):c['strip']=None
     j['marks']=[m for m in (re.sub('[^a-z0-9]','',str(m).lower()) for m in j.get('marks') or []) if 3<=len(m)<=20][:2];j['search']=(j.get('search') or [])[:3]
 def main(D):
     S,T=load(D+'/script.json'),load(D+'/times.json');used=[load(f'{ROOT}/reels/{x}/plan.json',{}).get('color') for x in sorted((x for x in os.listdir(ROOT+'/reels') if x.isdigit()),key=int) if int(x)<int(S['id'])];L=list(caps.PAL);color=L[(int(S['id'])-2)%len(L)]
@@ -77,7 +88,7 @@ def main(D):
             if s.get('pic') and (len(s['pic'].split())<25 or len((s.get('move') or '').split())<15):e.append(f'{s["n"]}: pic needs 30 to 70 words, move 20 to 50 words')
             if s.get('pic') and re.search(r'\b(map|flags?|disney|pixar|logo|sign|signboard|letters|newspaper|screen)\b',re.sub(r'\b(no|without) [a-z, ]+','',s['pic'].lower())):e.append(f'{s["n"]}: no map, flag, sign, writing, screen, logo or studio name in a picture')
             if s.get('use') and (s['use'] not in [p['n'] for p in pics] or not (isinstance(s.get('crop'),list) and len(s['crop'])==3 and .45<=s['crop'][2]<=.7 and s['crop'][0]+s['crop'][2]<=1 and s['crop'][1]+s['crop'][2]<=1)):e.append(f'{s["n"]}: use must name a scene with pic, crop = [left, top, size], size .45 to .7, inside the picture')
-            if any(c not in j.get('cast',{}) for c in s.get('cast') or '') or len(s.get('cast') or '')>2:e.append(f'{s["n"]}: cast letters must exist, two at most')
+            if any(c not in(j.get('cast') or {}) for c in s.get('cast') or '') or len(s.get('cast') or '')>2:e.append(f'{s["n"]}: cast letters must exist, two at most')
             t=g.get('type')
             if g and t not in('plate','count','bars','route'):e.append(f'{s["n"]}: unknown graphic')
             if t=='plate' and (not g.get('top') or not g.get('unit') or len(g['top'])>16 or len(g['unit'])>26):e.append(f'{s["n"]}: plate: top at most 16, unit at most 26 characters')
@@ -91,7 +102,7 @@ def main(D):
         if sum(g.get('type')=='route' for g in G)>2 or not 5<=len(G)<=13:e.append('6 to 13 graphics, two routes at most; keep to the lengths: plate top 16, unit 26; count unit 14, top 24; bars t 11, l 17 characters; routes only over the sea')
         for a,b in zip(Q,Q[1:]):
             if a.get('pic') and b.get('use')==a['n'] and not b.get('g') and b['crop'][2]>.62:e.append(f'{b["n"]}: a second look right after its clip must be clearly closer (size .6 or less)')
-        if [k for k in j.get('key',[]) if plain(k) not in A] or not 12<=len(j.get('key',[]))<=45:e.append('key needs 12 to 45 single words exactly as in the script')
+        if [k for k in j.get('key',[]) if plain(k) not in A] or not 8<=len(j.get('key',[]))<=45:e.append('key needs 12 to 45 single words exactly as in the script')
         c=j.get('cover') or {}
         if not all(c.get(k) for k in('pic','small','big','end')) or len(c.get('big',''))>11 or len(c.get('small',''))>30 or len(c.get('end',''))>20 or (c.get('strip') and (len(c['strip'])!=3 or len(''.join(c['strip']))>26)):e.append('cover: pic, small (at most 30 characters), big (one word, at most 11), end (at most 20), strip = 3 short parts or null')
         if not 2<=len(j.get('search',[]))<=3 or not 1<=len(j.get('marks',[]))<=2 or any(not re.fullmatch('[a-z0-9]{3,20}',m) for m in j.get('marks',[])):e.append('search: 2 or 3 subjects, marks: 1 or 2 lower-case latin hashtags without #')

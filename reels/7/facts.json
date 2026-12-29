@@ -1,0 +1,304 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "The Indian Passport Act of 1920 required passports for people entering India.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "The Indian Passport Act of 1920 required the use of passports, established controls on the foreign travel of Indians, and foreigners travelling to and within India."
+    },
+    {
+     "src": "J",
+     "quote": "Under S. 3 of the Indian Passport Act, 1920, the Central Government may CI/67-4 530 make rules requiring that persons entering into India shall be in possession of passports."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "Initially after independence, Indian passports were granted only to people considered respectable.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Initially, Indian passports were granted only to \"respectable\" people."
+    },
+    {
+     "src": "L",
+     "quote": "until then the passport was largely considered a document of privilege and would be given to only those who were \"respectable\" or \"worthy\""
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "Indian passport applicants were once required to take a literacy test.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "A literacy test was required, and passports were denied to Communist Party of India members."
+    },
+    {
+     "src": "L",
+     "quote": "Applicants had to sit for literacy - and English - tests, have enough money, and adhere to public health regulations."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Before the 1967 ruling, India denied passports to members of the Communist Party of India.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "A literacy test was required, and passports were denied to Communist Party of India members."
+    },
+    {
+     "src": "L",
+     "quote": "were denied passports along with political \"undesirables\" such as members of the Communist Party of India, scholars found."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "In 1967, India's Supreme Court ruled that every citizen had the right to a passport.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Only in 1967 did the Supreme Court rule that every citizen had the right to a passport."
+    },
+    {
+     "src": "L",
+     "quote": "In 1967, India's Supreme Court ruled that holding a passport and travelling abroad was a fundamental right of every citizen."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "India's standard passports have traditionally had a deep blue cover.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Versions prior to 2021 had deep bluish cover with golden coloured printing."
+    },
+    {
+     "src": "L",
+     "quote": "plans for a new category of \"orange\" passports - as opposed to the ubiquitous navy blue ones"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "India has justified special passport rules for unskilled citizens with limited education as a way to protect or assist them.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "This is to prevent the exploitation of Indian workers (especially the unskilled and less-educated) when going abroad, particularly to Middle Eastern countries."
+    },
+    {
+     "src": "L",
+     "quote": "for unskilled Indians with limited education \"with a view to help and assist them on priority basis\"."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "India also issues an emergency certificate as a travel document alongside passports.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "emergency certificate authorising a person to enter India; certificate of identity for the purpose of establishing the identity of person;"
+    },
+    {
+     "src": "J",
+     "quote": "Then there is in emergency certificate which is issued for a single journey to a person not in possession of a passport"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "Diplomatic passports are used by heads of state and government.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Typically issued to accredited diplomats, senior consular staff, heads of state or government, and to senior foreign ministry employees."
+    },
+    {
+     "src": "H",
+     "quote": "The Diplomatic Visa is issued to:- heads of foreign states and governments, members of their families travelling with them, as well as members of foreign official delegations"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "Official passports are issued to government officials or employees travelling abroad on official duties.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Issued to senior government officials travelling on state business who are not eligible for diplomatic passports."
+    },
+    {
+     "src": "I",
+     "quote": "An official passport may be issued to: (1) An officer or employee of the U.S. government traveling abroad to carry out official duties"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "A standard Indian passport carries a validity of up to 10 years.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "holders must replace them with machine-readable versions with validity for 10 years due to ICAO regulations."
+    },
+    {
+     "src": "N",
+     "quote": "Considering that a passport issued in India carries a validity of up to 10 years, the government envisages a full transition to e-passports by June 2035."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "Even in recent years, more than 5 per cent of people in India have held a valid passport.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "As of 31 December 2023, 6.5 per cent of Indian citizens possessed a valid passport, with Kerala having the highest number of passport holders of all Indian states."
+    },
+    {
+     "src": "O",
+     "quote": "Out of a country of 132 crore, only 6.8 crore - around 5.15 per cent of the entire population of India - have a valid passport to their name"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "Passports were previously unpopular among ordinary Indians because of complicated processes and limited access to passport centres.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Previously, passports were not popular among the masses owing to an elongated and complicated process and limited access to the passport facilitation centres"
+    },
+    {
+     "src": "O",
+     "quote": "Earlier, passports were not very popular with the masses on account of complicated norms and limited access to passport seva kendras."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "India has more than 90 passport offices and centres across the country.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "They are issued at 97 passport offices across India, and at 197 Indian diplomatic missions overseas."
+    },
+    {
+     "src": "O",
+     "quote": "Quite recently, the government opened 16 new centres, taking their total number to 93. There is no state or union territory without a passport seva Kendra now"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "India launched the pilot phase of its upgraded Passport Seva Programme 2.0 and e-passport on April 1, 2024.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "As part of a larger digital upgrade called Passport Seva Program (PSP) 2.0, the e-Passport was launched on April 1, 2024, in a pilot phase"
+    },
+    {
+     "src": "N",
+     "quote": "The pilot launch of the upgraded Passport Programme Version 2.0 (PSP V2.0) alongwith e-passport was rolled out on April 1, 2024, at RPO Bhubaneswar and Nagpur."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fact": "In 2025, India completed the nationwide rollout of Passport Seva Programme 2.0.",
+   "quotes": [
+    {
+     "src": "M",
+     "quote": "The Minister announced that Passport Seva Programme Version 2.0 has been launched nationwide, incorporating advanced and emerging technologies"
+    },
+    {
+     "src": "N",
+     "quote": "However, the PSPV 2.0 rollout in India was completed on May 26, 2025, after which e-passports began to be issued."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fact": "India completed the shift to issuing biometric e-passports in October 2025.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "The Ministry of External Affairs has been issuing biometric passports exclusively since October 2025, following successive delays in its rollout to ordinary citizens."
+    },
+    {
+     "src": "N",
+     "quote": "Its rollout in all Missions/Posts was completed on 28 October 2025."
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "fact": "An Indian e-passport contains an embedded RFID chip and antenna.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "It includes a small chip, known as an RFID (Radio Frequency Identification) chip, and an antenna inside the cover."
+    },
+    {
+     "src": "N",
+     "quote": "An e-passport is essentially a regular passport book but with an RFID (radio-frequency identification) chip and antenna embedded inside it."
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "fact": "A gold electronic passport symbol on the front cover visually marks India's new e-passports.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "A small gold symbol on the front cover marks it as an e-passport."
+    },
+    {
+     "src": "N",
+     "quote": "A visible differentiator in an e-passport is a gold-coloured electronic passport symbol printed below the title on the front cover, in line with global standards."
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "fact": "Existing non-electronic Indian passports remain valid until their expiry date.",
+   "quotes": [
+    {
+     "src": "K",
+     "quote": "If you already have a valid passport, you do not need to get an e-passport right away. Your existing passport will stay valid until its expiry date."
+    },
+    {
+     "src": "N",
+     "quote": "Existing non-electronic passports will remain valid until their expiry."
+    }
+   ]
+  }
+ ],
+ "surprise": 5,
+ "answer": "Indian law provides three main passport classes—ordinary passports with a traditional deep navy-blue cover for citizens, official passports for government personnel on state business, and diplomatic passports for heads of state, diplomats, and senior officials—alongside emergency certificates for special travel. A proposed fourth orange-coloured passport for unskilled Indians with limited education was scrapped in 2018 after public outcry, and the sources here do not name cover colours for official or diplomatic passports, though new Indian passports now carry a gold e-passport symbol.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/Indian_passport",
+  "B": "https://en.wikipedia.org/wiki/British_Indian_passport",
+  "C": "https://en.wikipedia.org/wiki/History_of_Thai_passports",
+  "D": "https://en.wikipedia.org/wiki/Passport",
+  "E": "https://en.wikipedia.org/wiki/Nansen_passport",
+  "F": "https://en.wikipedia.org/wiki/Passports_Act,_1967",
+  "G": "https://en.wikipedia.org/wiki/Abdul_Karim_Telgi",
+  "H": "https://www.mea.gov.in/VFFIN.htm",
+  "I": "https://www.federalregister.gov/documents/2016/09/30/2016-23568/passports-service-passports",
+  "J": "https://indiankanoon.org/doc/1747577/",
+  "K": "https://www.hindustantimes.com/india-news/epassports-in-india-key-features-benefits-and-how-to-apply-online-biometric-passport-india-101747131708278.html",
+  "L": "https://www.bbc.co.uk/news/world-asia-india-62318476",
+  "M": "https://www.financialexpress.com/life/technology-india-launches-e-passport-heres-everything-you-need-to-know-about-how-to-apply-online-eligibility-and-key-benefits-3892261/",
+  "N": "https://indianexpress.com/article/explained/one-tenth-of-indian-passport-holders-now-have-e-passports-whats-so-special-about-these-10487536/",
+  "O": "https://www.businesstoday.in/latest/economy-politics/story/passport-seva-project-passport-seva-kendra-mea-data-passports-85474-2017-07-24",
+  "P": "https://wise.com/in/blog/visa-on-arrival-for-indians"
+ }
+}
