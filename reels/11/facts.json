@@ -153,6 +153,34 @@
      "quote": "New development will increase current production of the North Field by about 10 per cent, adding about 400,000 barrels per day of oil equivalent to Qatar's output"
     }
    ]
+  },
+  {
+   "id": 17,
+   "fact": "Before gas and oil, Qatar was a poor country that lived from pearl diving and fishing.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "Before the emergence of petrol-based industry, Qatar was a poor pearl diving country."
+    },
+    {
+     "src": "M",
+     "quote": "resources near the coast combined with opportunities for fishing, pearl diving, and seagoing trade have supported larger, more permanent settlements."
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "fact": "Today Qatar has one of the highest gross domestic products per person in the world.",
+   "quotes": [
+    {
+     "src": "N",
+     "quote": "Qatar enjoys among the highest gross domestic product (GDP) per capita in the world"
+    },
+    {
+     "src": "F",
+     "quote": "is one of the highest in the world based on GDP per capita"
+    }
+   ]
   }
  ],
  "surprise": 13,
@@ -169,6 +197,8 @@
   "I": "https://www.trade.gov/country-commercial-guides/qatar-oil-gas-field-machinery-equipment",
   "J": "https://www.cnbc.com/2026/03/19/iran-israel-us-war-energy-facilities-south-pars-global-reactions.html",
   "K": "https://www.aljazeera.com/news/2026/7/12/funeral-prayers-held-for-qatars-father-emir-sheikh-hamad-in-doha",
-  "L": "https://www.aa.com.tr/en/middle-east/profile-late-emir-hamad-bin-khalifa-al-thani-historic-journey-that-led-qatars-transformation/3995504"
+  "L": "https://www.aa.com.tr/en/middle-east/profile-late-emir-hamad-bin-khalifa-al-thani-historic-journey-that-led-qatars-transformation/3995504",
+  "M": "https://www.everyculture.com/No-Sa/Qatar.html",
+  "N": "https://www.trade.gov/country-commercial-guides/qatar-market-overview"
  }
 }

@@ -36,25 +36,29 @@ def facebook(P,v,cover):
     s,c,_=call(f'{G}/{i}/thumbnails',d,h);print('facebook cover',s);l=b.get('permalink_url') or f'/reel/{i}';return l if l.startswith('http') else 'https://www.facebook.com'+l
 def brisk(src,length):
     """Instagram shows reels up to 90 s to new people: a longer one runs a little faster there, the voice keeps its pitch"""
-    if length<=89:return open(src,'rb').read(),length
-    k=length/88.6
-    if k>1.15:raise RuntimeError(f'{length:.0f} s is too long for Instagram')
+    if length<=89:return src,length
+    k=min(length/88.6,1.15)                                             # never faster than that; Instagram takes longer ones too
     o=src.replace('.mp4','_ig.mp4');sh('ffmpeg','-v','error','-y','-i',src,'-filter_complex',f'[0:v]setpts=PTS/{k:.5f},fps=30[v];[0:a]atempo={k:.5f}[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','medium','-crf','19','-maxrate','14M','-bufsize','28M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',o);import film
-    return open(o,'rb').read(),film.dur(o)
-def instagram(P,src,length):
-    v,length=brisk(src,length)
+    return o,film.dur(o)
+def link(i,f):
+    """Instagram's direct upload refuses big files (ProcessingFailedError), a public link works: the copy waits in the reel's own release"""
+    from run import gh,R
+    n='instagram.mp4';o=os.path.join(os.path.dirname(f),n)
+    if os.path.abspath(o)!=os.path.abspath(f):
+        import shutil;shutil.copy(f,o)
+    gh('release','upload',f'work-{i}','-R',R,o,'--clobber');return f'https://github.com/{R}/releases/download/work-{i}/{n}'
+def instagram(P,src,length,rid):
+    f,length=brisk(src,length);url=link(rid,f)
     t,ig=env('FB_PAGE_ACCESS_TOKEN'),env('IG_USER_ID');err=''
-    for a in range(6):                                                  # the upload server fails at random: a fresh container each time, never after publishing
+    for a in range(5):                                                  # a fresh container each time, never after publishing
         if a:print('instagram again:',err[:200]);time.sleep(30)
-        s,b,_=call(f'{G}/{ig}/media',dict(media_type='REELS',upload_type='resumable',caption=P['text'][:2200],share_to_feed=True,thumb_offset=int((length-.25)*1000),access_token=t));i=b.get('id')
+        s,b,_=call(f'{G}/{ig}/media',dict(media_type='REELS',video_url=url,caption=P['text'][:2200],share_to_feed=True,thumb_offset=int((length-.25)*1000),access_token=t));i=b.get('id')
         if not i:err='container: '+short(b);continue
-        s,b,_=call(f'https://rupload.facebook.com/ig-api-upload/{V}/{i}',v,{'Authorization':'OAuth '+t,'offset':'0','file_size':str(len(v))},timeout=600)
-        if not b.get('success'):err='upload: '+short(b);continue
         st=''
         for k in range(50):
-            time.sleep(12);st=call(f'{G}/{i}'+q(fields='status_code',access_token=t))[1].get('status_code','')
+            time.sleep(12);z=call(f'{G}/{i}'+q(fields='status_code,status',access_token=t))[1];st=z.get('status_code','')
             if st in('FINISHED','ERROR','EXPIRED'):break
-        if st!='FINISHED':err='processing '+st;continue
+        if st!='FINISHED':err='processing '+short(z);continue
         if DRY:return 'accepted, not published'
         s,b,_=call(f'{G}/{ig}/media_publish',dict(creation_id=i,access_token=t))
         if not b.get('id'):raise Public('publish: '+short(b))
@@ -88,7 +92,7 @@ def main():
     if not F:raise SystemExit('no finished reel in stock')
     i=F[0];D=f'work/post{i}';[get(i,x,D) for x in('final.mp4','cover.jpg','post.json')];P=J(D+'/post.json');v=open(D+'/final.mp4','rb').read();cover=open(D+'/cover.jpg','rb').read();import film;length=film.dur(D+'/final.mp4')
     x={} if DRY else L.setdefault(i,dict(title=P['title'],date=today));print('reel',i,P['title'],f'{length:.1f} s, {len(v)/1e6:.0f} MB',flush=True);W=[]
-    for k,f in (('facebook',lambda:facebook(P,v,cover)),('instagram',lambda:instagram(P,D+'/final.mp4',length)),('youtube',lambda:youtube(P,v,cover))):
+    for k,f in (('facebook',lambda:facebook(P,v,cover)),('instagram',lambda:instagram(P,D+'/final.mp4',length,i)),('youtube',lambda:youtube(P,v,cover))):
         if str(x.get(k,'')).startswith(('http','?')):continue
         try:x[k]=f();print(k,x[k],flush=True)
         except Public as e:x[k]='? '+str(e)[:200];W.append(k);print(k,'unclear, not tried again:',e)

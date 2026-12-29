@@ -71,7 +71,7 @@ Rules:
 - Easy spoken Hindi in Devanagari, full natural sentences that flow into each other, warm and gripping, no bookish words. Everyday English words may stay in Latin letters.
 - Hold one twist back for near the end. End with one easy question that everybody can answer in one word (own district, state, yes or no).
 - Fair to every country and faith, no hate, no politics of today, no advice about money, no "best", no invented scene told as fact.
-- 11 or 12 lines, 240 to 300 words in all, no line longer than 40 words, no dashes, numbers as Hindi words ("साठ हज़ार"), exact years left out ("क़रीब डेढ़ सौ साल पहले").
+- 11 or 12 lines, 240 to 285 words in all, no line longer than 40 words, no dashes, numbers as Hindi words ("साठ हज़ार"), exact years left out ("क़रीब डेढ़ सौ साल पहले").
 - mood of a line: hook, story, fact (a number or name must be heard clearly), twist, grave (sad), ask (last line).
 {notes}
 Return JSON {{"title":"YouTube title, Hindi, max 70 characters, curious but true","lines":[{{"text":"...","mood":"hook","facts":[1,4]}}],"hear":{{"Fiji":"फ़िजी"}}}}  ("hear" = the Devanagari sound of every word you wrote in Latin letters){'  LAST VERSION, improve only what the notes ask: '+json.dumps(old,ensure_ascii=False) if old else ''}''',lambda j:gate(j,ids),.8 if not old else .4)
