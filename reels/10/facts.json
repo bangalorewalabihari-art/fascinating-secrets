@@ -181,6 +181,62 @@
      "quote": "it is literally a bridge between Europe and India, topped up today with a touch of the bhangra."
     }
    ]
+  },
+  {
+   "id": 21,
+   "fact": "The big rooftop shapes on Doaba houses, many like aeroplanes, are also water tanks.",
+   "quotes": [
+    {
+     "src": "Q",
+     "quote": "the rooftop sculptures are a playful mix of art and architecture and even have a practical function, doubling as water tanks"
+    },
+    {
+     "src": "P",
+     "quote": "the shape of the water reservoirs has evolved from airplanes to ships, army tanks, trucks"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "fact": "The planes stand for a family member's journey abroad and the dream to settle there.",
+   "quotes": [
+    {
+     "src": "R",
+     "quote": "a statement of their family members' first international flights to America, Canada, Europe, or Australia"
+    },
+    {
+     "src": "P",
+     "quote": "the plane symbolises the dreams and aspirations of the Punjabis who nurture the dream to settle abroad"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "fact": "A house in Uppal Bhupa village has a replica of an Air India aircraft; its owner left the village at 17 and lives in the UK.",
+   "quotes": [
+    {
+     "src": "P",
+     "quote": "has a replica of an Air India aircraft, made out of brick and mortar"
+    },
+    {
+     "src": "P",
+     "quote": "Uppal, who had left village at the age of 17 in 1959"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "fact": "Other houses carry army tanks, tractors, footballers and eagles that tell what the family does or loves.",
+   "quotes": [
+    {
+     "src": "R",
+     "quote": "rooftop water tanks shaped like a military tank belong to houses whose male members have worked in the army"
+    },
+    {
+     "src": "Q",
+     "quote": "enormous sculptures of airplanes, tanks, and soccer players perched atop homes"
+    }
+   ]
   }
  ],
  "surprise": "6",
@@ -195,6 +251,9 @@
   "G": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
   "H": "https://www.punjabdata.com/Majha-Malwa-Doaba.aspx",
   "I": "https://economictimes.indiatimes.com/magazines/panache/how-the-recent-punjabi-migration-to-spain-and-italy-is-a-departure-for-the-diaspora/articleshow/65180012.cms?from=mdr",
-  "J": "https://www.thehindu.com/sci-tech/energy-and-environment/caught-down-the-wire-punjabs-blackbuck-fight-for-existence/article26297808.ece"
+  "J": "https://www.thehindu.com/sci-tech/energy-and-environment/caught-down-the-wire-punjabs-blackbuck-fight-for-existence/article26297808.ece",
+  "P": "https://www.tribuneindia.com/news/arts/doabas-outlandish-water-tank-art-256227",
+  "Q": "https://www.thisiscolossal.com/2024/07/rajesh-vora-punjabi-sculptures/",
+  "R": "https://www.indianeagle.com/travelbeats/punjab-houses-with-rooftop-planes-statue-of-liberty-replica/"
  }
 }

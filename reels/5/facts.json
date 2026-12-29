@@ -1,0 +1,83 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "More than two lakh Indians gave up their citizenship in each of the years 2022, 2023 and 2024.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "more than 200,000 Indians renouncing their citizenship in each of those years"
+    },
+    {
+     "src": "B",
+     "quote": "2,06,378 people in 2024 with 2,16,219 in 2023 and 2,25,620 in 2022"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "Over fourteen years more than twenty lakh Indians gave up their citizenship.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "more than 2 million Indians have given up their citizenship over the past 14 years"
+    },
+    {
+     "src": "A",
+     "quote": "a year-wise breakdown of citizenship renunciations from 2011 to 2024"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "India does not allow dual citizenship; who takes another one must give up the Indian passport.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "the Citizenship Act does not allow dual citizenship"
+    },
+    {
+     "src": "D",
+     "quote": "OCI is not to be misconstrued as dual citizenship."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "In 2020, the Covid year, the number fell to about 85 thousand.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "2020 was 85,256, the lowest in a decade because of Covid-related disruptions"
+    },
+    {
+     "src": "A",
+     "quote": "despite a temporary decline during the COVID-19 pandemic"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Such people can hold an Overseas Citizen of India card: most facilities like non-resident Indians, but no voting and no buying of farm land.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "entitled to general parity with Non-Resident Indians in respect of all facilities ... except in matters relating to the acquisition of Agricultural land"
+    },
+    {
+     "src": "D",
+     "quote": "in regard to registration as a voter"
+    }
+   ]
+  }
+ ],
+ "surprise": null,
+ "answer": "India allows only one citizenship, so everyone who becomes a citizen of another country must give up the Indian one.",
+ "sites": {
+  "A": "https://www.tbsnews.net/world/south-asia/nearly-900000-indians-renounced-citizenship-past-five-years-1309266",
+  "B": "https://www.deccanherald.com/india/over-2-lakh-indians-renounced-citizenship-in-2024-govt-tells-lok-sabha-3672722",
+  "C": "https://www.newindiaabroad.com/english/immigration/more-than-2-lakh-indians-gave-up-citizenship-in-2024",
+  "D": "https://www.mea.gov.in/overseas-citizenship-of-india-scheme.htm",
+  "E": "https://www.seaandjob.com/nearly-a-million-indians-renounce-citizenship-in-five-years-whats-driving-the-mass-exodus/"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "Before the British, the island had its own kingdoms; three of them once.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "The island was unified in 1815 (previously there had been three kingdoms)"
+    },
+    {
+     "src": "A",
+     "quote": "Kandy was the last independent kingdom on the island"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "The Dutch held the coast until the British took it in 1795-96, during the wars with France.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Napoleonic Wars and fear of French influence over the Dutch as the motive"
+    },
+    {
+     "src": "D",
+     "quote": "Britain occupied the coastal areas of the island (which they called Ceylon) in 1795–1796"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "From 1796 to 1802 the island was run by the Madras government of the East India Company.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "From 1796 to 1802, Ceylon was administered by the Madras government of the East India Company"
+    },
+    {
+     "src": "C",
+     "quote": "administered by the Madras government"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "In 1802 it became a Crown colony ruled directly from England, separate from the Company’s India.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "It was in 1802 that it was made a Crown Colony and administered directly from England"
+    },
+    {
+     "src": "A",
+     "quote": "Treaty of Amiens, which confirmed the Dutch-held maritime provinces as British"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Kandy in the hills stayed independent until 1815, when the British annexed it.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "The Kandyan Convention of 1815 annexed Kandy to British Ceylon"
+    },
+    {
+     "src": "B",
+     "quote": "The island was unified in 1815"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "The island became independent in 1948.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "the island finally gained its independence in 1948"
+    },
+    {
+     "src": "D",
+     "quote": "independence in 1948"
+    }
+   ]
+  }
+ ],
+ "surprise": null,
+ "answer": "The British split it from Madras in 1802 and ruled it as a separate Crown colony; before that it had its own kingdoms.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/British_Ceylon",
+  "B": "https://wiki.fibis.org/w/Ceylon",
+  "C": "https://sangam.org/sri-lanka-the-untold-story-chapter-2/",
+  "D": "https://link.springer.com/chapter/10.1057/9780230271357_273",
+  "E": "https://encyclopedia2.thefreedictionary.com/Ceilao"
+ }
+}

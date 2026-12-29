@@ -1,0 +1,124 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "About nine out of ten of the world’s diamonds are polished in and around Surat.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "92% of the world's diamond pieces"
+    },
+    {
+     "src": "B",
+     "quote": "a city that polishes \"nine out of ten\" diamonds"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "The trade was built by Palanpuri Jains, traders from Palanpur in Gujarat.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "built by a dynamic and enterprising religious community, the Palanpuri Jains"
+    },
+    {
+     "src": "C",
+     "quote": "the first Gujaratis, from the Jain community and known as Palanpuri Jains, from the area of Palanpur in Gujarat"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "They took the small, low-value stones that European cutters did not want.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "a niche that European diamond cutters had written off as worthless"
+    },
+    {
+     "src": "C",
+     "quote": "they started to specialise in smaller, lower-value stones"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Skilled and cheap workers of Surat turned these small stones into diamonds that sold.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "used the cheap labour and excellent skill of Surat's diamond cutters and polishers"
+    },
+    {
+     "src": "A",
+     "quote": "employing 300,000 cutters in total, have made Surat the heart of India's thriving diamond-polishing industry"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Farmers from Saurashtra (Kathiawar) came to Surat, learned polishing and later came to control much of the trade.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Kathiawaris outshine Palanpuris in India diamond biz"
+    },
+    {
+     "src": "C",
+     "quote": "their control of diamond polishing in Surat means that their climb within the industry is secure"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "From the 1960s Gujarati traders went to Antwerp in Belgium, the biggest hub for rough diamonds, and came to dominate the trade there.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "beginning in the 1960s, the first Gujaratis ... began to arrive in Antwerp, the world's biggest trading hub for rough diamonds"
+    },
+    {
+     "src": "C",
+     "quote": "just two communities which have come to dominate the trade"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "The trade moved from small Bombay workshops to Surat in the late 1950s.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "the trade moved from small Bombay workshops to Surat and nearby Navsari in the late 1950s"
+    },
+    {
+     "src": "A",
+     "quote": "have made Surat the heart of India's thriving diamond-polishing industry"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "Surat’s industry employs hundreds of thousands of cutters.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "employing 300,000 cutters in total"
+    },
+    {
+     "src": "C",
+     "quote": "excellent skill of Surat's diamond cutters and polishers"
+    }
+   ]
+  }
+ ],
+ "surprise": null,
+ "answer": "Surat polishes the small stones Europe did not want, with great skill and at low cost.",
+ "sites": {
+  "A": "https://content.time.com/time/quotes/0,26174,610100,00.html",
+  "B": "https://www.thebizdom.in/surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock/",
+  "C": "https://theconversation.com/the-rise-and-rise-of-belgiums-indian-diamond-dynasties-32332",
+  "D": "https://www.dnaindia.com/india/report-after-years-kathiawaris-outshine-palanpuris-in-india-diamond-biz-1156574"
+ }
+}
