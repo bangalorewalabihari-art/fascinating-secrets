@@ -18,7 +18,7 @@ def look(D,L,cast):
         G=L[k:k+6];I=[]
         for s in G:f=io.BytesIO();Image.open(f'{D}/shots/{s["name"]}.png').resize((480,840)).save(f,'JPEG',quality=85);I.append(f.getvalue())
         ok=lambda r:None if [x.get('name') for x in r.get('pictures',[])]==[s['name'] for s in G] else 'one entry per picture, same order and names'
-        r=ask('Check these pictures of an animated film, in this order:\n'+'\n'.join(f'{s["name"]}: {s["picture"]}' for s in G)+f'\nPeople who return: {json.dumps(cast,ensure_ascii=False)}\nReturn JSON {{"pictures":[{{"name":"...","ok":true,"why":""}}]}}. ok=false only for a clear fault a viewer would notice: a third arm or hand, melted face, readable or garbled writing, black bars, wrong number of main people, the main thing missing, clothes of a wrong place or time, a woman in a turban, wounds.',ok,.1,images=I)
+        r=ask('Check these pictures of an animated film, in this order:\n'+'\n'.join(f'{s["name"]}: {s["picture"]}' for s in G)+f'\nPeople who return: {json.dumps(cast,ensure_ascii=False)}\nReturn JSON {{"pictures":[{{"name":"...","ok":true,"why":""}}]}}. ok=false only for a clear fault a viewer would notice: a third arm or hand, melted face, readable or garbled writing, black bars, wrong number of main people, the main thing missing, a small thing that floats or sticks to a face instead of being held, clothes of a wrong place or time, a woman in a turban, wounds.',ok,.1,images=I)
         bad.update({x['name']:x['why'] for x in r['pictures'] if not x['ok']})
     return bad
 def main(D,names=()):
