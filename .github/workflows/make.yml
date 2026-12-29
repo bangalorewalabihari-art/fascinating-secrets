@@ -1,0 +1,57 @@
+# Makes one whole reel in the cloud, laptop off. Posts nothing: a finished reel waits in the release work-<id> for post.yml.
+# prepare: script, voice, scene plan, pictures | clips: one machine for every moving clip | finish: colour, lips, graphics, captions, sound, cover, checks
+# Everything finished is kept in the release, so a second round only makes what is missing.
+name: make reel
+run-name: "reel ${{ inputs.id || 'next' }} round ${{ inputs.round || '1' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      id: {description: "topic number, empty = the next one", default: "", type: string}
+      round: {default: "1", type: string}
+permissions: {contents: write, actions: write}
+concurrency: {group: make, cancel-in-progress: false}
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs: {id: "${{ steps.p.outputs.id }}", m: "${{ steps.p.outputs.m }}", n: "${{ steps.p.outputs.n }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: prepare
+        id: p
+        env: {ID: "${{ inputs.id }}", ENV_FILE: "${{ secrets.ENV_FILE }}", PACK_KEY: "${{ secrets.PACK_KEY }}"}
+        run: python maker/run.py prepare
+  clips:
+    needs: prepare
+    if: needs.prepare.outputs.n != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix: {n: "${{ fromJSON(needs.prepare.outputs.m) }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: clip
+        env: {ID: "${{ needs.prepare.outputs.id }}", N: "${{ matrix.n }}", ROUND: "${{ inputs.round || '1' }}"}
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1
+          python3 maker/run.py clip "$N"
+  finish:
+    needs: [prepare, clips]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: finish
+        env: {ID: "${{ needs.prepare.outputs.id }}", ENV_FILE: "${{ secrets.ENV_FILE }}", PACK_KEY: "${{ secrets.PACK_KEY }}", ROUND: "${{ inputs.round || '1' }}"}
+        run: python maker/run.py finish

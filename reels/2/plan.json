@@ -1,0 +1,448 @@
+{
+ "id": 2,
+ "color": "cyan",
+ "key": [
+  "सोना",
+  "टन",
+  "रोम",
+  "केरल",
+  "मिर्च",
+  "सिक्के",
+  "तमिलनाडु",
+  "काली",
+  "प्लिनी",
+  "खदानों",
+  "गहना",
+  "कोलार",
+  "पाबंदी",
+  "दुबई",
+  "Dubai",
+  "उधार",
+  "तस्करों",
+  "माँ",
+  "दादी",
+  "नानी",
+  "बैंकों"
+ ],
+ "cast": {
+  "N": "grandmother",
+  "G": "young woman"
+ },
+ "scenes": [
+  {
+   "n": "mine",
+   "line": 1,
+   "pic": "Deep inside a dark gold mine tunnel, one Indian miner around 40, bareheaded short black hair, moustache, dusty brown shirt, sweat on his face, holds up one tiny gold nugget between his fingers close to his face and stares at it in disbelief with wide open eyes, warm lamp light from below, rough rock walls behind, close view from the chest up, his head in the middle of the picture.",
+   "move": "The miner turns the tiny gold nugget between his fingers, looks at it, then looks straight into the camera with raised eyebrows and speaks in surprise, he shakes his head, dust floats in the lamp light, slow camera push in.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "साल भर में",
+    "unit": "2 टन से भी कम",
+    "y": 100
+   }
+  },
+  {
+   "n": "bride",
+   "line": 1,
+   "at": "तो",
+   "pic": "A smiling Indian bride of 25 in a deep red silk saree with rich gold jewellery, gold necklaces, gold bangles, maang tikka, sits in a festive living room while her mother in a green saree lifts another gold necklace from an open jewellery box full of shining gold ornaments, marigold flowers, warm evening light, exactly two women.",
+   "move": "The mother lifts the gold necklace out of the jewellery box and holds it up, the bride laughs, turns her head and touches her bangles, the gold glitters, both talk to each other, slow camera push in."
+  },
+  {
+   "n": "nani",
+   "line": 2,
+   "pic": "made",
+   "move": "The grandmother talks and smiles warmly while she lifts the gold necklace, she blinks and moves her head, the girl looks at it, smiles and answers, light glints on the gold, slow camera push in. Sharp stable faces, high quality 3D animated film."
+  },
+  {
+   "n": "nani2",
+   "line": 2,
+   "at": "अंदाज़न",
+   "use": "nani",
+   "crop": [
+    0.3,
+    0.38,
+    0.56
+   ],
+   "g": {
+    "type": "count",
+    "c": "#0a86c8",
+    "to": 25000,
+    "top": "भारतीय परिवारों के पास",
+    "unit": "टन सोना"
+   }
+  },
+  {
+   "n": "bank",
+   "line": 2,
+   "at": "दुनिया",
+   "pic": "made",
+   "move": "The man in the grey suit walks slowly toward the camera between the shelves, turns his head left and right and looks at the gold bars in amazement, his mouth says wow, light glints on the gold, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "इनसे भी ज़्यादा",
+    "unit": "10 सबसे बड़े सरकारी बैंक",
+    "y": 100
+   }
+  },
+  {
+   "n": "port",
+   "line": 3,
+   "at": "सोचिए",
+   "pic": "made",
+   "move": "The two men walk forward along the wooden jetty toward the camera, natural steps, they turn to each other and talk, cloak and dhoti sway, porters work behind them, the sail moves gently in the wind, small waves, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "केरल",
+    "unit": "2000 साल पहले",
+    "y": 300
+   }
+  },
+  {
+   "n": "route",
+   "line": 3,
+   "at": "सामने",
+   "g": {
+    "type": "route",
+    "c": "#19d3ff",
+    "lon0": 5,
+    "lon1": 85,
+    "lat0": 0,
+    "lat1": 50,
+    "zoom": 1.25,
+    "go": 0.35,
+    "sail": 2.0,
+    "from": "रोम",
+    "dest": "केरल",
+    "way": [
+     [
+      12.3,
+      41.7
+     ],
+     [
+      15.4,
+      37.6
+     ],
+     [
+      22,
+      34.5
+     ],
+     [
+      29.8,
+      31.5
+     ],
+     [
+      32.6,
+      29.6
+     ],
+     [
+      35.8,
+      23.8
+     ],
+     [
+      39.5,
+      17.5
+     ],
+     [
+      43.2,
+      12.7
+     ],
+     [
+      51,
+      12.6
+     ],
+     [
+      62,
+      11.5
+     ],
+     [
+      76.0,
+      10.0
+     ]
+    ]
+   }
+  },
+  {
+   "n": "load",
+   "line": 3,
+   "at": "और",
+   "pic": "made",
+   "move": "The two men walk up the gangplank toward the camera with natural steps, carrying the heavy sacks on their shoulders, they turn to each other and laugh while talking, clothes sway, waves move, palm leaves move in the wind, the camera glides slowly backwards. Sharp stable faces, high quality 3D animated film."
+  },
+  {
+   "n": "feast",
+   "line": 4,
+   "at": "मिर्च",
+   "pic": "made",
+   "move": "The Roman man sprinkles pepper over the food, tastes it and nods with delight while he talks to the lady, she laughs and moves her hand, they blink, oil lamp flames flicker, slow camera push in. Sharp stable faces, high quality 3D animated film."
+  },
+  {
+   "n": "pepper",
+   "line": 4,
+   "at": "तभी",
+   "pic": "made",
+   "move": "The hands let black peppercorns fall into the open sack, the peppercorns keep falling and bounce, fingers move, dust floats in the light, light glints on the gold coins, slow camera push in. Sharp stable faces, high quality 3D animated film.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "काला सोना",
+    "unit": "काली मिर्च का दूसरा नाम",
+    "y": 90
+   }
+  },
+  {
+   "n": "pliny",
+   "line": 5,
+   "at": "रोम",
+   "pic": "made",
+   "move": "The old Roman writer speaks angrily straight to the camera, his lips and jaw move as he talks, eyebrows move, he blinks, small natural head movements, he lifts one hand, the oil lamp flame flickers, static camera. Sharp stable face, high quality 3D animated film.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "प्लिनी",
+    "unit": "लेखक",
+    "y": 170
+   },
+   "lips": "कि"
+  },
+  {
+   "n": "dig",
+   "line": 5,
+   "at": "सबूत",
+   "pic": "made",
+   "move": "The kneeling farmer lifts the clay pot full of gold coins and looks at it with wide eyes, some coins fall down, he turns to his wife and speaks excitedly, she takes a step closer and speaks, palm leaves move, slow camera push in. Sharp stable faces, high quality 3D animated film.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "सबूत मिला!",
+    "unit": "तमिलनाडु की ज़मीन में",
+    "y": 120
+   }
+  },
+  {
+   "n": "merch",
+   "line": 6,
+   "pic": "Two thousand years ago on a beach of southern India, one happy Indian merchant around 45, bareheaded, black hair tied in a small knot, bare chest, white cotton dhoti, a simple bead necklace, hugs an open leather bag full of gold coins to his chest, far behind him a wooden sailing ship leaves over the blue sea, golden evening light, palm trees, view from the waist up.",
+   "move": "The merchant hugs the bag of gold coins, looks back over his shoulder at the leaving ship, then turns to the camera, shakes his head with a proud smile and speaks, some coins glint, waves roll, the ship moves away, slow camera push in."
+  },
+  {
+   "n": "smith",
+   "line": 6,
+   "at": "क्योंकि",
+   "pic": "An old Indian goldsmith, bareheaded, short white hair, thin moustache, round spectacles, cream cotton kurta, sits at a low wooden workbench and shapes a glowing gold bangle with a small hammer, tiny sparks, small oil lamp, gold ornaments and tools on the bench, dark cosy workshop, close view.",
+   "move": "The goldsmith taps the gold bangle with the small hammer again and again, small sparks jump, he lifts the bangle to the light, turns it and nods with a smile, the lamp flame flickers, slow camera push in."
+  },
+  {
+   "n": "mother",
+   "line": 6,
+   "at": "माँ",
+   "pic": "Inside a bright Indian home a mother around 45 in a yellow cotton saree gently slides a gold bangle onto the wrist of her daughter of 20 in a blue kurta with long braided hair, a little girl of 6 in a pink frock with two ponytails stands between them and watches with big eyes, soft window light, exactly three people.",
+   "move": "The mother slides the gold bangle onto the daughter's wrist, the daughter smiles and lifts her hand to look at it, the little girl claps and reaches for the bangle, they talk and laugh, soft light, slow camera push in."
+  },
+  {
+   "n": "kolar",
+   "line": 7,
+   "pic": "The year 1905 in the red dry land of southern India, three very different Indian miners walk side by side toward the viewer on a dusty path, seen from the knees up, large in the picture, behind them a steel mine tower with a wheel and brick sheds with smoking chimneys, golden morning haze. The left miner is old with white hair and a white shirt, the middle miner is stout with a thick black moustache and a brown vest, the right miner is a slim boyish young man with curly black hair and a blue shirt. Each carries a small lamp.",
+   "move": "The three miners walk toward the camera on the dusty path with natural steps, the big wheel on the tower turns, smoke rises from the chimneys, dust blows, they talk to each other, the camera glides slowly backwards.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "कोलार",
+    "unit": "कर्नाटक की सोने की खदान",
+    "y": 100
+   }
+  },
+  {
+   "n": "cart",
+   "line": 7,
+   "at": "वहाँ",
+   "pic": "In a lamp-lit mine tunnel two strong Indian miners, bareheaded, moustaches, dusty shirts, push an iron rail cart heaped with rock full of shining gold veins toward the viewer, wooden beams, rails, warm lamp light, dust in the air, exactly two men.",
+   "move": "The two miners push the heavy cart along the rails toward the camera with effort, the wheels turn, pebbles fall, gold veins glitter, dust floats in the light, the camera glides slowly backwards."
+  },
+  {
+   "n": "cargo",
+   "line": 7,
+   "at": "और",
+   "pic": "Night at a modern airport, two Indian cargo workers in orange safety vests and dark blue uniforms roll a trolley stacked high with shining gold bars out of the open door of a big white cargo plane without any marks, bright flood lights, wet shiny ground, exactly two men.",
+   "move": "The two workers push the trolley with gold bars away from the plane toward the camera, one waves his arm, light glints on the gold, warning lights blink, the camera glides slowly backwards."
+  },
+  {
+   "n": "bars",
+   "line": 7,
+   "at": "एक#2",
+   "use": "cargo",
+   "crop": [
+    0.2,
+    0.4,
+    0.55
+   ],
+   "g": {
+    "type": "bars",
+    "c": "#0a86c8",
+    "top": "सोना कितना?",
+    "v": [
+     {
+      "n": 800,
+      "t": "800 टन",
+      "l": "कोलार: 120 साल"
+     },
+     {
+      "n": 800,
+      "t": "800 टन",
+      "l": "आयात: 1 साल"
+     }
+    ]
+   }
+  },
+  {
+   "n": "office",
+   "line": 8,
+   "pic": "India in the 1960s, a stern government officer around 50, neatly combed grey hair, clean shaven, black framed spectacles, white shirt and dark jacket, sits at a heavy wooden desk with stacks of paper and brings a big round stamp down on a document, beside him an iron box full of gold ornaments, ceiling fan, warm office light, view from the waist up.",
+   "move": "The officer brings the stamp down hard on the paper, looks up at the camera sternly and speaks while he raises one finger, then he pushes the lid of the iron box shut, papers flutter, slow camera push in.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "सोने पर पाबंदी",
+    "unit": "आज़ादी के बाद",
+    "y": 100
+   }
+  },
+  {
+   "n": "dhow",
+   "line": 8,
+   "at": "तो",
+   "pic": "Night at a lonely sea shore of the 1970s, two different Indian smugglers wade through knee deep water toward the viewer, the first is thin with curly hair and a red checked shirt and holds a yellow lantern, the second is stout with a thick moustache and a white vest and carries an open wooden box full of gold biscuits, bright moonlight on the water, a wooden dhow boat with a lamp behind them, seen from the knees up, large in the picture.",
+   "move": "The two men wade through the water toward the camera carrying the box, one looks quickly over his shoulder and whispers, the other hushes him with a finger, water splashes, the lantern swings, mist drifts, the camera glides slowly backwards."
+  },
+  {
+   "n": "route2",
+   "line": 8,
+   "at": "वो",
+   "g": {
+    "type": "route",
+    "c": "#19d3ff",
+    "lon0": 48,
+    "lon1": 80,
+    "lat0": 10,
+    "lat1": 32,
+    "zoom": 1.0,
+    "go": 0.3,
+    "sail": 1.9,
+    "from": "दुबई",
+    "dest": "मुंबई",
+    "way": [
+     [
+      55.2,
+      25.3
+     ],
+     [
+      56.2,
+      26.3
+     ],
+     [
+      57.4,
+      25.4
+     ],
+     [
+      61,
+      23.2
+     ],
+     [
+      66,
+      20.6
+     ],
+     [
+      72.7,
+      18.95
+     ]
+    ]
+   }
+  },
+  {
+   "n": "empty",
+   "line": 9,
+   "pic": "India in 1991, a worried bank official around 55, thinning grey hair, clean shaven, spectacles, grey suit, stands before a huge open round steel vault door and looks into the vault with completely empty shelves, only one single small gold bar left, cold light, dust in the air, view from the waist up, his face to the side of the camera.",
+   "move": "The official steps into the empty vault, looks left and right at the empty shelves, turns to the camera with a shocked face, speaks and opens his empty hands, dust floats in the cold light, slow camera push in.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "1991",
+    "unit": "देश के पैसे लगभग ख़त्म",
+    "y": 100
+   }
+  },
+  {
+   "n": "worry",
+   "line": 9,
+   "at": "पैसे",
+   "pic": "Close view of a worried Indian official of about 60, white hair, clean shaven, spectacles, white shirt with loose tie, sits at a desk at night under one lamp and holds his head with one hand, eyes full of fear, papers all around, dark office behind him.",
+   "move": "He slowly lifts his head from his hand, looks at the camera with fearful eyes, swallows and speaks quietly, the lamp flickers, papers move in the fan wind, slow camera push in to his face."
+  },
+  {
+   "n": "plane",
+   "line": 10,
+   "pic": "Night at an airfield in 1991, three Indian soldiers in olive uniforms and berets carry small heavy wooden crates up the ramp of a big grey cargo plane without any marks, one crate is open and shows shining gold bars, blue moonlight and warm light from inside the plane, light fog.",
+   "move": "The soldiers carry the crates up the ramp into the plane with heavy steps, one looks around and waves the others on, the gold shines, fog drifts over the ground, lights blink, slow camera push in."
+  },
+  {
+   "n": "shake",
+   "line": 10,
+   "at": "और",
+   "pic": "In a wood panelled bank office an Indian official around 55 in a grey suit and spectacles shakes hands with a British banker around 60 with white hair in a dark blue suit, between them on the table one gold bar and a pile of papers, a window with grey rain light, exactly two men.",
+   "move": "The two men shake hands firmly, nod and talk, the banker slides the papers across the table, the Indian official breathes out with relief and smiles, rain runs down the window, slow camera push in."
+  },
+  {
+   "n": "guard",
+   "line": 10,
+   "at": "जानते",
+   "pic": "An adult Indian guard around 35 with a strong jaw, neat black moustache and khaki uniform with peaked cap lifts the lid of a wooden crate full of shining gold bricks, golden light from the crate shines on his amazed face, dark store room with many crates, close view from the waist up.",
+   "move": "The guard looks down at the gold, golden light plays over his face, his eyes grow wide, he looks up at the camera, shakes his head and speaks in amazement, dust glitters in the light, slow camera push in.",
+   "g": {
+    "type": "plate",
+    "c": "#0a86c8",
+    "top": "20 टन सोना",
+    "unit": "ये किसका था?",
+    "y": 100
+   }
+  },
+  {
+   "n": "caught",
+   "line": 10,
+   "at": "वही",
+   "pic": "Night on a sea shore, view from behind one Indian policeman in khaki uniform and peaked cap on the left who shines a bright torch on two frightened smugglers, the two smugglers have messy black hair, moustaches, one wears a red checked shirt, the other a blue vest and lungi, both raise their open hands, before them on the sand a wooden box full of gold biscuits, a wooden boat behind, moonlight.",
+   "move": "The policeman steps forward with his torch and points at the box of gold, the two smugglers raise their hands higher, look at each other in fear and talk, waves roll, light beams move, slow camera push in.",
+   "s": "boom"
+  },
+  {
+   "n": "think",
+   "line": 11,
+   "pic": "Close view of the young woman from the reference picture in a green kurta, she sits by a window in the evening and holds an old heavy gold necklace in both open hands, looks at it full of wonder, warm golden light, softly blurred room behind.",
+   "move": "She turns the old necklace in her hands, looks closely at it, then lifts her eyes to the camera and speaks with a wondering smile, light glints on the gold, a curtain moves in the wind, slow camera push in.",
+   "cast": "G"
+  },
+  {
+   "n": "coin",
+   "line": 11,
+   "at": "क्या",
+   "pic": "Very close view of a worn ancient Roman gold coin with a laurel wreath pattern lying on dark wood beside an old Indian gold necklace, both glow in warm candle light, fine scratches, dust glitters in the air, nothing else in the picture.",
+   "move": "The gold coin slowly spins and wobbles on the wood and comes to rest against the necklace, light glides over the gold, dust glitters, the candle light flickers, slow camera push in."
+  },
+  {
+   "n": "almirah",
+   "line": 12,
+   "pic": "The grandmother from the reference picture in her maroon saree stands in her bedroom at an open steel almirah with a small locker full of gold ornaments, she hugs a small red velvet jewellery box, looks at the viewer with a clever playful smile and holds a bunch of keys in the other hand, warm light, view from the waist up.",
+   "move": "The grandmother hugs the jewellery box, looks at the camera with a playful smile, speaks and shakes the bunch of keys, then she winks and turns the key in the locker, warm light, slow camera push in.",
+   "cast": "N"
+  },
+  {
+   "n": "trio",
+   "line": 12,
+   "at": "माँ",
+   "pic": "Three smiling Indian women stand close together in a bright living room and look at the viewer: on the left a mother around 45 in a yellow saree, in the middle a grandmother with white hair in a maroon saree, on the right a grandmother with grey hair and spectacles in a sky blue saree, each points at herself with one hand, gold bangles, warm light, exactly three women.",
+   "move": "The three women laugh, look at each other and point at themselves, each one speaks to the camera, bangles move and glitter, they nudge each other playfully, slow camera push in."
+  }
+ ]
+}
