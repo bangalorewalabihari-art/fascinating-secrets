@@ -33,6 +33,7 @@ jobs:
     timeout-minutes: 345
     strategy:
       fail-fast: false
+      max-parallel: 17   # leaves machines free, so that posting never waits for clips
       matrix: {n: "${{ fromJSON(needs.prepare.outputs.m) }}"}
     steps:
       - uses: actions/checkout@v4
