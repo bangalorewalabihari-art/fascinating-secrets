@@ -10,7 +10,7 @@ def judge(D,P,names):
     from ai import ask
     I={};bad={};N=[n for n in names if n not in (J(D+'/seen.json',[]) or [])]
     for n in N:
-        f=f'{D}/{n}_j.jpg';sh('ffmpeg','-v','error','-y','-i',f'{D}/raw/{n}.mp4','-vf','fps=5/3,scale=300:-1,tile=5x1','-frames:v','1',f);I[n]=open(f,'rb').read()
+        f=f'{D}/{n}_j.jpg';sh('ffmpeg','-v','error','-y','-i',f'{D}/ok/{n}.mp4','-vf','fps=5/3,scale=300:-1,tile=5x1','-frames:v','1',f);I[n]=open(f,'rb').read()
     for k in range(0,len(N),5):
         G=N[k:k+5];pic={s['n']:s['pic'] if s['pic']!='made' else s['move'] for s in P['scenes'] if s.get('pic')}
         ok=lambda r:None if [x.get('name') for x in r.get('clips',[])]==G else 'one entry per clip, same order and names'
@@ -41,19 +41,18 @@ def main(i,rnd):
     os.makedirs(D+'/raw',exist_ok=True);os.makedirs(D+'/ok',exist_ok=True);get(i,'clip_*.mp4',D+'/raw')
     for n in N:
         if os.path.exists(f'{D}/raw/clip_{n}.mp4'):os.replace(f'{D}/raw/clip_{n}.mp4',f'{D}/raw/{n}.mp4')
-    bad=judge(D,P,[n for n in N if n not in miss]) if rnd<ROUNDS else {};print('clips judged, faulty:',bad or 'none',flush=True)
+    t=time.time();have=[n for n in N if n not in miss]                    # the colour first: the raw clips have blue patches that tone.py takes away, the judge must not see them
+    with ThreadPoolExecutor(4) as E:list(E.map(lambda n:sh(sys.executable,'maker/tone.py',f'{D}/raw/{n}.mp4',f'{D}/ok/{n}.mp4'),have))
+    print(f'colour {time.time()-t:.0f} s',flush=True);bad=judge(D,P,have);print('clips judged, faulty:',bad or 'none',flush=True)
     if bad and rnd==1:
         for n in bad:gh('release','delete-asset',f'work-{i}',f'clip_{n}.mp4','-y','-R',R)
         again(i,rnd,f'faulty {list(bad)}');return
     if len(miss)>4:raise SystemExit(f'too many clips missing after {rnd} rounds: {miss}')
-    for n in miss:still(D,n)
+    for n in list(bad)[:max(0,4-len(miss))]:miss.append(n)                # still faulty after a second try: its picture with a camera move is better
+    for n in miss:still(D,n);shutil.copy(f'{D}/raw/{n}.mp4',f'{D}/ok/{n}.mp4')
     sh('bash','-c','openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:PACK_KEY -in secure/pack.enc | tar -xf - ./assets')
-    sh('ffmpeg','-v','error','-y','-i',D+'/voice.flac',D+'/voice.wav');t=time.time()
-    def tone(n):
-        if n in miss:shutil.copy(f'{D}/raw/{n}.mp4',f'{D}/ok/{n}.mp4')
-        else:sh(sys.executable,'maker/tone.py',f'{D}/raw/{n}.mp4',f'{D}/ok/{n}.mp4')
-    with ThreadPoolExecutor(4) as E:list(E.map(tone,N))
-    print(f'colour {time.time()-t:.0f} s',flush=True);import film,cover;T=J(D+'/times.json')
+    sh('ffmpeg','-v','error','-y','-i',D+'/voice.flac',D+'/voice.wav')
+    import film,cover;T=J(D+'/times.json')
     for n in lips:
         t=time.time();film.lipsound(D,P,T,n,D+'/say.wav')
         try:sh(sys.executable,'maker/lips.py',f'{D}/ok/{n}.mp4',D+'/say.wav',D+'/l.mp4',env=dict(os.environ,MUSETALK=os.path.abspath('mt')));os.replace(D+'/l.mp4',f'{D}/ok/{n}.mp4');print(f'lips {n} {time.time()-t:.0f} s',flush=True)
