@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
     inputs:
       names: {default: "", type: string}
-      w: {default: "576", type: string}
-      h: {default: "1024", type: string}
+      w: {default: "704", type: string}
+      h: {default: "1280", type: string}
 permissions:
   contents: read
 jobs:
