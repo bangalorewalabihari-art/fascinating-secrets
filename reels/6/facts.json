@@ -1,0 +1,141 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "Sending money to India costs on average a little under five per cent of the amount (200 dollars sent).",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "with a 4.9 per cent cost of sending US$ 200 in 2023"
+    },
+    {
+     "src": "E",
+     "quote": "remain among the lowest globally, averaging 4.2 per cent per transaction"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "The world average cost of sending 200 dollars is more than six per cent.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "to 6.65 per cent in Q2:2024"
+    },
+    {
+     "src": "N",
+     "quote": "global average cost of sending US$200 was 6.36 percent of the amount sent in the third quarter of 2025"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "India receives more money from its people abroad than any other country.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "India has continued to remain the top recipient of remittances since 2008"
+    },
+    {
+     "src": "E",
+     "quote": "India solidified its position as the world’s leading remittance recipient"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "In 2024 India received about 129 billion dollars, more than ten lakh crore rupees.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "with overseas workers sending a record $129.4 billion"
+    },
+    {
+     "src": "F",
+     "quote": "USD 129.1 billion in remittances, the highest ever for any country in a single year"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "The cost has two parts: the fee and the exchange rate at which the money is turned into rupees.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "the fees charged at any stage of the transaction and the exchange rate conversion from local currency to the currency of the recipient country"
+    },
+    {
+     "src": "M",
+     "quote": "the upfront fee, plus the gap between the mid-market rate and your quoted rate"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "A service that advertises no fee usually earns through a lower exchange rate.",
+   "quotes": [
+    {
+     "src": "M",
+     "quote": "A $0-fee service still has to earn something, and it usually does so through the exchange rate markup"
+    },
+    {
+     "src": "C",
+     "quote": "they are recovering the cost through the exchange rate"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "Sending digitally is cheaper, and most of the money sent to India through transfer companies now comes digitally.",
+   "quotes": [
+    {
+     "src": "N",
+     "quote": "Its digital remittance index averaged 4.59 percent for the same quarter, 1.77 percentage points below the overall global average"
+    },
+    {
+     "src": "A",
+     "quote": "73.5 per cent of total remittances were received through the digital mode during 2023-24"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "With a fixed fee of a few dollars, a very small transfer loses a big part of its value; some services charge about 4 dollars, which is more than 100 rupees.",
+   "quotes": [
+    {
+     "src": "M",
+     "quote": "$4 fee below $1,000"
+    },
+    {
+     "src": "C",
+     "quote": "A $5 fee on a $50 transfer is 10% of the amount"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "From Singapore money can be sent to UPI users in India within moments.",
+   "quotes": [
+    {
+     "src": "G",
+     "quote": "to enable instant and low-cost fund transfers"
+    },
+    {
+     "src": "A",
+     "quote": "the UPI-PayNow linkage is a pertinent example of how Singapore and India have leveraged the open banking APIs"
+    }
+   ]
+  }
+ ],
+ "surprise": 8,
+ "answer": "About 95 of 100 rupees arrive on average: a visible fee and a hidden part in the exchange rate are taken on the way. With a very small sum the fixed fee can eat everything.",
+ "sites": {
+  "A": "https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23260",
+  "C": "https://grey.co/blog/send-money-india-free",
+  "E": "https://www.khaleejtimes.com/business/remittance-boom-uae-leads-gcc-as-india-hits-record-1294b-in-2024",
+  "F": "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-remittance-trends-2024",
+  "G": "https://techcrunch.com/?p=2488198",
+  "M": "https://www.xflowpay.com/blog/transfer-money-to-india-without-fees",
+  "N": "https://en.wikipedia.org/wiki/Remittance"
+ }
+}
