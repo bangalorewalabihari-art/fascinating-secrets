@@ -39,6 +39,7 @@ def clip(n):
     i=os.environ['ID'];D=unpack(i);s=next(s for s in J(D+'/plan.json')['scenes'] if s['n']==n)
     sh('bash','maker/clip.sh',f'{D}/shots/{n}.jpg',s['move'],f'clip_{n}.mp4',6+int(os.environ.get('ROUND') or 1));put(i,f'clip_{n}.mp4')
 if __name__=='__main__':
+    if os.environ.get('ENV_FILE') and not os.path.exists('.env'):open('.env','w',encoding='utf8').write(os.environ['ENV_FILE'].replace('\r',''))
     if sys.argv[1]=='finish':
         import finish;finish.main(os.environ['ID'],int(os.environ.get('ROUND') or 1))
     else:{'prepare':prepare,'clip':clip}[sys.argv[1]](*sys.argv[2:])
