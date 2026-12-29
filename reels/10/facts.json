@@ -1,0 +1,200 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "The Doaba region is called Punjab's NRI hub because a large share of its people have migrated abroad.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "This area is also called the NRI hub of Punjab as a consequence of the foreign migration of a significant percentage of Doabias"
+    },
+    {
+     "src": "H",
+     "quote": "This area is sometimes referred as NRI hub of Punjab as a large number of people from this region are settled in foreign lands"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "The Doaba region of Punjab includes the districts of Jalandhar and Hoshiarpur.",
+   "quotes": [
+    {
+     "src": "H",
+     "quote": "The districts of Punjab which are part of Doaba region: Jalandhar Kapurthala Hoshiarpur Nawanshahr (Shaheed Bhagat Singh Nagar)"
+    },
+    {
+     "src": "I",
+     "quote": "Punjab, more specifically the eastern doab region comprising places such as Jalandhar and Hoshiarpur, has been a hotspot"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Doaba lies between the Sutlej and Beas rivers in Punjab.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "is the region of Punjab, India that lies between the Beas River and the Sutlej River."
+    },
+    {
+     "src": "H",
+     "quote": "The area between the rivers Satluj and Beas is called as Doaba."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Doaba is also known as Bist Doab or Jalandhar Doab.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "Doaba, also known as Bist Doab or the Jalandhar Doab, is the region of Punjab, India"
+    },
+    {
+     "src": "H",
+     "quote": "The area is also called Bist Doab or Jalandhar Doab (also spelled as Jullundhar Doab)."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "Overseas migration from Punjab is not a new trend and has continued in waves for more than a century.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "Large numbers are also found in the United States, Canada, Australia, New Zealand, Britain, and Malaysia due to various immigration waves over the centuries."
+    },
+    {
+     "src": "I",
+     "quote": "a remarkable episode in global migration history of persistent, male-dominated, circular relocation spanning well over a century."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "A large part of Punjab's overseas diaspora is settled in the United Kingdom, the United States, and Canada.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Punjab also has a large diaspora that is mostly settled in the United Kingdom, the United States, and Canada"
+    },
+    {
+     "src": "H",
+     "quote": "a large number of people from this region are settled in foreign lands like UK, Canada, USA, Dubai and Europe etc."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "Doabi migrants have also settled across Europe and the Middle East.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "with diasporic Doabi populations living in North America, Europe, and the Middle East."
+    },
+    {
+     "src": "H",
+     "quote": "a large number of people from this region are settled in foreign lands like UK, Canada, USA, Dubai and Europe etc."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "The global Punjabi diaspora includes communities as far east as Hong Kong.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "with diasporic communities being rooted in Australia, New Zealand, Hong Kong, Singapore, Thailand, Iran, Kenya, England, Canada, and the United States."
+    },
+    {
+     "src": "I",
+     "quote": "This small cluster within Punjab has spawned a large diaspora within India and around the world, from Hong Kong to Argentina, primarily comprising of Jat Sikhs."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "Italy has more than 200,000 Sikhs and Indians, forming the largest Indian diaspora in continental Europe.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "The country has the second biggest Sikh population in Europe after the United Kingdom. It is estimated that there are more than 200,000 Sikhs in Italy."
+    },
+    {
+     "src": "I",
+     "quote": "The total number of Indians in Italy has now crossed 200,000, making it the largest Indian diaspora in continental Europe"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "Punjabi Sikhs form a growing presence within Italy's Indian community.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "The Punjabi Sikh diaspora in Italy is a growing minority in Italy."
+    },
+    {
+     "src": "I",
+     "quote": "This Indian contingent is mainly made up of Punjabi Jat Sikhs."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "Spain became a notable newer destination for Punjabi migrants in recent decades.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Between the 1980s and the 1990s, many Punjabis migrated to Spain due to relaxed immigration policies and a labour shortage."
+    },
+    {
+     "src": "I",
+     "quote": "But arguably the most fascinating developments of the Indian diaspora have taken place in Spain and Italy over the past two decades."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "Sikh migrants are among the communities that have moved to Spain to work.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "many Punjabis migrated to Spain due to relaxed immigration policies and a labour shortage. Many consisted of Sikh agricultural and manufacturing labourers, as well as business owners."
+    },
+    {
+     "src": "I",
+     "quote": "Along with Jat Sikhs, members of the Ravidassia community have also migrated, carving niches in the construction and catering sectors of Barcelona"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "The Punjabi diaspora has spread bhangra music and culture into Europe, including the United Kingdom.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "United Kingdom is also known as the birthplace of bhangra music, a style of non traditional Punjabi music created by the Punjabi diaspora."
+    },
+    {
+     "src": "I",
+     "quote": "it is literally a bridge between Europe and India, topped up today with a touch of the bhangra."
+    }
+   ]
+  }
+ ],
+ "surprise": "6",
+ "answer": "The provided sources do not mention or explain the practice of building airplanes on rooftops in Punjab, so that specific reason cannot be verified from this material. However, they show the century-long migration culture behind Punjab's NRI identity—centered on Doaba, including Jalandhar and Hoshiarpur—where large numbers of Punjabis have moved abroad to places like the UK, Canada, the US, Italy, Spain, and Hong Kong for work and studies.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/Punjabi_diaspora",
+  "B": "https://en.wikipedia.org/wiki/Music_of_Punjab",
+  "C": "https://en.wikipedia.org/wiki/Doaba",
+  "D": "https://en.wikipedia.org/wiki/Punjab,_India",
+  "E": "https://en.wikipedia.org/wiki/Punjabi_language",
+  "F": "https://en.wikipedia.org/wiki/Punjabi_Sikhs",
+  "G": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+  "H": "https://www.punjabdata.com/Majha-Malwa-Doaba.aspx",
+  "I": "https://economictimes.indiatimes.com/magazines/panache/how-the-recent-punjabi-migration-to-spain-and-italy-is-a-departure-for-the-diaspora/articleshow/65180012.cms?from=mdr",
+  "J": "https://www.thehindu.com/sci-tech/energy-and-environment/caught-down-the-wire-punjabs-blackbuck-fight-for-existence/article26297808.ece"
+ }
+}

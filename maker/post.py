@@ -1,7 +1,7 @@
 """Posts the next finished reel: Facebook, Instagram, YouTube. python maker/post.py [dry]
 Each page is written down in posted.json the moment it is public, so nothing is ever posted twice; a page that failed is tried again at the next slot.
 Switch: repository variable AUTO_POST=on. Once a day (Indian date)."""
-import sys,os,json,time,datetime,urllib.parse,urllib.request,urllib.error
+import sys,os,json,time,datetime,subprocess,urllib.parse,urllib.request,urllib.error
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from common import env,save
 from run import J,get,sh
 V='v26.0';G='https://graph.facebook.com/'+V;DRY='dry' in sys.argv
@@ -15,6 +15,7 @@ def call(u,data=None,h=None,method=None,timeout=120,raw=False):
         try:return e.code,json.loads(b),e.headers
         except ValueError:return e.code,{'raw':b[:300].decode('utf8','replace')},e.headers
     except OSError as e:return 0,{'net':type(e).__name__},{}
+dur=lambda f:float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],check=True,capture_output=True,text=True).stdout)
 def q(**k):return '?'+urllib.parse.urlencode(k)
 short=lambda b:json.dumps(b,ensure_ascii=False)[:300]
 def form(fields,name,data,mime):
@@ -38,8 +39,8 @@ def brisk(src,length):
     """Instagram shows reels up to 90 s to new people: a longer one runs a little faster there, the voice keeps its pitch"""
     if length<=89:return src,length
     k=min(length/88.6,1.15)                                             # never faster than that; Instagram takes longer ones too
-    o=src.replace('.mp4','_ig.mp4');sh('ffmpeg','-v','error','-y','-i',src,'-filter_complex',f'[0:v]setpts=PTS/{k:.5f},fps=30[v];[0:a]atempo={k:.5f}[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','medium','-crf','19','-maxrate','14M','-bufsize','28M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',o);import film
-    return o,film.dur(o)
+    o=src.replace('.mp4','_ig.mp4');sh('ffmpeg','-v','error','-y','-i',src,'-filter_complex',f'[0:v]setpts=PTS/{k:.5f},fps=30[v];[0:a]atempo={k:.5f}[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','medium','-crf','19','-maxrate','14M','-bufsize','28M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',o)
+    return o,dur(o)
 def link(i,f):
     """Instagram's direct upload refuses big files (ProcessingFailedError), a public link works: the copy waits in the reel's own release"""
     from run import gh,R
@@ -90,7 +91,7 @@ def main():
     if not half and not DRY and any(x.get('date')==today for x in L.values()):print('today\'s reel is out already');return
     F=half or state()[0]
     if not F:raise SystemExit('no finished reel in stock')
-    i=F[0];D=f'work/post{i}';[get(i,x,D) for x in('final.mp4','cover.jpg','post.json')];P=J(D+'/post.json');v=open(D+'/final.mp4','rb').read();cover=open(D+'/cover.jpg','rb').read();import film;length=film.dur(D+'/final.mp4')
+    i=F[0];D=f'work/post{i}';[get(i,x,D) for x in('final.mp4','cover.jpg','post.json')];P=J(D+'/post.json');v=open(D+'/final.mp4','rb').read();cover=open(D+'/cover.jpg','rb').read();length=dur(D+'/final.mp4')
     x={} if DRY else L.setdefault(i,dict(title=P['title'],date=today));print('reel',i,P['title'],f'{length:.1f} s, {len(v)/1e6:.0f} MB',flush=True);W=[]
     for k,f in (('facebook',lambda:facebook(P,v,cover)),('instagram',lambda:instagram(P,D+'/final.mp4',length,i)),('youtube',lambda:youtube(P,v,cover))):
         if str(x.get(k,'')).startswith(('http','?')):continue

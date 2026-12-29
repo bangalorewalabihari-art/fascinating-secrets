@@ -195,6 +195,48 @@
      "quote": "Due to this, and strong links between the language and cultural identity, the Singaporean Malay community has retained stronger usage of their mother tongue than others in the country."
     }
    ]
+  },
+  {
+   "id": 16,
+   "fact": "Singapore's banknotes carry the name Singapore in four languages: English, Malay, Mandarin and Tamil.",
+   "quotes": [
+    {
+     "src": "P",
+     "quote": "all our banknotes spell 'Singapore' in these four languages to reflect our multiracial identity"
+    },
+    {
+     "src": "Q",
+     "quote": "features the name 'Singapore' written in the island's four official languages, English, Mandarin, Malay and Tamil"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fact": "Indians are about nine percent of Singapore's residents.",
+   "quotes": [
+    {
+     "src": "T",
+     "quote": "itself makes up 9.0 per cent of Singapore's total resident population as of 2020"
+    },
+    {
+     "src": "U",
+     "quote": "9.0% Indian for 2023"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "fact": "Tamil was chosen because Tamils are the largest Indian group in Singapore.",
+   "quotes": [
+    {
+     "src": "R",
+     "quote": "almost two-thirds of Indians are of Tamil ancestry, which explains why Tamil is one of the country's four official languages"
+    },
+    {
+     "src": "S",
+     "quote": "the three languages other than English were chosen to correspond with the major ethnic groups present in Singapore at the time"
+    }
+   ]
   }
  ],
  "surprise": 13,
@@ -214,6 +256,12 @@
   "L": "https://www.thinkchina.sg/society/can-chinese-language-survive-singapore",
   "M": "https://www.emirates247.com/news/emirates/first-tamil-daily-launched-in-uae-2014-12-12-1.573128",
   "N": "http://countrystudies.us/singapore/20.htm",
-  "O": "https://www.straitstimes.com/singapore/singaporeans-feel-english-should-be-main-language-used-in-public-with-space-for-other"
+  "O": "https://www.straitstimes.com/singapore/singaporeans-feel-english-should-be-main-language-used-in-public-with-space-for-other",
+  "P": "https://sgdbanknotes.com/singapore-in-four-languages/",
+  "Q": "https://www.thomascook.com/holidays/singapore/travel-money",
+  "R": "https://minorityrights.org/communities/indians-3/",
+  "S": "https://en.wikipedia.org/wiki/Languages_of_Singapore",
+  "T": "https://en.wikipedia.org/wiki/Singapore_Tamils",
+  "U": "https://en.wikipedia.org/wiki/South_Asian_languages_in_Singapore"
  }
 }

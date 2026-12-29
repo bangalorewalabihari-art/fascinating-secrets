@@ -279,6 +279,66 @@
      "quote": "Existing non-electronic passports will remain valid until their expiry."
     }
    ]
+  },
+  {
+   "id": 21,
+   "fact": "A white passport (official passport) is issued to people travelling on Government of India duty.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Issued to individuals representing the Government of India on official business"
+    },
+    {
+     "src": "Q",
+     "quote": "white is for government officials on sanctioned duty"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "fact": "A maroon passport (diplomatic passport) is issued to diplomats, ministers and Members of Parliament.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Issued to Indian diplomats, Members of Parliament, members of the Union Council of Ministers"
+    },
+    {
+     "src": "Q",
+     "quote": "maroon is for diplomats and eligible family"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "fact": "In January 2018 India planned an orange passport for workers with emigration check (ECR) status.",
+   "quotes": [
+    {
+     "src": "S",
+     "quote": "changing the colour of ECR passports for unskilled workers"
+    },
+    {
+     "src": "R",
+     "quote": "decision to issue passports with orange-coloured jackets to those with ECR status"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "fact": "The orange passport plan was withdrawn within weeks after protests that it would treat people differently; it was never issued.",
+   "quotes": [
+    {
+     "src": "S",
+     "quote": "India shelves orange passport plan after protests"
+    },
+    {
+     "src": "R",
+     "quote": "India on Tuesday rescinded its decision to issue passports with orange-coloured jackets"
+    },
+    {
+     "src": "Q",
+     "quote": "India issues blue, white and maroon passports"
+    }
+   ]
   }
  ],
  "surprise": 5,
@@ -299,6 +359,9 @@
   "M": "https://www.financialexpress.com/life/technology-india-launches-e-passport-heres-everything-you-need-to-know-about-how-to-apply-online-eligibility-and-key-benefits-3892261/",
   "N": "https://indianexpress.com/article/explained/one-tenth-of-indian-passport-holders-now-have-e-passports-whats-so-special-about-these-10487536/",
   "O": "https://www.businesstoday.in/latest/economy-politics/story/passport-seva-project-passport-seva-kendra-mea-data-passports-85474-2017-07-24",
-  "P": "https://wise.com/in/blog/visa-on-arrival-for-indians"
+  "P": "https://wise.com/in/blog/visa-on-arrival-for-indians",
+  "Q": "https://www.visaverge.com/passport/indias-passport-blue-ordinary-white-official-maroon-diplomatic/",
+  "R": "https://www.business-standard.com/article/economy-policy/no-orange-passport-for-those-with-ecr-last-page-to-continue-to-be-printed-118013001669_1.html",
+  "S": "https://gulfnews.com/world/asia/india/india-shelves-orange-passport-plan-after-protests-1.2165664"
  }
 }
