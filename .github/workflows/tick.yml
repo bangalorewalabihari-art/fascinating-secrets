@@ -1,0 +1,19 @@
+# Looks a few times a day whether the next reel must be begun. Started by the Cloudflare timer; the schedule here is only the reserve.
+name: tick
+on:
+  workflow_dispatch:
+  schedule: [{cron: "35 */6 * * *"}]
+permissions: {contents: write, actions: write}
+concurrency: {group: tick, cancel-in-progress: false}
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - env: {ENV_FILE: "${{ secrets.ENV_FILE }}"}
+        run: |
+          printf '%s' "$ENV_FILE" | tr -d '\r' > .env
+          python3 maker/tick.py

@@ -90,7 +90,9 @@ def main(i):
         s=queries(q);P=pages.collect(s['queries'],s['must']);print(len(P),'pages from',len({p['site'] for p in P.values()}),'sites')
         if len({p['site'] for p in P.values()})<3:raise RuntimeError('too few sources for this subject')
         F=facts(q,P);F['sites']={k:p['url'] for k,p in P.items()};save(D+'/facts.json',F)
-    print(len(F['facts']),'facts, each with two sources');j=write(q,F)
+    print(len(F['facts']),'facts, each with two sources')
+    if '--facts' in sys.argv:return
+    j=write(q,F)
     for k in range(4):
         r=review(j,F);bad=[x for x in r['lines'] if not x['ok']];print(f'review {k+1}: story {r["story"]}/10, lines to fix {[x["n"] for x in bad]}')
         if not bad and r['story']>=8:break
