@@ -23,8 +23,8 @@
   "Comment"
  ],
  "cast": {
-  "G": "A Nepali Gorkha soldier around 27, sturdy athletic build, broad Himalayan face, clean-shaven chin, dark determined eyes, short black hair tucked under a tilted dark Nepali cloth topi cap, wearing a dusty cream daura-suruwal tunic bound with a wide maroon cotton patuka waist sash, a sheathed curved wooden-handled khukuri resting safely in the sash, brown leather sandals.",
-  "B": "A British East India Company officer around 40, fair ruddy face, light brown sideburns, sharp stern eyes, neat light brown hair under a tall black leather shako cap with a plain brass badge, wearing a crisp crimson wool uniform coat with gold buttons, white cross-belt, dark navy wool trousers, and tall polished black boots.",
+  "G": "A strong broad-shouldered Nepali Gorkha soldier around 32, rugged Himalayan face with high cheekbones, short black moustache, dark determined eyes, short black hair under a tilted dark Nepali cloth topi cap, dusty cream daura-suruwal tunic bound with a wide maroon cotton waist sash, a sheathed curved khukuri in the sash, brown leather sandals.",
+  "B": "A tall broad-shouldered British East India Company officer around 45, ruddy lined face with a square jaw, thick light brown moustache joined to big bushy sideburns, sharp stern eyes, a black shako cap of normal size with a plain brass badge, crisp crimson wool uniform coat with gold buttons, white cross-belt, dark navy wool trousers, tall polished black boots.",
   "M": "A dignified Nepali royal minister around 52, warm weathered face, neat salt-and-pepper thin moustache, calm intelligent eyes, dark patterned cloth topi cap, wearing an off-white cotton daura-suruwal tunic, a dark woven wool vest, a deep crimson shawl draped across one shoulder, and a plain gold ring on his right hand."
  },
  "scenes": [
@@ -59,7 +59,7 @@
   {
    "n": "hillview",
    "line": 2,
-   "pic": "Two hundred years ago along a steep rocky Himalayan hilltop trail surrounded by ancient pine trees and mossy stone walls. Viewed from behind on the cliff edge stand two small Nepali lookouts in dusty wool vests and dark caps gazing down into a deep cloud-filled valley far below. Golden dawn sunlight cuts brightly across jagged snow peaks and misty cliffs.",
+   "pic": "Two Nepali watchmen, grown men with broad shoulders in dusty wool vests and dark caps, one with a grey beard and one with a black moustache, stand large at the edge of a steep Himalayan hilltop two hundred years ago, seen from the waist up from the side, and look down into a deep valley full of clouds, pine trees, golden dawn light on snow peaks.",
    "move": "The two lookouts lean slightly forward over the rocky edge, one points firmly down toward the misty valley below. Thick white morning fog swirls upwards along the pine cliffside, tall grass bends in the chilly mountain wind, bright sunbeams shift across the snowy peaks, slow camera crane push forward."
   },
   {
@@ -75,7 +75,7 @@
    "line": 2,
    "at": "और",
    "pic": "Top of a sunlit rocky mountain ridge behind a low stacked stone parapet with crisp open sky filling the upper half. Gorkha soldier G stands firmly at center beside two distinct companions: an older lean mountain man with weathered lines and grey-streaked hair under a brown cap, and a sturdy boyish recruit with wide dark eyes and black vest. Morning gold rims their shoulders, knees up.",
-   "move": "Gorkha soldier G rests his hand steadily near his sash, breathes calmly, and glances down the ridge with fearless eyes before looking right at the camera and nodding. His two companions shift solidly into stance beside the stone wall, wind tugs their cloth sashes and loose clouds race behind them, slow camera push in.",
+   "move": "The Gorkha soldier breathes calmly, turns his head along the ridge and then looks right at the viewer with fearless eyes, the old man in front looks around, clouds drift behind the mountains, slow camera push in.",
    "cast": "G",
    "g": {
     "type": "plate",
@@ -96,7 +96,7 @@
    "n": "tibetpass",
    "line": 3,
    "at": "रास्ता",
-   "pic": "Dramatic high-altitude rocky mountain pass winding smoothly between towering white snow peaks toward distant stone plateau roofs glowing under golden afternoon sun, vast bright blue sky overhead. Plain cream woven cloth strips hang across stone cairns lining the rocky trail. No people in the close foreground, sweeping clear cinematic vista.",
+   "pic": "A high rocky mountain pass winding between towering white snow peaks toward far stone houses with flat roofs, a narrow stone trail, plain cream cloth strips on ropes between stone heaps, golden afternoon sun, wide bright blue sky. No people, only the landscape.",
    "move": "Bright afternoon clouds sweep rapidly behind the white Himalayan peaks, warm golden light travels along the narrow winding stone trail, loose dust puffs across the cold ridge, plain cream cloth strips flutter vigorously in the strong high-altitude wind, slow aerial camera glide forward.",
    "g": {
     "type": "plate",
@@ -165,7 +165,7 @@
   {
    "n": "gorkhabrave",
    "line": 6,
-   "pic": "Windswept foggy mountain crest behind low stone walls, knees up. Gorkha soldier G and two differently dressed mountain companions brace stout round dark-wood shields and lift gleaming curved khukuris high overhead in proud fearless defiance against swirling wind and smoke. Far below in hazy grey mist on the slope, distant red-coated figures halt in stunned surprise.",
+   "pic": "The Gorkha soldier stands large in the middle on a foggy mountain ridge, seen from the waist up, shouts bravely and holds one short curved khukuri knife up beside his head, behind him on each side one grown Nepali fighter, one stout with a grey moustache, one lean with a scarf, each with a round dark wooden shield in front of the chest, swirling mist, cold morning light.",
    "move": "Gorkha soldier G raises his curved khukuri high above his shoulder, shouts fiercely with blazing eyes while his companions plant their round shields firmly on the rocky ridge. Thick swirling fog and dust clouds rush briskly past their boots, sashes snap loudly in the mountain gale, slow camera push in.",
    "cast": "G"
   },
@@ -206,7 +206,7 @@
    "n": "kumaongarhwa",
    "line": 7,
    "at": "कुमाऊँ",
-   "pic": "Sweeping lush green mountain valleys of Kumaon and Garhwal dotted with warm slate-roofed stone village homes and terraced green slopes beneath a huge clear pale blue sky. On a mossy ridge in the foreground stand two ordinary colonial surveyors in beige linen jackets lifting a heavy pale grey stone boundary pillar cleanly into freshly dug earth.",
+   "pic": "Two grown surveyors in beige linen jackets, one stout with a brown beard, one lean and older with grey hair and a hat, set a heavy pale stone boundary post upright into fresh earth, seen large from the knees up, behind them green mountain valleys with terraced slopes and slate-roofed stone houses, huge clear pale blue sky.",
    "move": "The two surveyors heave together to set the stone boundary pillar upright, then step back wiping dust from their sleeves. Warm afternoon clouds glide softly across distant snow-tipped ridges, tall mountain grass ripples across terraced fields, woodsmoke curls softly from village chimneys below, slow camera pan right.",
    "g": {
     "type": "plate",
@@ -220,7 +220,7 @@
    "n": "savedrule",
    "line": 8,
    "pic": "Sun-drenched carved wooden palace courtyard in Kathmandu with bright blue sky open above low tiled eaves, waist up. Nepali minister M sits upright on a crimson-cushioned wooden seat holding a gleaming plain brass royal seal steadily in his right hand. Beside him stands a young palace guard with clean-shaven face in brown tunic looking calm and alert.",
-   "move": "Nepali minister M lifts the plain brass royal seal slightly with serene pride, looks squarely at the viewer, and speaks with gentle authority. The young guard straightens his posture warmly, dappled sunlight shimmers through carved wooden latticework, faint incense smoke rises lazily into the sunlit courtyard, slow camera push in.",
+   "move": "The Nepali minister lifts the brass royal seal slightly with calm pride, looks at the viewer and speaks with gentle authority, his shawl moves in the breeze, clouds drift above the palace roofs, slow camera push in.",
    "cast": "M",
    "g": {
     "type": "plate",
@@ -329,7 +329,7 @@
    "line": 11,
    "at": "लिखकर",
    "pic": "Bright formal 1920s oak-paneled diplomatic hall with a tall sunlit arched window casting open bright light behind heads, waist up. A clean-shaven older British diplomat around 58 with neatly parted silver hair in a dark tailored wool suit hands a blank cream ribbon-tied certificate to a proud Nepali envoy around 42 wearing a crisp black wool coat and dark Nepali cap.",
-   "move": "The British diplomat extends the ribbon-tied cream certificate politely with a dignified smile. The Nepali envoy accepts it gracefully with both hands, stands taller, and nods warmly toward the camera, dust motes glint vibrantly inside crisp afternoon window sunbeams, curtains stir lightly, slow camera push in.",
+   "move": "The older British diplomat smiles politely, nods and speaks, the Nepali envoy answers with a proud smile, both look at each other, light shines through the tall window, slow camera push in.",
    "g": {
     "type": "plate",
     "top": "ब्रिटेन ने माना",
@@ -353,11 +353,12 @@
   }
  ],
  "cover": {
-  "pic": "Dramatic waist-up close-up in bright golden morning sunlight against a crisp blue sky and glowing snow-capped Himalayan peaks far below. A fearless young Nepali Gorkha soldier around 27 with wide intense stunned eyes locked straight at the viewer, tilted dark Nepali cap, cream daura-suruwal tunic and maroon sash, holds a gleaming curved wooden-handled khukuri proudly up across his chest.",
+  "pic": "A strong grown Nepali Gorkha soldier around 32 with a short black moustache, seen from the waist up, wide stunned eyes looking straight at the viewer, dark Nepali cap, cream tunic and maroon sash, holds one short curved khukuri knife with a wooden handle upright in front of his chest, bright golden morning light on his face, crisp blue sky and snow peaks behind, exactly one person.",
   "small": "अंग्रेज़ों से",
   "big": "नेपाल",
   "end": "कैसे बचा?",
-  "strip": null
+  "strip": null,
+  "cast": null
  },
  "search": [
   "नेपाल अंग्रेजों का गुलाम क्यों नहीं बना",

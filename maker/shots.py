@@ -5,6 +5,8 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 from ai import ask
 from pics import ST,E1,E0
+GROWN=' Grown-ups are clearly grown-up: mature faces with a strong jaw, broad shoulders, tall adult bodies, normal sized heads and hats.'
+NOBODY=re.compile(r'\b(no|without) (people|persons?|humans?)\b',re.I);LAND='High-end 3D animated feature film still of a landscape without any people or faces, richly detailed, physically based materials, cinematic lighting, volumetric light, global illumination, vertical 9:16 composition. '
 LIMIT=int(os.environ.get('PICTURES','75'));made=0
 def make(prompt,refs,seed,path):
     global made
@@ -26,7 +28,7 @@ def look(D,L,cast):
         G=L[k:k+5];I=[]
         for s in G:f=io.BytesIO();Image.open(f'{D}/shots/{s["n"]}.jpg').resize((480,840)).save(f,'JPEG',quality=85);I.append(f.getvalue())
         ok=lambda r:None if [x.get('name') for x in r.get('pictures',[])]==[s['n'] for s in G] else 'one entry per picture, same order and names'
-        r=ask('Check these pictures of an animated film, in this order:\n'+'\n'.join(f'{s["n"]}: {s["pic"]}' for s in G)+f'\nPeople who return: {json.dumps(cast,ensure_ascii=False)}\nReturn JSON {{"pictures":[{{"name":"...","ok":true,"why":"","head_top":0.25}}]}}. head_top = how far down the top of the highest head is (0 = upper edge, 1 = lower edge, null without people). ok=false only for a clear fault a viewer would notice: a third arm or hand, melted face, readable or garbled writing, black bars, wrong number of main people, people who look like copies of each other, the main thing missing, clothes of a wrong place or time, a woman in a turban, wounds.',ok,.1,images=I)
+        r=ask('Check these pictures of an animated film, in this order:\n'+'\n'.join(f'{s["n"]}: {s["pic"]}' for s in G)+f'\nPeople who return: {json.dumps(cast,ensure_ascii=False)}\nReturn JSON {{"pictures":[{{"name":"...","ok":true,"why":"","head_top":0.25}}]}}. head_top = how far down the top of the highest head is (0 = upper edge, 1 = lower edge, null without people). ok=false only for a clear fault a viewer would notice: a third arm or hand, melted face, readable or garbled writing, black bars, wrong number of main people, people who look like copies of each other, a grown-up (officer, soldier, trader) who looks like a child, the main thing missing, clothes or things of a wrong place or time (in an old story: wristwatch, modern vest, asphalt road), a woman in a turban, wounds.',ok,.1,images=I)
         for x,s in zip(r['pictures'],G):
             if not x['ok']:bad[s['n']]=x['why']
             elif (s.get('g') or {}).get('type')=='plate' and isinstance(x.get('head_top'),(int,float)) and x['head_top']<.17:bad[s['n']]='the head is too high for the plate'
@@ -36,12 +38,15 @@ def main(D,names=()):
     P=load(D+'/plan.json');C=P.get('cast',{})
     for d in('shots','cast'):os.makedirs(f'{D}/{d}',exist_ok=True)
     for k,v in C.items():
-        if not os.path.exists(f'{D}/cast/{k}.png'):make(ST+f'Portrait of {v}. Seen from the chest up, looking at the viewer, simple softly blurred background, face in the upper middle.'+E1,(),11,f'{D}/cast/{k}.png')
+        if not os.path.exists(f'{D}/cast/{k}.png'):make(ST+f'Portrait of {v}. Seen from the chest up, looking at the viewer, simple softly blurred background, face in the upper middle.'+GROWN+E1,(),11,f'{D}/cast/{k}.png')
     S=[s for s in P['scenes'] if s.get('pic')]+[dict(n='cover',pic=P['cover']['pic'],cast=P['cover'].get('cast'))];S=[s for s in S if not names or s['n'] in names]
     def one(s,seed):
         r=s.get('cast') or '';w='' if not r else 'The person from the reference picture. ' if len(r)==1 else 'First reference picture: '+C[r[0]]+'. Second reference picture: '+C[r[1]]+'. '
-        top=' There is much empty background above the heads, all heads are below the upper quarter of the picture.' if (s.get('g') or {}).get('type')=='plate' else ' The face is in the middle of the picture.' if s['n']=='cover' else ''
-        return draw(ST+w+s['pic']+top+E1,[f'{D}/cast/{x}.png' for x in r],seed,f'{D}/shots/{s["n"]}.jpg')
+        top=' The people are large and seen from the knees up, their heads are a little below the upper quarter of the picture, above them is empty background.' if (s.get('g') or {}).get('type')=='plate' else ' The face is in the middle of the picture.' if s['n']=='cover' else ''
+        pic=s['pic']
+        for c in r:pic=re.sub(rf'(?<=[a-z]) {c}\b','',pic)               # "officer B" -> "officer"
+        if NOBODY.search(pic):return draw(LAND+pic+E0,(),seed,f'{D}/shots/{s["n"]}.jpg')
+        return draw(ST+w+pic+top+GROWN+E1,[f'{D}/cast/{x}.png' for x in r],seed,f'{D}/shots/{s["n"]}.jpg')
     new=[s for s in S if names or not os.path.exists(f'{D}/shots/{s["n"]}.jpg')]
     with ThreadPoolExecutor(4) as X:gone={s['n'] for s,k in zip(new,X.map(lambda s:one(s,7),new)) if not k}
     if 'cover' in gone or len(gone)>4:raise RuntimeError(f'the picture service refuses {sorted(gone)}')
