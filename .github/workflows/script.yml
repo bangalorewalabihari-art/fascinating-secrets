@@ -1,0 +1,19 @@
+# Writes the next script ahead (facts from two sources each, story, checks). Free: Gemini + GitHub.
+name: script
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+concurrency: {group: script, cancel-in-progress: false}
+jobs:
+  script:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: script
+        env: {GH_TOKEN: "${{ github.token }}", ENV_FILE: "${{ secrets.ENV_FILE }}"}
+        run: |
+          printf '%s' "$ENV_FILE" | tr -d '\r' > .env
+          python maker/ahead.py

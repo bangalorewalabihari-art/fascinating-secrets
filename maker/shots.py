@@ -1,5 +1,5 @@
 """Makes and checks the pictures of plan.json. python maker/shots.py <reel folder> [names]      About 107 neurons a picture, 10,000 a day are free."""
-import sys,os,io
+import sys,os,io,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from common import *
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
@@ -10,6 +10,15 @@ def make(prompt,refs,seed,path):
     global made
     if made>=LIMIT:raise RuntimeError(f'the limit of {LIMIT} pictures is reached')
     made+=1;b=picture(prompt,refs,seed);Image.open(io.BytesIO(b)).convert('RGB').save(path,quality=95)
+RISKY=re.compile(r'\b(battles?|wars?|fight(s|ing)?|soldiers?|guns?|muskets?|cannons?|swords?|weapons?|blood\w*|dead|dying|kill\w*|shirtless|bare[- ]?chest(ed)?|naked|young|little|girls?|boys?|child(ren)?)\b',re.I)
+def draw(prompt,refs,seed,path):
+    """the picture service sometimes refuses a harmless text: other seed, then without the words it may dislike. False = it stays refused"""
+    for t,s in((prompt,seed),(prompt,seed+100),(RISKY.sub('',prompt),seed+200)):
+        try:make(t,refs,s,path);return True
+        except RuntimeError as e:
+            if 'flagged' not in str(e) and '3030' not in str(e):raise
+            print('  refused:',os.path.basename(path),flush=True)
+    return False
 def look(D,L,cast):
     """a second pair of eyes, five pictures at a time. Returns {name: what is wrong}"""
     bad={}
@@ -21,6 +30,7 @@ def look(D,L,cast):
         for x,s in zip(r['pictures'],G):
             if not x['ok']:bad[s['n']]=x['why']
             elif (s.get('g') or {}).get('type')=='plate' and isinstance(x.get('head_top'),(int,float)) and x['head_top']<.17:bad[s['n']]='the head is too high for the plate'
+            else:save(D+'/good.json',sorted({*(load(D+'/good.json') or []),s['n']}))      # looked at and fine: a second try does not ask again
     return bad
 def main(D,names=()):
     P=load(D+'/plan.json');C=P.get('cast',{})
@@ -31,9 +41,20 @@ def main(D,names=()):
     def one(s,seed):
         r=s.get('cast') or '';w='' if not r else 'The person from the reference picture. ' if len(r)==1 else 'First reference picture: '+C[r[0]]+'. Second reference picture: '+C[r[1]]+'. '
         top=' There is much empty background above the heads, all heads are below the upper quarter of the picture.' if (s.get('g') or {}).get('type')=='plate' else ' The face is in the middle of the picture.' if s['n']=='cover' else ''
-        make(ST+w+s['pic']+top+E1,[f'{D}/cast/{x}.png' for x in r],seed,f'{D}/shots/{s["n"]}.jpg')
-    with ThreadPoolExecutor(4) as X:list(X.map(lambda s:one(s,7),[s for s in S if names or not os.path.exists(f'{D}/shots/{s["n"]}.jpg')]))
-    todo=S
+        return draw(ST+w+s['pic']+top+E1,[f'{D}/cast/{x}.png' for x in r],seed,f'{D}/shots/{s["n"]}.jpg')
+    new=[s for s in S if names or not os.path.exists(f'{D}/shots/{s["n"]}.jpg')]
+    with ThreadPoolExecutor(4) as X:gone={s['n'] for s,k in zip(new,X.map(lambda s:one(s,7),new)) if not k}
+    if 'cover' in gone or len(gone)>4:raise RuntimeError(f'the picture service refuses {sorted(gone)}')
+    if gone:                                                             # a refused picture: the scene becomes a closer look at the clip before it
+        last=next(s['n'] for s in P['scenes'] if s.get('pic') and s['n'] not in gone)
+        for s in P['scenes']:
+            if s['n'] in gone:
+                for k in('pic','move','cast','lips'):s.pop(k,None)
+                s.update(use=last,crop=[.22,.3,.56])
+            elif s.get('pic'):last=s['n']
+            elif s.get('use') in gone:s['use']=last
+        S=[s for s in S if s['n'] not in gone];save(D+'/plan.json',P);print('scenes without a picture of their own:',sorted(gone))
+    seen=set() if names else set(load(D+'/good.json') or []);todo=[s for s in S if s['n'] not in seen];bad={}
     for seed in(21,34,55,None):
         bad=look(D,todo,C);print(len(todo)-len(bad),'good,',len(bad),'to make again:',bad,flush=True);todo=[s for s in todo if s['n'] in bad]
         if not bad or seed is None:break

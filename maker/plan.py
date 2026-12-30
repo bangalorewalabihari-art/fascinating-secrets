@@ -41,8 +41,12 @@ def good(g):
     if t=='route':
         try:return bool(g.get('from') and g.get('dest')) and not route(g)
         except (KeyError,TypeError,IndexError,ValueError,ZeroDivisionError):return False
+SWAP=[(r'maps?','old parchment'),(r'flags?','plain cloth banner'),(r'newspaper','folded paper'),(r'letters','folded papers'),(r'signboard|sign','plain wooden board'),(r'screen','plain board'),(r'logo','plain mark'),(r'disney|pixar','')]
 def mend(j,A):
     """small slips of the AI are put right here, only real faults go back to it"""
+    for s in [s for s in j.get('scenes') or [] if isinstance(s,dict)]+[j.get('cover') if isinstance(j.get('cover'),dict) else {}]:
+        if s.get('pic'):
+            for a,b in SWAP:s['pic']=re.sub(rf'\b({a})\b',b,str(s['pic']),flags=re.I)
     Q=[s for s in j.get('scenes') or [] if isinstance(s,dict)];j['scenes']=Q;M={}
     for i,s in enumerate(Q):
         o=str(s.get('n'));n=re.sub('[^a-z0-9]','',o.lower())[:12]

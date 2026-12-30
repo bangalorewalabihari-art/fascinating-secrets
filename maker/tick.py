@@ -3,7 +3,14 @@ import json,os,time
 from run import gh,J,R
 from stock import state
 KEEP=2
+def write_ahead():
+    """once a day, after Gemini's new day has begun (08:00 UTC), the next script is written"""
+    try:
+        t=time.gmtime();day=time.strftime('%Y-%m-%d',t);X=json.loads(gh('run','list','-R',R,'--workflow','script.yml','-L','5','--json','createdAt'))
+        if t.tm_hour>=8 and not any(x['createdAt'][:10]==day for x in X):gh('workflow','run','script.yml','-R',R);print('script writer started')
+    except Exception as e:print('script writer not started:',str(e)[:200])
 def main():
+    write_ahead()
     r=[x for x in json.loads(gh('run','list','-R',R,'--workflow','make.yml','-L','20','--json','status,displayTitle,createdAt,conclusion'))]
     if any(x['status']!='completed' for x in r):print('a reel is being made');return
     F,O,N=state();print('finished',F,'open',O,'new',len(N))
