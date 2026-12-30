@@ -1,0 +1,262 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "British colonial governor Sir Arthur Gordon introduced Indian indentured labourers to work on sugarcane plantations in Fiji.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "Gordon decided in 1878 to import indentured labourers from India to work on the sugarcane fields that had taken the place of the cotton plantations."
+    },
+    {
+     "src": "H",
+     "quote": "The first colonial governor of Fiji, Sir Arthur Gordon, introduced Indian indentured laborers to work on Australian-owned sugar cane plantations."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "Colonial authorities introduced Indian indenture because they were unwilling to exploit indigenous Fijian labour.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "The colonial authorities promoted the sugar cane industry, recognising the need to establish a stable economic base for the colony, but were unwilling to exploit indigenous labour"
+    },
+    {
+     "src": "H",
+     "quote": "The introduction of Indian indentured laborers into Fiji was a key element of Gordon's policy to protect the indigenous community."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "Between 1879 and 1916, about 60,000 Indian indentured labourers arrived in Fiji.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "Between 1879 and 1916, a total of 60,000 South Asians arrived in Fiji."
+    },
+    {
+     "src": "K",
+     "quote": "Between 1879 and 1916 the British transported over 60,000 Indians to Fiji to work on the islands’ sugar cane plantations."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Indian indentured labourers first began arriving in Fiji in 1879.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "The 463 Indians arrived on 14 May 1879 – the first of some 61,000 that were to come before the scheme ended in 1916."
+    },
+    {
+     "src": "J",
+     "quote": "Indian indentured labourers began to arrive in 1879: eventually 61,000 girmitiyas."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Many Indian workers agreed to indentured labour to escape poverty and famines in India.",
+   "quotes": [
+    {
+     "src": "N",
+     "quote": "Many Indians agreed to become indentured labourers to escape the widespread poverty and famine in the 19th century."
+    },
+    {
+     "src": "I",
+     "quote": "The indentured workers sought to escape poverty and famines that were a frequent occurrence during the period of British colonial rule in India."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "Many recruits were deceived or misled regarding their destinations and working terms.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "Although described by colonial authorities as \"free\" migration, many recruits were deceived, coerced, or kidnapped"
+    },
+    {
+     "src": "I",
+     "quote": "Many were commonly misled about where they were departing for and the wages they would receive."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "Indentured Indian labourers were bound by agreements requiring them to work in Fiji for five years.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "The contracts of the indentured labourers, which they called girmit (agreements), required them to work in Fiji for a period of five years."
+    },
+    {
+     "src": "H",
+     "quote": "Most of the migrants chose to remain in the islands after the expiration of their five-year contracts."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "Indentured labourers on plantations experienced harsh and severe working conditions with long daily hours.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "The conditions at work were harsh, with long working hours and low wages."
+    },
+    {
+     "src": "J",
+     "quote": "Only in Fiji did CSR employ farm labour directly, and working conditions were severe: driven to the cane fields at dawn, labourers worked at least a nine-hour day"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "Plantation workers were subjected to physical beatings and whipped by overseers.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "“We were whipped for small mistakes. If you woke up late, i.e. later than 3am, you got whipped."
+    },
+    {
+     "src": "J",
+     "quote": "In brief, profits were made by “placing an underpaid Indian at the receiving end of an Australian overseer’s whip or swagger stick”."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "The Colonial Sugar Refining Company maintained operations in Fiji's sugar industry until ending them in 1973.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "The Colonial Sugar Refining Company (Fiji) began operations in Fiji in 1880 and until it ceased operations in 1973, had a considerable influence"
+    },
+    {
+     "src": "J",
+     "quote": "The company was able to control the production, milling and refining of Fijian sugar throughout the colonial era, winding up its operations only in 1973"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "Most Indian indentured labourers chose to settle permanently in Fiji after their contracts expired instead of returning to India.",
+   "quotes": [
+    {
+     "src": "H",
+     "quote": "Most of the migrants chose to remain in the islands after the expiration of their five-year contracts."
+    },
+    {
+     "src": "B",
+     "quote": "After the end of servitude, most Indians stayed in Fiji, mainly as farmers, but some moved into more urban areas to work."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "The British government officially brought the indentured labour system to an end in 1917.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "The system of indentured labour was officially abolished by British government in 1917."
+    },
+    {
+     "src": "F",
+     "quote": "However, the British-led Indian indenture system for other colonies finally ended in 1917."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "By the late twentieth century, ethnic Indians had grown to make up about half of the total population in Fiji.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "In 1977 The Economist reported that ethnic Fijians were a minority of 255,000, in a total population of 600,000 of which fully half were of Indian descent"
+    },
+    {
+     "src": "K",
+     "quote": "Prior to the 1987 coup that removed the multi-ethnic Labour Party from government, ethnic Indians accounted for around 50 percent of Fiji’s population."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "In 1999, Mahendra Chaudhry made history by becoming Fiji's first ethnic Indian prime minister.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "Mahendra Chaudhry became Fiji's first Indo-Fijian Prime Minister on 19 May 1999, although he was couped just a year later."
+    },
+    {
+     "src": "K",
+     "quote": "In 1999, Chaudhry achieved a milestone for the country in becoming Fiji’s first, and so far only, ethnic Indian prime minister."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "Political instability and coups in Fiji led to large-scale emigration of Indo-Fijians.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "The Indo-Fijian diaspora developed with people of South Asian ancestry leaving Fiji, mainly following the racially inspired coups of 1987 and 2000"
+    },
+    {
+     "src": "K",
+     "quote": "However, the continual political instability in Fiji, and a culturally embedded hostility towards Indo-Fijians has led to their emigration."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fact": "Emigrating Indo-Fijians have primarily relocated to countries including Australia, New Zealand, Canada, and the United States.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "mainly following the racially inspired coups of 1987 and 2000, to settle primarily in Australia, New Zealand, United States and Canada."
+    },
+    {
+     "src": "K",
+     "quote": "with most Indo-Fijians moving to Australia and New Zealand, as well as Canada and the United States."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fact": "Due to continued emigration, the Indo-Fijian proportion of Fiji's population has fallen to approximately one-third today.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "the community has declined to roughly 33% of the total population as of 2017, and down from 37% a decade prior."
+    },
+    {
+     "src": "K",
+     "quote": "As a result their percentage of the population has declined to around 32 percent, with most Indo-Fijians moving to Australia and New Zealand"
+    }
+   ]
+  }
+ ],
+ "surprise": 11,
+ "answer": "Between 1879 and 1916, the British colonial administration brought about 60,000 Indian indentured labourers to Fiji to supply cheap plantation labour while shielding the indigenous population from commercial exploitation. Although recruited under difficult five-year agreements and enduring severe conditions, the vast majority chose to remain in the islands after their contracts ended, laying the foundation for a vibrant community that eventually grew to represent half of Fiji's total population.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/Demographics_of_Fiji",
+  "B": "https://en.wikipedia.org/wiki/Indo-Fijians",
+  "C": "https://en.wikipedia.org/wiki/Leonidas_(ship)",
+  "D": "https://en.wikipedia.org/wiki/Repatriation_of_indentured_Indians_from_Fiji",
+  "E": "https://en.wikipedia.org/wiki/History_of_Fiji",
+  "F": "https://en.wikipedia.org/wiki/Indian_indenture_system",
+  "G": "https://en.wikipedia.org/wiki/Indentured_servitude",
+  "H": "https://www.migrationpolicy.org/journal/country-profile/fiji-islands-immigration-emigration",
+  "I": "https://www.striking-women.org/module/map-major-south-asian-migration-flows/indentured-labour-south-asia-1834-1917",
+  "J": "https://pyrmonthistory.net.au/csr-in-fiji",
+  "K": "https://thediplomat.com/2017/03/indo-fijians-and-fijis-coup-culture/",
+  "L": "http://www.caribbean-atlas.com/en/themes/waves-of-colonization-and-control-in-the-caribbean/waves-of-colonization/the-experience-of-indian-indenture-in-trinidad-arrival-and-settlement.html",
+  "M": "https://www.fijivillage.com/news-feature/Descendants-of-Girmitiyas-now-known-as-Luvedra-na-Ratu---Ro-Teimumu-95ks2r/",
+  "N": "http://www.nationalarchives.gov.uk/help-with-your-research/research-guides/indian-indentured-labourers/",
+  "O": "https://www.fijitimes.com/the-arrival-and-rise-of-sikhs-in-fiji/",
+  "P": "https://archives.anu.edu.au/exhibitions/csr-company-limited-fiji/indians"
+ }
+}
