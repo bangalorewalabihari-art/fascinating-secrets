@@ -1,0 +1,192 @@
+{
+ "facts": [
+  {
+   "id": 2,
+   "fact": "After 1789, Bhutan began issuing its own chetrum coins consisting mostly of silver half rupees.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "Following this, Bhutan began issuing its own coins known as chetrum, mostly silver 1⁄2 rupees."
+    },
+    {
+     "src": "H",
+     "quote": "Bhutan started issuing its coins known as chetrum. Mostly it was silver coins with 1⁄2 rupees."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "The Bank of Bhutan was established in 1968 as the nation's first commercial bank.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "Bank of Bhutan (BoB) is the largest and oldest commercial bank in Bhutan. It was established under the provision of the royal charter of May 1968."
+    },
+    {
+     "src": "H",
+     "quote": "In 1968 first bank government-owned established the Bank of Bhutan."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "The Bhutanese ngultrum is pegged to the Indian rupee at par.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "The ngultrum is currently pegged to the Indian rupee at parity."
+    },
+    {
+     "src": "J",
+     "quote": "Ngultrum is the currency of Bhutan. One Bhutanese Ngultrum equals One Indian Rupee ."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "The currency name ngultrum is derived from the Dzongkha word for silver and a Hindi loanword meaning money.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "The term derives from the Dzongkha ngul, \"silver\" and trum, a Hindi loanword meaning \"money.\""
+    },
+    {
+     "src": "H",
+     "quote": "Bhutan currency “Ngultrum” derives from the Dzongkha(The national language of Bhutan) “Ngul” is “silver” and “Trum” is a Hindi loanword meaning money."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "The Royal Monetary Authority of Bhutan was established in 1982 and began issuing banknotes in 1983.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "establishment of the Royal Monetary Authority of Bhutan as the central bank of Bhutan in 1982, which took over the authority to issue banknotes in 1983"
+    },
+    {
+     "src": "H",
+     "quote": "The Royal Monetary Authority of Bhutan as the central bank of Bhutan was established in 1982. The Royal Monetary Authority of Bhutan(RMA) started issuing banknotes in 1983."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "The Indian rupee is accepted as legal tender in Bhutan.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Bhutan's currency is the ngultrum, whose value is fixed to the Indian rupee. The Indian rupee is also accepted as legal tender in the country."
+    },
+    {
+     "src": "J",
+     "quote": "Indian currency is used as legal tender in Nepal and Bhutan."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "India is Bhutan's largest trading partner.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "India shares a 605 kilometres (376 mi) border with Bhutan and is its largest trading partner, accounting for 98 percent of its exports and 90 percent of its imports."
+    },
+    {
+     "src": "J",
+     "quote": "India is Bhutan's largest trading partner. A free trade regime exists between India and Bhutan."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "A free trade regime exists between India and Bhutan.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "Bhutan and India signed a 'free trade' accord in 2008, which additionally allowed Bhutanese imports and exports from third markets to transit India without tariffs."
+    },
+    {
+     "src": "J",
+     "quote": "India is Bhutan's largest trading partner. A free trade regime exists between India and Bhutan."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "Hydropower and electricity exported to India serve as major drivers of Bhutan's economic growth.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Hydropower exports to India have boosted Bhutan's overall growth, even though GDP fell in 2008 as a result of a slowdown in India, its predominant export market."
+    },
+    {
+     "src": "J",
+     "quote": "Major items of exports from Bhutan to India are electricity, ferro-alloys, carbides, bar and rods, cement, copper wire, semi finished products of iron"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "India and Bhutan established bilateral ties under a 1949 friendship treaty in which India guided Bhutan's external relations.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "On 8 August 1949, a treaty similar to that of 1910, in which Britain had gained power over Bhutan's foreign relations, was signed with the newly independent India."
+    },
+    {
+     "src": "P",
+     "quote": "Bhutan and India have a friendship dating back to 1949 which affords New Delhi guidance over Bhutan’s foreign and defense policy."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fact": "External circulation of Indian rupees caused India to suffer a severe loss of foreign exchange reserves.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "As surplus rupees were sold to RBI for Sterling, it drained India's foreign exchange reserves, the government amended the RBI Act in 1959 to issue Gulf rupee"
+    },
+    {
+     "src": "I",
+     "quote": "By 1959, India faced a major foreign exchange crisis thanks to the thriving gold smuggling business, losing hundreds of millions in sterling."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fact": "High-denomination Indian currency notes of 500 and 1,000 rupees were barred from circulation and exchange in Bhutan.",
+   "quotes": [
+    {
+     "src": "E",
+     "quote": "except ₹500 and ₹1000 banknotes of the Mahatma Gandhi Series and the ₹200, ₹500 banknotes of the Mahatma Gandhi New Series, which are not legal tender in Bhutan"
+    },
+    {
+     "src": "J",
+     "quote": "The Bhutanese Central Bank has informed all banks in the country to freeze, until further notice, withdrawals of Ngultrums in exchange for demonetised INR notes of 500 and 1,000 denomination"
+    }
+   ]
+  }
+ ],
+ "surprise": 9,
+ "answer": "The Indian rupee circulates as legal tender in Bhutan because the two nations share deep historical, monetary, and free-trade ties under bilateral treaties. Bhutan's official currency, the ngultrum, is pegged to the Indian rupee at one-to-one parity, enabling seamless commerce with India, which serves as Bhutan's largest trading partner and primary buyer of its hydropower.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/Economy_of_Bhutan",
+  "B": "https://en.wikipedia.org/wiki/Bank_of_Bhutan",
+  "C": "https://en.wikipedia.org/wiki/Bhutanese_ngultrum",
+  "D": "https://en.wikipedia.org/wiki/Bhutan",
+  "E": "https://en.wikipedia.org/wiki/Indian_rupee",
+  "F": "https://en.wikipedia.org/wiki/Bhutan–India_relations",
+  "G": "https://en.wikipedia.org/wiki/Treaty_of_Punakha",
+  "H": "https://bhutanculturaltravel.com/bhutan-currency-2/",
+  "I": "https://scroll.in/magazine/1005110/gulf-rupee-when-the-reserve-bank-of-india-played-central-banker-in-west-asia",
+  "J": "https://economictimes.indiatimes.com/news/politics-and-nation/demonetisation-impacts-indias-border-trade-with-bhutan/articleshow/55717058.cms",
+  "K": "http://www.exchangerate.com/currency-information/bhutanese-rupee.html",
+  "L": "https://www.timesnownews.com/business-economy/industry/article/throwback-how-indias-paper-currency-came-into-existence-and-evolved-over-decades/749261",
+  "M": "https://economictimes.indiatimes.com/news/economy/policy/nepal-writes-to-rbi-to-declare-banned-new-indian-currency-notes-legal/articleshow/67406624.cms",
+  "N": "http://www.theworldreporter.com/2010/07/indian-rupee-joins-elite-currency-club.html",
+  "O": "https://www.indiatoday.in/business/story/rbi-to-withdraw-rs-2000-currency-note-from-circulation-2381590-2023-05-19",
+  "P": "https://carnegieendowment.org/posts/2024/04/on-thin-ice-bhutans-diplomatic-challenge-amid-the-india-china-border-dispute?lang=en"
+ }
+}
