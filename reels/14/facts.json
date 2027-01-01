@@ -1,0 +1,234 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "The Bank of Calcutta was founded on 2 June 1806 to finance General Wellesley's military campaigns.",
+   "quotes": [
+    {
+     "src": "F",
+     "quote": "The Bank of Calcutta (a precursor to the present State Bank of India) was founded on 2 June 1806, mainly to fund General Arthur Wellesley's wars"
+    },
+    {
+     "src": "P",
+     "quote": "Founded on 2 June 1806, mainly to fund General Wellesley’s wars against Tipu Sultan and the Marathas, it was the first bank of India and Asia."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "The Indian rupee served as currency in Qatar and other Persian Gulf territories.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "The Indian rupee was the official currency of Dubai and Qatar until 1959, when India created a new Gulf rupee"
+    },
+    {
+     "src": "H",
+     "quote": "For almost all financial transactions, the United Arab Emirates (then known as the Trucial States), Kuwait, Bahrain, Oman and Qatar used the rupee."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "Smugglers took Indian rupees to the Persian Gulf to buy gold and bring it back to India.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "However, Indian rupees were being smuggled from India to the states of the Persian Gulf in exchange for gold."
+    },
+    {
+     "src": "H",
+     "quote": "to the Gulf on ostensible business trips with wads of rupee notes. There, gold would be purchased with the smuggled rupees and brought back to India."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "Private gold holdings in India were estimated to be worth up to two billion dollars.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "It was estimated in 1959 that the total amount of gold in private hands in India was about US$1.75 to 2 billion"
+    },
+    {
+     "src": "H",
+     "quote": "At the time of the passing of the bill, Indians were believed to be privately hoarding up to $2 billion in gold."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "India created a dedicated currency known as the Gulf rupee or External rupee.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "when India created a new Gulf rupee (also known as the \"external rupee\") to hinder the smuggling of gold."
+    },
+    {
+     "src": "H",
+     "quote": "This currency, which had the same value as the Indian rupee, was known as the Gulf rupee or External rupee."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "Qatar and Dubai withdrew the Gulf rupee following the 1966 devaluation of the Indian rupee.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "The Gulf rupee was legal tender until 1966, when India significantly devalued the Indian rupee and a new Qatar-Dubai riyal was established"
+    },
+    {
+     "src": "H",
+     "quote": "Qatar and Dubai withdrew the Gulf rupee from circulation within months of the devaluation of the Indian rupee, with both states temporarily using Saudi riyals."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "The two-thousand-rupee note was introduced in 2016 following the demonetisation of 500 and 1,000 rupee notes.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "It was released by the Reserve Bank of India (RBI) on 8 November 2016 after the demonetisation of ₹500 and ₹1000 banknotes"
+    },
+    {
+     "src": "M",
+     "quote": "The note was introduced in 2016 after the Indian government withdrew 500 and 1,000 rupee notes."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "The two-thousand-rupee note was introduced to quickly replenish currency in circulation.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "The ₹2,000 note was created as a quick fix, to have enough circulation of currency."
+    },
+    {
+     "src": "M",
+     "quote": "The 2,000 rupee notes were introduced to quickly replenish the amount currency in circulation after the move"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "The Reserve Bank of India decided to withdraw two-thousand-rupee banknotes from circulation in May 2023.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "On 19 May 2023, the Reserve Bank of India (RBI) formally announced the withdrawal of the ₹2,000 denomination from active circulation."
+    },
+    {
+     "src": "K",
+     "quote": "The Reserve Bank of India (RBI) on Friday decided to withdraw Rs 2,000 denomination banknotes from circulation."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "Two-thousand-rupee banknotes continue to remain legal tender despite being withdrawn from circulation.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "RBI said that 2,000 bank notes continue to be legal tender."
+    },
+    {
+     "src": "L",
+     "quote": "The Reserve Bank of India (RBI) on Wednesday said Rs 2,000 banknotes continue to be a legal tender"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "Banks were instructed not to issue two-thousand-rupee notes and to add staff and counters.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "In addition, banks were instructed not to issue 2,000-rupee notes and to increase their staff and counters to handle the expected surge in transactions."
+    },
+    {
+     "src": "M",
+     "quote": "Banks have also been told to not issue 2,000-rupee notes. They have been asked to add more staff and counters to deal with an anticipated high volume of transactions."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fact": "People used two-thousand-rupee notes at petrol stations and shops to dispose of them after the withdrawal announcement.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "Following the government's announcement, there were reports of individuals using 2,000-rupee notes to make payments at petrol stations and shops in an attempt to dispose of them."
+    },
+    {
+     "src": "M",
+     "quote": "After the government's announcement, there were reports of people making payments at petrol stations and shops using 2,000-rupee notes in a bid to get rid of them."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fact": "The deadline to deposit and exchange two-thousand-rupee banknotes at bank branches was extended to 7 October 2023.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "Reserve Bank of India extended the deposit/exchange deadline to 7 October 2023, and thereafter can be exchanged by individuals at the 19 RBI Issue Offices only."
+    },
+    {
+     "src": "L",
+     "quote": "deposit and exchange of the currency was available at all bank branches in the country initially up to September 30, which was later extended up to October 7."
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "fact": "More than ninety-seven percent of the two-thousand-rupee banknotes were returned to the banking system.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "On 1 November 2023, Reserve Bank of India informed that 97% of ₹2,000 notes have been returned to the banking system"
+    },
+    {
+     "src": "L",
+     "quote": "The central bank, which announced the withdrawal of the currency in May this year, said that more than 97 per cent of the banknotes had returned."
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "fact": "Members of the public can deposit or exchange two-thousand-rupee banknotes at nineteen issue offices of the Reserve Bank of India.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "and thereafter can be exchanged by individuals at the 19 RBI Issue Offices only."
+    },
+    {
+     "src": "L",
+     "quote": "The window for deposit and/or exchange the Rs 2000 banknotes continues to be available at the 19 Issue Offices of RBI"
+    }
+   ]
+  }
+ ],
+ "surprise": "9",
+ "answer": "The earliest paper rupees in India were issued in the late eighteenth century by early private banking institutions, primarily the Bank of Hindostan founded in 1770 by Alexander and Company. Later, the British colonial administration took over note issuance under the Paper Currency Act of 1861, establishing a state monopoly that was eventually transferred to the Reserve Bank of India.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/Indian_500-rupee_note",
+  "B": "https://en.wikipedia.org/wiki/Indian_2000-rupee_note",
+  "C": "https://en.wikipedia.org/wiki/History_of_the_rupee",
+  "D": "https://en.wikipedia.org/wiki/Rupee",
+  "E": "https://en.wikipedia.org/wiki/Alexander_and_Co.",
+  "F": "https://en.wikipedia.org/wiki/Bank_of_Calcutta",
+  "G": "https://en.wikipedia.org/wiki/West_Bengal_Gramin_Bank",
+  "H": "https://scroll.in/magazine/1005110/gulf-rupee-when-the-reserve-bank-of-india-played-central-banker-in-west-asia",
+  "I": "https://www.ibtimes.co.in/reserve-bank-india-issue-rs-2000-notes-soon-report-700728",
+  "J": "http://www.rediff.com/business/slide-show/slide-show-1-column-why-the-supposed-rupee-dollar-parity-of-1947-is-a-myth/20130819.htm",
+  "K": "https://www.indiatoday.in/business/story/rbi-to-withdraw-rs-2000-currency-note-from-circulation-2381590-2023-05-19",
+  "L": "https://www.businesstoday.in/industry/banks/story/rs-2000-notes-continue-to-be-legal-tender-rbis-latest-update-on-withdrawn-currency-404182-2023-11-01",
+  "M": "https://www.bbc.com/news/world-asia-india-65679657",
+  "N": "https://news.abplive.com/business/rupee-falls-to-all-time-low-against-us-dollar-donald-trump-tariffs-on-canada-china-indian-stock-markets-down-1748734",
+  "O": "https://www.mintageworld.com/media/detail/143-indian-rupee-on-international-lands/",
+  "P": "https://www.getbengal.com/details/bank-of-calcutta-oldest-bank-of-asia-never-failed"
+ }
+}
