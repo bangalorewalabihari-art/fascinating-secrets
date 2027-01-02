@@ -1,0 +1,261 @@
+{
+ "facts": [
+  {
+   "id": 1,
+   "fact": "Dubai and the wider Gulf region face severe natural water scarcity due to an arid climate and extremely low precipitation.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Dubai is among the cities with the lowest levels of precipitation."
+    },
+    {
+     "src": "J",
+     "quote": "Water is scarce in the Gulf region due to the arid climate and irregular rainfall."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fact": "Dubai and neighboring Gulf countries possess very limited natural freshwater resources and lack natural rivers.",
+   "quotes": [
+    {
+     "src": "B",
+     "quote": "Dubai has no natural rivers or oases, but it does have a natural inlet, Dubai Creek, which has been dredged to allow large vessels to pass."
+    },
+    {
+     "src": "J",
+     "quote": "Countries in the Gulf also have very limited natural freshwater resources."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fact": "The discovery of oil and subsequent population growth caused a dramatic surge in water demand that strained freshwater resources.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Economic boom and population growth resulting from the discovery of oil in the UAE (1958) triggered increased demand for water that has ultimately led to water shortages."
+    },
+    {
+     "src": "J",
+     "quote": "after the discovery of oil in the late 1930s, Gulf states had very limited natural freshwater resources and could not meet the demands created by population growth and expanding economic activity."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fact": "Dubai and other Gulf countries rely heavily on energy-intensive seawater desalination to supply their water needs.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "Due to this fundamental conflict, water in Dubai comes mainly from energy-intensive desalination of sea water."
+    },
+    {
+     "src": "J",
+     "quote": "Gulf countries have begun relying heavily on energy-intensive seawater desalination to meet their water needs."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fact": "Desalination processes remove dissolved salts from seawater to provide clean water for drinking, irrigation, and industrial use.",
+   "quotes": [
+    {
+     "src": "I",
+     "quote": "Desalination removes dissolved salts in water to make it fit for human consumption, as well as irrigation, industrial use and other purposes."
+    },
+    {
+     "src": "J",
+     "quote": "A desalination plant primarily converts seawater into water suitable for drinking purposes as well as for irrigation and industrial use."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fact": "About 42 percent of the United Arab Emirates' drinking water is supplied by desalination plants.",
+   "quotes": [
+    {
+     "src": "D",
+     "quote": "The UAE relies has over 70 desalination plants, and relies on desalination for 42% of its drinking water."
+    },
+    {
+     "src": "J",
+     "quote": "About 42 percent of the UAE’s drinking water comes from desalination plants, while that figure is 90 percent in Kuwait"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fact": "Seawater desalination and expanded utility infrastructure have been essential to support Dubai's ambitious economic development and urban growth.",
+   "quotes": [
+    {
+     "src": "J",
+     "quote": "Desalination has also played a crucial role in enabling economic development in the region, according to Naser Alsayed, an environmental researcher specialising in the Gulf states."
+    },
+    {
+     "src": "H",
+     "quote": "We also work to achieve the various ambitious development plans to keep pace with the growing demand for electricity and water services and Dubai’s ambitious urban and economic plans."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fact": "Dubai Electricity and Water Authority is the public utility company responsible for operating the facilities that supply Dubai's power and water.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "The facility, which is operated by Dubai's Electricity and Water Authority, covers most of Dubai's energy and water consumption."
+    },
+    {
+     "src": "K",
+     "quote": "DEWA is in short the public infrastructure company charged with keeping the lights on and the taps running."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fact": "The Jebel Ali complex in Dubai holds the world record as the largest single-site seawater desalination facility.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "Also the world's largest seawater desalination plant, it can desalinate 2.228 million m3 of seawater per day"
+    },
+    {
+     "src": "H",
+     "quote": "achieving the Guinness World Records title for the second time for owning and managing the Largest Single-Site Water Desalination Facility in the World"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fact": "Dubai's Jebel Ali desalination complex has a total water production capacity of 490 million imperial gallons per day.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "it can desalinate 2.228 million m3 of seawater per day, which corresponds to 490 million imperial gallons per day (MIGD)."
+    },
+    {
+     "src": "H",
+     "quote": "DEWA’s total production capacity of desalinated water is 490 MIGD at the Jebel Ali Power Plant and Desalination Complex."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fact": "The Jebel Ali complex is also recognized as the world's largest natural gas-fired power generation facility.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "With an installed capacity of 8.6 gigawatts, it is the world's largest gas-fired power plant."
+    },
+    {
+     "src": "H",
+     "quote": "In 2021, the Complex was confirmed by Guinness World Records as the Largest Single-site Natural Gas Power Generation Facility in the World."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fact": "The majority of water desalination at Dubai's Jebel Ali facility is produced using multi-stage flash distillation units that capture waste heat from power generation.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "seawater desalination plants work according to the multi-stage flash distillation process, i.e. they use the waste heat from the power plant."
+    },
+    {
+     "src": "H",
+     "quote": "DEWA currently has 43 Multi-Stage Flash (MSF) water desalination units with a total production capacity of 427 MIGD of water"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fact": "Seawater reverse osmosis is an energy-efficient technology that consumes less energy than thermal multi-stage flash plants.",
+   "quotes": [
+    {
+     "src": "H",
+     "quote": "SWRO desalination plants require less energy than MSF plants."
+    },
+    {
+     "src": "J",
+     "quote": "Reverse osmosis is the most popular membrane technology. Most countries in the Gulf Cooperation Council (GCC) use reverse osmosis since it is an energy-efficient technique."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fact": "Turning salty seawater into fresh drinking water through desalination requires large amounts of energy.",
+   "quotes": [
+    {
+     "src": "A",
+     "quote": "water in Dubai comes mainly from energy-intensive desalination of sea water."
+    },
+    {
+     "src": "L",
+     "quote": "Desalination plants require large amounts of energy to turn salt water into fresh water and have a significant impact on marine life."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fact": "Dubai is working to incorporate clean solar energy to power its seawater reverse osmosis desalination and reduce fossil fuel consumption.",
+   "quotes": [
+    {
+     "src": "C",
+     "quote": "Future plans include the integration of renewable energy sources such as solar and wind power to further reduce the plant's carbon footprint and reliance on fossil fuels."
+    },
+    {
+     "src": "H",
+     "quote": "Al Tayer explained that DEWA adopts three pillars to sustain water production by using clean solar energy to desalinate seawater using reverse osmosis technology"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fact": "The United Arab Emirates maintains strategic emergency water storage reserves to prepare for potential disruptions to its desalination network.",
+   "quotes": [
+    {
+     "src": "H",
+     "quote": "This technology will provide a strategic reserve that will supply the Emirate with more than 50 million imperial gallons of water per day for 90 days in emergencies"
+    },
+    {
+     "src": "J",
+     "quote": "The UAE has 45 days of water storage aligned with its 2036 water security strategy, so contingency plans are in place to manage potential disruptions"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fact": "Heavy reliance on seawater desalination creates a critical security vulnerability because attacks or disruptions to desalination plants directly endanger water security.",
+   "quotes": [
+    {
+     "src": "J",
+     "quote": "The Gulf’s heavy reliance on desalination plants has made it vulnerable during times of conflict."
+    },
+    {
+     "src": "G",
+     "quote": "many desalination plants, causing significant structural damage and challenging the country's energy and water security."
+    }
+   ]
+  }
+ ],
+ "surprise": 17,
+ "answer": "Dubai obtains almost all of its drinking water by desalinating seawater pumped from the Persian Gulf at large-scale coastal facilities, primarily the Jebel Ali Power and Desalination Complex. Operated by the Dubai Electricity and Water Authority, this mega-facility relies on thermal multi-stage flash distillation and reverse osmosis to purify hundreds of millions of gallons of seawater each day for the city.",
+ "sites": {
+  "A": "https://en.wikipedia.org/wiki/Sustainability_in_Dubai",
+  "B": "https://en.wikipedia.org/wiki/Dubai",
+  "C": "https://en.wikipedia.org/wiki/Jebel_Ali_Power_and_Desalination_Plant",
+  "D": "https://en.wikipedia.org/wiki/Desalination_by_country",
+  "E": "https://en.wikipedia.org/wiki/Iron_Age_in_the_United_Arab_Emirates",
+  "F": "https://en.wikipedia.org/wiki/Oasis",
+  "G": "https://en.wikipedia.org/wiki/Kuwait",
+  "H": "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2022/10/dewas-jebel-ali-power-plant-and-water-desalination-complex--enters-guinness-world-records",
+  "I": "http://www.sfwmd.gov/portal/page/portal/xweb%20-%20release%203%20water%20supply/desalination",
+  "J": "https://www.aljazeera.com/news/2026/3/8/how-targeting-of-desalination-plants-could-disrupt-water-supply-in-the-gulf",
+  "K": "https://goodmoneyguide.com/uae/dubai-energy-and-water-authority-dewa/",
+  "L": "https://www.theguardian.com/environment/2022/may/11/california-desalination-plant-water-drought",
+  "M": "https://www.waterworld.com/technologies/article/16219002/ge-helps-barbados-sustain-potable-water-supply-during-drought",
+  "N": "https://www.engineeringnews.co.za/article/cape-town-to-wrap-up-desalination-plant-feasibility-study-in-2025-first-water-possible-in-2030-2024-09-25",
+  "O": "https://www.zawya.com/en/projects/utilities/dubais-dewa-to-add-9.6-gwh-of-battery-storage-capacity-to-clean-energy-portfolio-3298712"
+ }
+}
